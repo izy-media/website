@@ -684,7 +684,7 @@ footer a{color:#5C5C61!important}
       <li class="hide-m"><a href="#ki">KI</a></li><li class="hide-m"><a href="#ablauf">Ablauf</a></li>
       
       <li class="hide-m"><a href="#team">Über uns</a></li>
-      <li class="hide-m"><a href="#check">Gratis-Check</a></li>
+      <li class="hide-m"><a href="check.html">Gratis-Check</a></li>
       <li><a href="#kontakt" class="btn btn-small">Kontakt</a></li>
     </ul>
   </div>
@@ -1014,32 +1014,11 @@ footer a{color:#5C5C61!important}
 <!-- WEBSITE-CHECK -->
 <section class="sec" id="check" style="padding-top:40px">
   <div class="wrap">
-    <div class="checkbox rv">
-      <div class="galaxy" aria-hidden="true"><div class="nebula n2" style="width:500px;height:500px;right:-160px;top:-120px"></div><canvas data-stars="90"></canvas></div>
-      <div class="checkgrid">
-        <div>
-          <span class="badge" style="background:linear-gradient(90deg,#30D158,#2997FF)">Kostenlos</span>
-          <h2 style="font-size:clamp(34px,5vw,52px);margin-top:18px">Der IZY<br>Online-Check.</h2>
-          <p style="color:#D2D2D7;font-size:18px;margin:16px 0 0">Schickt uns eure Website, euren Instagram-Namen oder einfach den Namen eures Betriebs. Wir schauen uns euren Online-Auftritt an und sagen euch ehrlich, was ihr verbessern könnt.</p>
-          <ul class="checklist"><li>Wie ihr bei Google gefunden werdet</li><li>Wie eure Website auf dem Handy wirkt</li><li>3 konkrete Tipps, die ihr sofort umsetzen könnt</li></ul>
-          <p style="color:var(--muted);font-size:14px;margin:18px 0 0">Unverbindlich. Ihr müsst danach nichts kaufen.</p>
-        </div>
-        <form class="cform" name="kontakt" method="POST" action="https://formsubmit.co/izymedia.kontakt@gmail.com">
-<input type="hidden" name="_subject" value="Neue Anfrage über izy-media.de">
-<input type="hidden" name="_next" value="https://izy-media.de/danke.html">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_template" value="table">
-          
-          <p hidden><label>Nicht ausfüllen: <input name="_honey"></label></p>
-          <label>Euer Name<input name="name" required autocomplete="name" placeholder="Max Mustermann"></label>
-          <label>Betrieb<input name="betrieb" placeholder="Friseur Müller, Eltmann"></label>
-          <label>E-Mail oder Telefon<input name="kontakt" required placeholder="name@beispiel.de oder 0170 …"></label>
-          <label>Website oder Instagram (optional)<input name="online" placeholder="www.… oder @…"></label>
-          <label>Worum geht es? (optional)<textarea name="nachricht" rows="3" placeholder="Wir hätten gern eine neue Website …"></textarea></label>
-          <label class="consent"><input type="checkbox" name="einwilligung" required><span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung meiner Anfrage verwendet werden (<a href="datenschutz.html">Datenschutz</a>).</span></label>
-          <button type="submit" class="btn btn-primary" style="width:100%">Kostenlosen Check anfragen</button>
-        </form>
-      </div>
+    <div class="checkbox rv" style="text-align:center">
+      <span class="badge" style="background:linear-gradient(90deg,#30D158,#2997FF)">Kostenlos</span>
+      <h2 style="font-size:clamp(34px,5vw,52px);margin-top:18px">Der IZY<br>Online&#8209;Check.</h2>
+      <p style="font-size:18px;margin:16px auto 28px;max-width:560px">Wir schauen uns euren Online-Auftritt an und sagen euch ehrlich, was ihr verbessern könnt: Google, Website und Instagram. Unverbindlich und kostenlos.</p>
+      <a href="check.html" class="btn btn-primary">Zum Gratis-Check ›</a>
     </div>
   </div>
 </section>
@@ -1543,7 +1522,7 @@ footer a{color:#5C5C61!important}
 (function(){
   var WA='https://wa.me/491709220868',MAIL='mailto:izymedia.kontakt@gmail.com';
   var ctaWA='<a class="cta wa" href="'+WA+'" target="_blank" rel="noopener">WhatsApp schreiben</a>';
-  var ctaCheck='<a class="cta" href="#check" data-close>Kostenloser Check</a>';
+  var ctaCheck='<a class="cta" href="check.html" data-close>Kostenloser Check</a>';
   var KB=[
     {id:'leist',q:'Was macht ihr genau?',k:['mach','leistung','angebot','biet','was ihr','dienst','service'],a:'Wir kümmern uns um euren kompletten Auftritt im Netz:<br>• <b>Website</b>, modern und perfekt am Handy<br>• <b>Social Media</b>, regelmäßige Posts für Instagram &amp; Co.<br>• <b>Google-Profil</b>, damit man euch bei „in der Nähe“-Suchen findet<br>• <b>KI</b>, Sichtbarkeit in KI-Suchen und auf Wunsch ein Chat wie dieser hier.'},
     {id:'preis',q:'Was kostet das?',k:['kost','preis','teuer','euro','€','budget','geld','günstig','monat'],a:'Das hängt davon ab, was ihr braucht, z.&nbsp;B. nur eine Website oder auch regelmäßige Posts. Im <b>kostenlosen Online-Check</b> schauen wir uns euren Auftritt an und ihr bekommt ein klares Angebot, ohne Verpflichtung.<br>'+ctaCheck},
