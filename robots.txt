@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /vorschau-preise.html
+
+Sitemap: https://izy-media.de/sitemap.xml
