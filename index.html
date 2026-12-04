@@ -657,6 +657,25 @@ footer a{color:#5C5C61!important}
 .num{background-image:none!important;-webkit-text-fill-color:var(--ink)!important;color:var(--ink)!important}
 .avatar{background:#121212!important}
 .izc-btn .rg{background:#fff!important}.izc-btn .rg i{background:#121212!important}
+
+/* Foto-Hero Eltmann */
+.hero{margin:10px;border-radius:28px;min-height:calc(100vh - 20px)!important;padding:130px 0 90px!important;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(12,12,14,.62) 0%,rgba(12,12,14,.38) 45%,rgba(12,12,14,.72) 100%),url(img/eltmann-maintal.jpg) center 60%/cover no-repeat!important}
+.hero .devices{display:none!important}
+.hero h1,.hero .lead,.hero .lead b{color:#fff!important;text-shadow:0 2px 24px rgba(0,0,0,.25)}
+.hero .pill{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.28)!important;color:#fff!important;backdrop-filter:blur(10px)}
+.hero .btn-primary{background:#fff!important;color:#121212!important}
+.hero .btn-ghost{color:#fff!important}
+.hero .svc a{background:rgba(255,255,255,.92)!important}
+.hero .ort{position:absolute;right:22px;bottom:18px;font-size:12px;color:rgba(255,255,255,.75)}
+nav.top:not(.solid) .logo,nav.top:not(.solid) ul a{color:#fff!important}
+nav.top:not(.solid) ul a.btn-small,nav.top:not(.solid) .btn-small{background:#fff!important;color:#121212!important}
+.band{padding:40px 0 0}
+.band figure{margin:0 auto;max-width:1180px;padding:0 22px}
+.band img{width:100%;height:min(62vh,560px);object-fit:cover;object-position:center 30%;border-radius:24px;display:block}
+.band figcaption{margin-top:14px;font-size:15px;color:var(--muted)}
+.credits{font-size:12px;color:var(--dim);margin:10px 0 0}
+.credits a{color:inherit;text-decoration:underline}
+@media (max-width:600px){.hero{margin:6px;border-radius:20px;min-height:0!important;padding:110px 0 60px!important}.band img{height:300px;border-radius:18px}.hero .ort{right:14px;bottom:10px}}
 </style>
 <style id="mobile-kurz">
 @media (max-width:600px){
@@ -713,6 +732,7 @@ footer a{color:#5C5C61!important}
     </div>
     <div class="svc rv d3"><a href="#leistungen"><i style="color:#0A84FF"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></i>Website</a><a href="#leistungen"><i style="color:#E1306C"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor"/></svg></i>Instagram</a><a href="#leistungen"><i style="color:#34A853"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i>Google-Profil</a><a href="#ki"><i style="color:#AF52DE"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></i>KI-Assistent</a></div>
   </div>
+  <span class="ort">Eltmann am Main</span>
   <div class="devices rv d3" aria-hidden="true">
     <div class="laptop">
       <div class="bar"><b style="background:#FF5F57"></b><b style="background:#FEBC2E"></b><b style="background:#28C840"></b><span>www.euer-betrieb.de</span></div>
@@ -919,6 +939,10 @@ footer a{color:#5C5C61!important}
 
 
 
+<section class="band" aria-label="Eltmann">
+  <figure><img src="img/eltmann-wallburg.jpg" alt="Der Wallburg-Turm über Eltmann im Herbst" loading="lazy" width="1600" height="1200"><figcaption>Unsere Heimat: die Wallburg über Eltmann. Von hier aus arbeiten wir für Betriebe in der ganzen Region.</figcaption></figure>
+</section>
+
 <!-- TEAM -->
 <section class="sec" id="team" style="background:#07070a">
   <div class="wrap">
@@ -1007,7 +1031,7 @@ footer a{color:#5C5C61!important}
 
 <footer>
   <div class="wrap">
-    <p style="margin:0">© 2026 IZY Media · Inhaber: Olaf Izykowski</p>
+    <div><p style="margin:0">© 2026 IZY Media · Inhaber: Olaf Izykowski</p><p class="credits">Fotos: <a href="https://commons.wikimedia.org/wiki/File:Blick_vom_Wallburgturm_%C3%BCber_Eltmann_ins_Maintal.jpg" target="_blank" rel="noopener">Stephan van Helden</a>, <a href="https://commons.wikimedia.org/wiki/File:Eltmann_Burgturm-20191020-RM-162135.jpg" target="_blank" rel="noopener">Ermell</a> · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a> · Zuschnitt/Verkleinerung: IZY Media</p></div>
     <div style="display:flex;gap:20px"><a href="https://www.instagram.com/izymedia.de/" target="_blank" rel="noopener">Instagram</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
   </div>
 </footer>
