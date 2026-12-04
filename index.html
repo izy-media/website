@@ -676,6 +676,35 @@ nav.top:not(.solid) ul a.btn-small,nav.top:not(.solid) .btn-small{background:#ff
 .credits{font-size:12px;color:var(--dim);margin:10px 0 0}
 .credits a{color:inherit;text-decoration:underline}
 @media (max-width:600px){.hero{margin:6px;border-radius:20px;min-height:0!important;padding:110px 0 60px!important}.band img{height:300px;border-radius:18px}.hero .ort{right:14px;bottom:10px}}
+
+/* Beispiele */
+#entwuerfe{padding-top:110px;padding-bottom:110px}
+.bsp{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px;text-align:left}
+.bsp figure{margin:0}
+.bf{border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.08);transition:transform .5s var(--ease),box-shadow .5s}
+.bf:hover{transform:translateY(-6px);box-shadow:0 30px 70px rgba(0,0,0,.14)}
+.bf .bb{display:flex;align-items:center;gap:6px;height:30px;padding:0 12px;background:#F1F0EC;border-bottom:1px solid var(--line)}
+.bf .bb b{width:9px;height:9px;border-radius:50%;background:#D6D4CE}
+.bf .bb span{margin-left:8px;font-size:11px;color:#8C8C90;background:#fff;border-radius:6px;padding:2px 10px}
+.bs{aspect-ratio:4/4.3;display:flex;flex-direction:column;font-family:inherit}
+.bs .nv{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;font-size:12px;font-weight:700}
+.bs .nv i{font-style:normal;font-weight:500;opacity:.7;margin-left:12px}
+.bs .hd{padding:18px 18px 0;flex:1}
+.bs small{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.75}
+.bs strong{display:block;font-size:27px;line-height:1.05;letter-spacing:-.03em;margin:10px 0 10px;font-weight:700}
+.bs p{font-size:12.5px;line-height:1.45;margin:0 0 14px;opacity:.85;max-width:90%}
+.bs .bt{display:inline-block;font-size:12px;font-weight:700;padding:9px 15px;border-radius:999px;margin-right:6px}
+.bs .rw{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px 18px 18px}
+.bs .rw div{border-radius:10px;padding:10px;font-size:11px;font-weight:600;line-height:1.3}
+.bs .rw div em{display:block;font-style:normal;font-weight:500;opacity:.7;margin-top:2px}
+.s1{background:#1F3A2E;color:#F3EBDD}.s1 .bt{background:#E8C39E;color:#1F3A2E}.s1 .rw div{background:rgba(243,235,221,.1)}
+.s2{background:#fff;color:#14213D}.s2 .nv{background:#14213D;color:#fff}.s2 .hd{background:linear-gradient(135deg,#F4F6FA,#fff)}.s2 .bt{background:#F28C28;color:#fff}.s2 .bt.o{background:none;border:1.5px solid #14213D;color:#14213D}.s2 .rw div{background:#F4F6FA}
+.s3{color:#fff;background:linear-gradient(180deg,rgba(40,25,15,.35),rgba(40,25,15,.85)),url(img/coffee.jpg) center/cover}.s3 .bt{background:#fff;color:#3B2A1E}.s3 .rw div{background:rgba(255,255,255,.14);backdrop-filter:blur(6px)}
+.bsp figcaption{display:flex;justify-content:space-between;margin-top:14px;font-size:15px;font-weight:600}
+.bsp figcaption span{font-weight:500;color:var(--dim);font-size:13px}
+.bsp-note{margin-top:28px;font-size:13px;color:var(--dim);text-align:center}
+@media (max-width:900px){.bsp{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-22px;margin-right:-22px;padding:0 22px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.bsp::-webkit-scrollbar{display:none}.bsp figure{scroll-snap-align:center}}
+@media (min-width:601px){.sec{padding-top:110px!important;padding-bottom:110px!important}}
 </style>
 <style id="mobile-kurz">
 @media (max-width:600px){
@@ -704,7 +733,7 @@ nav.top:not(.solid) ul a.btn-small,nav.top:not(.solid) .btn-small{background:#ff
     <a href="#start" class="logo">IZY<span>.</span>media</a>
     <ul>
       <li class="hide-m"><a href="#leistungen">Leistungen</a></li>
-      <li class="hide-m"><a href="#ki">KI</a></li><li class="hide-m"><a href="#ablauf">Ablauf</a></li>
+      <li class="hide-m"><a href="#entwuerfe">Beispiele</a></li><li class="hide-m"><a href="#ki">KI</a></li><li class="hide-m"><a href="#ablauf">Ablauf</a></li>
       
       <li class="hide-m"><a href="#team">Über uns</a></li>
       <li class="hide-m"><a href="check.html">Gratis-Check</a></li>
@@ -839,6 +868,33 @@ nav.top:not(.solid) ul a.btn-small,nav.top:not(.solid) .btn-small{background:#ff
     </div></div></div>
   </div>
 </section>
+
+<section class="sec" id="entwuerfe">
+  <div class="wrap" style="text-align:center">
+    <p class="eyebrow rv">Beispiele</p>
+    <h2 class="rv d1">So könnte eure<br>Website aussehen.</h2>
+    <p class="lead rv d2">Jeder Betrieb ist anders, deshalb sieht auch jede Seite anders aus. Drei Entwürfe, wie wir sie für Betriebe aus der Region bauen.</p>
+    <div class="bsp rv d3">
+      <figure><div class="bf"><div class="bb"><b></b><b></b><b></b><span>salon-anna.de</span></div>
+        <div class="bs s1"><div class="nv">Salon Anna<span><i>Leistungen</i><i>Preise</i></span></div>
+          <div class="hd"><small>Friseur · Haßfurt</small><strong>Haare mit Herz.</strong><p>Schnitt, Farbe und Pflege. Termin in 30 Sekunden online buchen, auch abends.</p><span class="bt">Termin buchen</span></div>
+          <div class="rw"><div>Damen<em>ab 39 €</em></div><div>Herren<em>ab 24 €</em></div><div>Farbe<em>ab 49 €</em></div></div></div></div>
+        <figcaption>Friseur<span>Online-Termine</span></figcaption></figure>
+      <figure><div class="bf"><div class="bb"><b></b><b></b><b></b><span>dachtechnik-maier.de</span></div>
+        <div class="bs s2"><div class="nv">DACHTECHNIK MAIER<span><i>Leistungen</i><i>Kontakt</i></span></div>
+          <div class="hd"><small style="color:#F28C28">Meisterbetrieb · Zeil am Main</small><strong>Dach, Rinne, Kamin. Aus einer Hand.</strong><p>Reparatur oder Neubau. Ihr bekommt innerhalb von 24 Stunden ein Angebot.</p><span class="bt">Angebot anfragen</span><span class="bt o">Anrufen</span></div>
+          <div class="rw"><div>Dachrinnen<em>Montage &amp; Reinigung</em></div><div>Kamin<em>Verkleidung</em></div><div>Notdienst<em>bei Sturm</em></div></div></div></div>
+        <figcaption>Handwerk<span>Anfragen &amp; Notdienst</span></figcaption></figure>
+      <figure><div class="bf"><div class="bb"><b></b><b></b><b></b><span>cafe-am-main.de</span></div>
+        <div class="bs s3"><div class="nv">Café am Main<span><i>Karte</i><i>Reservieren</i></span></div>
+          <div class="hd"><small>Café · Eltmann</small><strong>Frühstück bis 14 Uhr.</strong><p>Hausgemachte Kuchen, guter Kaffee und ein Platz an der Sonne direkt am Main.</p><span class="bt">Tisch reservieren</span></div>
+          <div class="rw"><div>Heute<em>bis 18 Uhr</em></div><div>Kuchen<em>täglich frisch</em></div><div>Terrasse<em>am Main</em></div></div></div></div>
+        <figcaption>Café &amp; Gastro<span>Speisekarte &amp; Reservierung</span></figcaption></figure>
+    </div>
+    <p class="bsp-note">Beispiel-Entwürfe mit erfundenen Betrieben. Eure Seite gestalten wir passend zu eurem Betrieb.</p>
+  </div>
+</section>
+
 
 <!-- BEISPIELE (Seitwärts-Scroll) -->
 
