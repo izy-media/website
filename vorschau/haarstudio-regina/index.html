@@ -10,246 +10,328 @@
 @font-face{font-family:Gloock;src:url(gloock-latin-400-normal.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"Instrument Sans";src:url(instrument-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Instrument Sans";src:url(instrument-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-:root{--ink:#1E2A38;--blush:#F7DFD8;--blush2:#FBEDE8;--rasp:#B3264F;--rasp-d:#8F1C3E;--butter:#F3E2B3;--paper:#FFFCFA;--soft:#5E6773}
+:root{--night:#1A1116;--night2:#2A1B22;--blush:#F7DFD8;--blush2:#FCEEEA;--rasp:#D23A6A;--rasp-d:#A92651;--gold:#E9C46A;--paper:#FFFBF9;--ink:#1E1418;--soft:#6B5E64}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:3px solid var(--rasp);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 26px}
-.prev{background:var(--ink);color:#e7e9ee;font-size:14px;text-align:center;padding:10px 16px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;margin:0;letter-spacing:-.01em}
+.prev{position:relative;z-index:60;background:#000;color:#ddd;font-size:13px;text-align:center;padding:9px 14px}
 .prev b{color:#fff}.prev a{color:#fff;font-weight:600;margin-left:6px}
-h1,h2{font-family:Gloock,Georgia,serif;font-weight:400;letter-spacing:-.01em;margin:0}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--rasp);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:16px 26px;border-radius:999px;transition:background .25s,transform .25s}
-.btn:hover{background:var(--rasp-d);transform:translateY(-2px)}
-.btn.out{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.btn.out:hover{background:var(--ink);color:#fff}
-.btn svg{width:18px;height:18px}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;background:var(--rasp);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:17px 28px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;transition:background .3s;will-change:transform}
+.btn:hover{background:var(--rasp-d)}
+.btn.light{background:#fff;color:var(--ink)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.5)}
 
 /* Kopf */
-header{position:sticky;top:0;z-index:20;background:rgba(255,252,250,.88);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
-header.stuck{border-color:#f0dcd5}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
-header .logo{height:50px;width:auto;display:block}
-header nav{display:flex;gap:30px;font-size:16px}
-header nav a{text-decoration:none;color:var(--soft)}
-header nav a:hover{color:var(--ink)}
+header{position:fixed;left:0;right:0;top:0;z-index:50;transition:top .4s,background .4s,box-shadow .4s}
+header.stuck{top:0;background:rgba(26,17,22,.82);backdrop-filter:blur(14px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+header .logo{height:44px;width:auto}
+header nav{display:flex;gap:30px;font-size:15px}
+header nav a{color:rgba(255,255,255,.75);text-decoration:none}
+header nav a:hover{color:#fff}
 header .btn{padding:12px 20px;font-size:15px}
 
 /* Hero */
-.hero{position:relative;padding:40px 0 100px;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
-.status{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid #f0dcd5;border-radius:999px;padding:8px 16px 8px 12px;font-size:15px;font-weight:600;margin-bottom:28px}
-.status i{width:10px;height:10px;border-radius:50%;background:#2FA36B;box-shadow:0 0 0 4px rgba(47,163,107,.15)}
-.status.zu i{background:#C9A13B;box-shadow:0 0 0 4px rgba(201,161,59,.18)}
-.hero h1{font-size:clamp(50px,6.4vw,92px);line-height:.98;margin-bottom:26px}
-.hero h1 em{font-style:normal;color:var(--rasp)}
-.hero p{font-size:20px;color:var(--soft);max-width:470px;margin:0 0 36px}
-.hero .row{display:flex;gap:12px;flex-wrap:wrap}
-.mirrors{position:relative;height:600px}
-.mirrors .m1{position:absolute;right:0;top:0;width:78%;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 30px 80px rgba(179,38,79,.18)}
-.mirrors .m2{position:absolute;left:0;bottom:10px;width:44%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:10px solid var(--paper)}
-.mirrors img{width:100%;height:100%;object-fit:cover}
-.blob{position:absolute;right:-120px;top:-80px;width:560px;height:560px;border-radius:50%;background:var(--blush);z-index:-1}
-.sticker{position:absolute;left:22%;top:6%;width:120px;height:120px;border-radius:50%;background:var(--butter);display:grid;place-items:center;text-align:center;font-family:Gloock,serif;font-size:17px;line-height:1.15;transform:rotate(-12deg);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.hero{position:relative;min-height:100vh;background:var(--night);color:#fff;overflow:hidden;display:flex;align-items:center}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 75% 40%,rgba(210,58,106,.35),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:120px;padding-bottom:80px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:rgba(255,255,255,.8);margin-bottom:24px}
+.kicker i{width:9px;height:9px;border-radius:50%;background:#3DD68C;box-shadow:0 0 0 0 rgba(61,214,140,.6);animation:ping 2s infinite}
+.kicker.zu i{background:var(--gold);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(61,214,140,0)}100%{box-shadow:0 0 0 0 rgba(61,214,140,0)}}
+.word{font-family:Gloock,serif;font-size:clamp(90px,15vw,230px);line-height:.82;letter-spacing:-.03em;display:flex;overflow:hidden;padding-bottom:.08em}
+.word span{display:inline-block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+.word span:nth-child(odd){color:#fff}.word span:nth-child(even){color:var(--blush)}
+.ready .word span{transform:none}
+.sub{font-size:clamp(20px,2vw,26px);color:rgba(255,255,255,.78);max-width:520px;margin:26px 0 38px;opacity:0;transform:translateY(20px);transition:all 1s .7s cubic-bezier(.16,1,.3,1)}
+.sub b{color:#fff;font-weight:600}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap;opacity:0;transform:translateY(20px);transition:all 1s .85s cubic-bezier(.16,1,.3,1)}
+.ready .sub,.ready .hero .row{opacity:1;transform:none}
+.orbit{position:relative;aspect-ratio:1;width:100%;max-width:520px;justify-self:end}
+.ring{position:absolute;inset:6%;border:1px dashed rgba(255,255,255,.22);border-radius:50%;animation:spin 60s linear infinite}
+.orbit .main{position:absolute;inset:14%;border-radius:50%;overflow:hidden;transform:scale(.6);opacity:0;transition:transform 1.6s cubic-bezier(.16,1,.3,1) .3s,opacity 1s .3s}
+.ready .orbit .main{transform:none;opacity:1}
+.orbit .main img{width:100%;height:100%;object-fit:cover}
+.sat{position:absolute;inset:0;animation:spin 40s linear infinite}
+.sat div{position:absolute;width:26%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:5px solid var(--night);animation:spin 40s linear infinite reverse}
+.sat div img{width:100%;height:100%;object-fit:cover}
+.sat .a{left:-2%;top:12%}.sat .b{right:-2%;bottom:14%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.badge{position:absolute;left:4%;bottom:4%;width:132px;height:132px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;text-align:center;font:400 16px/1.15 Gloock,serif;transform:rotate(-14deg) scale(0);transition:transform 1s cubic-bezier(.34,1.56,.64,1) 1.2s;z-index:3}
+.badge b{display:block;font-size:30px;font-weight:400}
+.ready .badge{transform:rotate(-14deg) scale(1)}
+.scroll{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:2;font-size:12px;letter-spacing:.08em;color:rgba(255,255,255,.55);display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll i{width:1.5px;height:34px;background:linear-gradient(#fff,transparent);animation:drip 1.8s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
-/* Leistungen */
-.svc{background:var(--ink);color:#fff;padding:110px 0}
-.svc h2{font-size:clamp(40px,5vw,66px);margin-bottom:12px}
-.svc .intro{color:#b9c0ca;max-width:520px;margin:0 0 50px}
-.svc .grid{display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:start}
-.list{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.15)}
-.list li{border-bottom:1px solid rgba(255,255,255,.15)}
-.list button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:24px 4px;font-family:Gloock,serif;font-size:clamp(26px,3vw,38px);transition:color .25s,padding .35s}
-.list button span{font:400 16px "Instrument Sans",sans-serif;color:#b9c0ca;max-width:280px;text-align:right}
-.list li.on button,.list button:hover{color:#F7B6C8;padding-left:14px}
-.pic{position:sticky;top:110px;aspect-ratio:4/5;border-radius:220px 220px 28px 28px;overflow:hidden;background:#2c3a4b}
-.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s,transform 1.2s cubic-bezier(.16,1,.3,1)}
-.pic img.on{opacity:1;transform:none}
+/* Laufband */
+.mq{background:var(--rasp);color:#fff;overflow:hidden;padding:20px 0;white-space:nowrap}
+.mq div{display:inline-flex;gap:38px;animation:mq 30s linear infinite;font:400 clamp(30px,4vw,54px)/1 Gloock,serif}
+.mq em{font-style:normal;-webkit-text-stroke:1.2px #fff;color:transparent}
+@keyframes mq{to{transform:translateX(-50%)}}
 
-/* Versprechen */
-.why{padding:110px 0}
-.why h2{font-size:clamp(38px,4.6vw,60px);text-align:center;margin-bottom:56px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:var(--blush2);border-radius:28px;padding:34px 30px}
-.card:nth-child(2){background:var(--butter)}
-.card:nth-child(3){background:#E3ECF6}
-.card svg{width:44px;height:44px;margin-bottom:22px}
-.card h3{font-family:Gloock,serif;font-weight:400;font-size:27px;margin:0 0 8px}
-.card p{margin:0;color:#4d5562}
+/* Scroll-Geschichte */
+.story{position:relative;height:400vh;background:var(--paper)}
+.stick{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
+.stick .txt{display:flex;flex-direction:column;justify-content:center;padding:0 7vw}
+.stick .num{font:400 15px "Instrument Sans";color:var(--rasp);font-weight:600;margin-bottom:16px}
+.steps{position:relative;height:300px}
+.step{position:absolute;inset:0;opacity:0;transform:translateY(40px);transition:opacity .6s,transform .8s cubic-bezier(.16,1,.3,1)}
+.step.on{opacity:1;transform:none}
+.step h2{font-size:clamp(54px,7vw,104px);line-height:.95;margin-bottom:22px}
+.step p{font-size:20px;color:var(--soft);max-width:430px;margin:0}
+.bar{display:flex;gap:8px;margin-top:40px}
+.bar i{height:4px;flex:1;max-width:70px;border-radius:4px;background:#eaded9;overflow:hidden;position:relative}
+.bar i b{position:absolute;inset:0;background:var(--rasp);transform:scaleX(0);transform-origin:left}
+.stick .imgs{position:relative;overflow:hidden;clip-path:inset(6vh 6vw 6vh 0 round 32px)}
+.stick .imgs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.15);transition:opacity .9s,transform 1.6s cubic-bezier(.16,1,.3,1)}
+.stick .imgs img.on{opacity:1;transform:scale(1)}
 
-/* Termin + Zeiten */
-.visit{padding:0 0 110px}
-.vbox{display:grid;grid-template-columns:1fr 1fr;background:var(--blush);border-radius:36px;overflow:hidden}
-.vbox .l{padding:60px}
-.vbox h2{font-size:clamp(38px,4.4vw,58px);margin-bottom:14px}
-.vbox .l p{color:#4d5562;margin:0 0 30px;max-width:400px}
-.tel{display:block;font-family:Gloock,serif;font-size:clamp(34px,4vw,52px);text-decoration:none;color:var(--rasp);margin-bottom:26px}
-.hours{width:100%;border-collapse:collapse;font-size:17px}
-.hours td{padding:9px 0;border-bottom:1px solid rgba(30,42,56,.12)}
-.hours td:last-child{text-align:right}
-.hours tr.today td{font-weight:600;color:var(--rasp)}
-.vbox .r{position:relative;min-height:460px}
-.vbox .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.addr{position:absolute;left:24px;bottom:24px;right:24px;background:#fff;border-radius:22px;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.addr b{display:block;font-size:17px}
-.addr span{color:var(--soft);font-size:15px}
-.addr a{font-weight:600;font-size:15px;white-space:nowrap}
+/* Vorher / Nachher */
+.ba{background:var(--night);color:#fff;padding:120px 0}
+.ba .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.ba h2{font-size:clamp(44px,5.4vw,76px);line-height:1}
+.ba p{color:rgba(255,255,255,.7);max-width:380px;margin:0}
+.cmp{position:relative;aspect-ratio:16/8;border-radius:30px;overflow:hidden;cursor:ew-resize;user-select:none;touch-action:pan-y}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp .before{filter:grayscale(.85) brightness(.85) contrast(.9)}
+.cmp .after{clip-path:inset(0 0 0 50%)}
+.cmp .line{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.cmp .knob{position:absolute;top:50%;left:50%;width:62px;height:62px;border-radius:50%;background:#fff;color:var(--ink);transform:translate(-50%,-50%);display:grid;place-items:center;font-size:20px;box-shadow:0 10px 30px rgba(0,0,0,.3);pointer-events:none}
+.cmp .lb{position:absolute;top:22px;font-size:14px;font-weight:600;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);padding:7px 14px;border-radius:999px}
+.cmp .lb.l{left:22px}.cmp .lb.r{right:22px;background:var(--rasp)}
+.note{margin-top:14px;font-size:13px;color:rgba(255,255,255,.5)}
 
-.izy{background:var(--ink);color:#fff;text-align:center;padding:70px 24px}
-.izy h2{font-size:38px;margin-bottom:12px}
-.izy p{max-width:560px;margin:0 auto 26px;color:#c7ccd4}
-.izy .btn{background:#fff;color:var(--ink)}
-.izy small{display:block;margin-top:16px;color:#97a0ab;font-size:13px}
-footer{padding:28px 0;font-size:14px;color:var(--soft)}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* Buchung */
+.book{padding:120px 0;background:var(--blush2)}
+.book .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.book h2{font-size:clamp(44px,5vw,70px);line-height:1;margin-bottom:18px}
+.book .lead{color:var(--soft);font-size:19px;margin:0 0 26px}
+.stars{display:flex;align-items:center;gap:12px;font-weight:600}
+.stars span{color:var(--gold);font-size:22px;letter-spacing:2px}
+.panel{background:#fff;border-radius:30px;padding:32px;box-shadow:0 30px 80px rgba(169,38,81,.12)}
+.panel h3{font-size:24px;margin-bottom:18px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{font:600 15px "Instrument Sans";border:1.5px solid #ecdcd6;background:#fff;color:var(--ink);padding:10px 16px;border-radius:999px;cursor:pointer;transition:all .2s}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:20px}
+.day{font:inherit;border:1.5px solid #ecdcd6;background:#fff;border-radius:16px;padding:10px 0;cursor:pointer;text-align:center;font-size:13px;color:var(--soft);transition:all .2s}
+.day b{display:block;font:400 24px Gloock,serif;color:var(--ink)}
+.day[aria-pressed=true]{background:var(--rasp);border-color:var(--rasp);color:#fff}.day[aria-pressed=true] b{color:#fff}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:24px}
+.time{font:600 15px "Instrument Sans";border:1.5px solid #ecdcd6;background:#fff;border-radius:12px;padding:11px 0;cursor:pointer;transition:all .2s}
+.time:disabled{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.time[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.go{width:100%;justify-content:center}
+.ok{display:none;margin-top:18px;background:var(--blush2);border-radius:16px;padding:16px 18px;font-size:15px;animation:pop .6s cubic-bezier(.34,1.56,.64,1)}
+@keyframes pop{from{opacity:0;transform:scale(.9)}}
 
-/* Bewegung, dezent */
-.rv{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform 1.1s cubic-bezier(.16,1,.3,1)}
+/* Besuch */
+.visit{padding:110px 0;display:block}
+.visit .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.vc{background:#fff;border:1px solid #f0e2dd;border-radius:28px;padding:34px}
+.vc h3{font-size:26px;margin-bottom:14px}
+.vc table{width:100%;border-collapse:collapse;font-size:16px}
+.vc td{padding:6px 0}.vc td:last-child{text-align:right}
+.vc tr.today td{color:var(--rasp);font-weight:600}
+.vc .tel{font:400 32px Gloock,serif;color:var(--rasp);text-decoration:none;display:block;margin:6px 0 14px}
+.vc a.more{font-weight:600}
+
+/* Abschluss */
+.big{background:var(--night);color:#fff;text-align:center;padding:110px 24px 60px;overflow:hidden}
+.big h2{font-size:clamp(40px,5vw,64px);margin-bottom:16px}
+.big p{color:rgba(255,255,255,.72);max-width:560px;margin:0 auto 30px}
+.big small{display:block;margin-top:18px;color:rgba(255,255,255,.45);font-size:13px}
+.big .wm{font:400 clamp(120px,22vw,330px)/.8 Gloock,serif;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.18);margin-top:70px;white-space:nowrap}
+footer{background:var(--night);color:rgba(255,255,255,.5);font-size:13px;padding:0 0 30px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* Einblenden */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform 1.1s cubic-bezier(.16,1,.3,1)}
 .rv.in{opacity:1;transform:none}
-.load .hero .rv{opacity:1;transform:none}
-.hero .d1{transition-delay:.1s}.hero .d2{transition-delay:.2s}.hero .d3{transition-delay:.3s}
-.mirrors .m1{transform:scale(.9);opacity:0;transition:transform 1.4s cubic-bezier(.16,1,.3,1) .2s,opacity 1s .2s}
-.mirrors .m2{transform:scale(.8) translateY(30px);opacity:0;transition:transform 1.4s cubic-bezier(.16,1,.3,1) .45s,opacity 1s .45s}
-.sticker{opacity:0;transform:rotate(-40deg) scale(.6);transition:transform 1s cubic-bezier(.34,1.56,.64,1) .8s,opacity .6s .8s}
-.load .mirrors .m1,.load .mirrors .m2{transform:none;opacity:1}
-.load .sticker{opacity:1;transform:rotate(-12deg)}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv,.mirrors .m1,.mirrors .m2,.sticker{opacity:1!important;transform:none!important}}
+
+/* Schere als Mauszeiger */
+.cur{position:fixed;left:0;top:0;width:34px;height:34px;pointer-events:none;z-index:999;transform:translate(-100px,-100px);transition:width .2s,height .2s}
+.cur svg{width:100%;height:100%;filter:drop-shadow(0 2px 4px rgba(0,0,0,.35))}
+.cur.snip svg{animation:snip .3s}
+@keyframes snip{50%{transform:rotate(-18deg) scale(.9)}}
+@media (pointer:fine){body.cc,body.cc a,body.cc button,body.cc .cmp{cursor:none}}
+@media (pointer:coarse){.cur{display:none}}
 
 @media (max-width:900px){
- header nav{display:none}
- header .logo{height:40px}
- .hero{padding:20px 0 70px}
- .hero .wrap,.svc .grid,.vbox{grid-template-columns:1fr}
- .mirrors{height:380px;order:-1}
- .blob{width:360px;height:360px;right:-80px;top:-40px}
- .sticker{width:92px;height:92px;font-size:14px;left:6%}
- .pic{display:none}
- .list button{flex-direction:column;align-items:flex-start;gap:6px}
- .list button span{text-align:left}
- .cards{grid-template-columns:1fr}
- .vbox .l{padding:36px 26px}
- .vbox .r{min-height:340px}
- .svc,.why{padding:76px 0}
+ header nav{display:none}header .logo{height:36px}
+ .hero .wrap{grid-template-columns:1fr;padding-top:130px;gap:10px}
+ .orbit{max-width:330px;justify-self:center;order:-1}
+ .badge{width:96px;height:96px;font-size:13px}.badge b{font-size:22px}
+ .scroll{display:none}
+ .story{height:auto}
+ .stick{position:relative;height:auto;grid-template-columns:1fr}
+ .stick .imgs{height:62vw;clip-path:inset(0 20px round 24px);order:-1}
+ .stick .txt{padding:40px 26px 70px}
+ .steps{height:auto}.step{position:relative;opacity:1;transform:none;display:none}.step.on{display:block}
+ .cmp{aspect-ratio:4/5}
+ .book .grid,.visit .grid{grid-template-columns:1fr}
+ .days{grid-template-columns:repeat(3,1fr)}
+ .ba,.book,.visit{padding:80px 0}
 }
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.word span,.sub,.hero .row,.orbit .main,.rv{opacity:1!important;transform:none!important}.badge{transform:rotate(-14deg)!important}}
 </style>
 </head>
 <body>
 <div class="prev">Entwurf von <b>IZY Media</b> für das Haarstudio Regina: So könnte Ihre neue Website aussehen. Fotos und Texte sind Platzhalter. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
 
 <header id="hd"><div class="wrap">
-  <a href="#"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="Haarstudio Regina">
-  <g fill="none" stroke="#B3264F" stroke-width="3" stroke-linecap="round">
-    <path d="M10 46c6-14 14-22 24-24"/>
-    <path d="M16 50c7-15 16-24 27-26"/>
-    <path d="M22 54c8-16 18-26 30-28"/>
-  </g>
-  <text x="62" y="44" font-family="Gloock, Georgia, serif" font-size="38" fill="#1E2A38">Regina</text>
-  <text x="64" y="58" font-family="Instrument Sans, Arial, sans-serif" font-size="10.5" letter-spacing="1.5" fill="#1E2A38" opacity=".7">Haarstudio in Eltmann</text>
-</svg></a>
-  <nav><a href="#leistungen">Leistungen</a><a href="#warum">Über uns</a><a href="#termin">Termin &amp; Zeiten</a></nav>
-  <a class="btn" href="tel:095227080480">Anrufen</a>
+  <a href="#"><svg class="logo" viewBox="0 0 240 64" role="img" aria-label="Haarstudio Regina"><g fill="none" stroke="#D23A6A" stroke-width="3" stroke-linecap="round"><path d="M10 46c6-14 14-22 24-24"/><path d="M16 50c7-15 16-24 27-26"/><path d="M22 54c8-16 18-26 30-28"/></g><text x="62" y="44" font-family="Gloock, Georgia, serif" font-size="38" fill="#fff">Regina</text><text x="64" y="58" font-family="Instrument Sans, Arial" font-size="10.5" letter-spacing="1.5" fill="#fff" opacity=".7">Haarstudio in Eltmann</text></svg></a>
+  <nav><a href="#leistungen">Leistungen</a><a href="#vorher">Vorher &amp; Nachher</a><a href="#termin">Termin</a><a href="#besuch">Anfahrt</a></nav>
+  <a class="btn mag" href="#termin">Termin buchen</a>
 </div></header>
 
 <section class="hero">
-  <div class="blob" aria-hidden="true"></div>
   <div class="wrap">
     <div>
-      <div class="status rv" id="st"><i></i><span>Heute geöffnet</span></div>
-      <h1 class="rv d1">Ihr Friseur mitten <em>in Eltmann.</em></h1>
-      <p class="rv d2">Schneiden, Färben und Pflegen für die ganze Familie, mit Zeit für eine gute Beratung und einem netten Gespräch.</p>
-      <div class="row rv d3">
-        <a class="btn" href="tel:095227080480"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Termin vereinbaren</a>
-        <a class="btn out" href="#leistungen">Unsere Leistungen</a>
+      <div class="kicker" id="st"><i></i><span>Heute geöffnet</span></div>
+      <div class="word" aria-label="Regina"><span>R</span><span>e</span><span>g</span><span>i</span><span>n</span><span>a</span></div>
+      <p class="sub">Ihr <b>Haarstudio in Eltmann.</b> Schneiden, Färben und Pflegen mit Zeit für Sie, mitten am Johannes-Nas-Platz.</p>
+      <div class="row"><a class="btn mag" href="#termin">Termin online buchen</a><a class="btn ghost mag" href="tel:095227080480">09522 7080480</a></div>
+    </div>
+    <div class="orbit" aria-hidden="true">
+      <div class="ring"></div>
+      <div class="main"><img src="h5.jpg" alt=""></div>
+      <div class="sat"><div class="a"><img src="h8.jpg" alt=""></div><div class="b"><img src="h2.jpg" alt=""></div></div>
+      <div class="badge"><div><b>4,9 ★</b>bei Google</div></div>
+    </div>
+  </div>
+  <div class="scroll"><i></i>Scrollen</div>
+</section>
+
+<div class="mq" aria-hidden="true"><div><span>Schneiden</span><em>Färben</em><span>Strähnen</span><em>Pflege</em><span>Styling</span><em>Hochsteckfrisur</em><span>Schneiden</span><em>Färben</em><span>Strähnen</span><em>Pflege</em><span>Styling</span><em>Hochsteckfrisur</em></div></div>
+
+<section class="story" id="leistungen">
+  <div class="stick">
+    <div class="txt">
+      <div class="num" id="snum">01 / 04</div>
+      <div class="steps">
+        <div class="step on"><h2>Schneiden.</h2><p>Für Damen, Herren und Kinder. Wir beraten Sie ehrlich, welcher Schnitt wirklich zu Ihnen passt.</p></div>
+        <div class="step"><h2>Färben.</h2><p>Vom Ansatz bis zur kompletten Typveränderung, mit Farben, die Ihr Haar schonen.</p></div>
+        <div class="step"><h2>Pflegen.</h2><p>Pflegebehandlung mit Kopfmassage. Für glänzendes Haar und ein paar ruhige Minuten.</p></div>
+        <div class="step"><h2>Stylen.</h2><p>Föhnen, Locken und Hochstecken, für jeden Tag oder Ihren großen Anlass.</p></div>
       </div>
+      <div class="bar" id="sbar"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
     </div>
-    <div class="mirrors" aria-hidden="true">
-      <div class="m1"><img src="h5.jpg" alt=""></div>
-      <div class="m2"><img src="h8.jpg" alt=""></div>
-      <div class="sticker">Johannes-<br>Nas-Platz 4</div>
-    </div>
+    <div class="imgs" id="simgs"><img class="on" src="h2.jpg" alt=""><img src="h5.jpg" alt=""><img src="h0.jpg" alt=""><img src="h8.jpg" alt=""></div>
   </div>
 </section>
 
-<section class="svc" id="leistungen">
+<section class="ba" id="vorher">
   <div class="wrap">
-    <h2 class="rv">Was wir für Sie tun</h2>
-    <p class="intro rv">Für Damen, Herren und Kinder. Fragen Sie uns einfach, wir beraten Sie gern.</p>
-    <div class="grid">
-      <ul class="list rv" id="list">
-        <li class="on"><button type="button" data-i="0">Schneiden <span>Damen, Herren und Kinder</span></button></li>
-        <li><button type="button" data-i="1">Färben <span>Ansatz, Komplettfarbe und Strähnen</span></button></li>
-        <li><button type="button" data-i="2">Pflege <span>Pflegebehandlung mit Kopfmassage</span></button></li>
-        <li><button type="button" data-i="3">Styling <span>Föhnen, Locken und Hochstecken</span></button></li>
-      </ul>
-      <div class="pic" aria-hidden="true">
-        <img class="on" src="h2.jpg" alt=""><img src="h5.jpg" alt=""><img src="h0.jpg" alt=""><img src="h8.jpg" alt="">
-      </div>
+    <div class="head"><h2 class="rv">Vorher.<br>Nachher.</h2><p class="rv">Ziehen Sie den Regler und sehen Sie den Unterschied. Hier zeigen wir Ihre echten Ergebnisse aus dem Salon.</p></div>
+    <div class="cmp rv" id="cmp">
+      <img class="before" src="h5.jpg" alt="Vorher">
+      <img class="after" id="after" src="h5.jpg" alt="Nachher">
+      <span class="line" id="cline"></span><span class="knob" id="knob">⟷</span>
+      <span class="lb l">Vorher</span><span class="lb r">Nachher</span>
+    </div>
+    <div class="note">Beispielbild. Auf der fertigen Seite stehen hier Ihre eigenen Vorher-Nachher-Fotos.</div>
+  </div>
+</section>
+
+<section class="book" id="termin">
+  <div class="wrap grid">
+    <div>
+      <h2 class="rv">Termin buchen, auch um 23 Uhr.</h2>
+      <p class="lead rv">Ihre Kundinnen suchen sich online einen freien Termin aus, wann immer es ihnen passt. Sie bekommen die Anfrage direkt aufs Handy.</p>
+      <div class="stars rv"><span>★★★★★</span>4,9 von 5 Sternen bei Google</div>
+    </div>
+    <div class="panel rv">
+      <h3>Was dürfen wir machen?</h3>
+      <div class="chips" id="chips"><button class="chip" aria-pressed="true">Damen</button><button class="chip" aria-pressed="false">Herren</button><button class="chip" aria-pressed="false">Kinder</button><button class="chip" aria-pressed="false">Farbe</button><button class="chip" aria-pressed="false">Strähnen</button></div>
+      <div class="days" id="days"></div>
+      <div class="times" id="times"></div>
+      <button class="btn go mag" id="go" type="button">Termin anfragen</button>
+      <div class="ok" id="ok" role="status"></div>
     </div>
   </div>
 </section>
 
-<section class="why" id="warum">
-  <div class="wrap">
-    <h2 class="rv">Darum kommen unsere Kunden gern wieder</h2>
-    <div class="cards">
-      <div class="card rv"><svg viewBox="0 0 44 44" fill="none" stroke="#B3264F" stroke-width="2.4" stroke-linecap="round"><circle cx="22" cy="22" r="17"/><path d="M22 12v10l7 5"/></svg><h3>Zeit für Sie</h3><p>Wir nehmen uns Zeit für die Beratung, damit am Ende alles genau so ist, wie Sie es möchten.</p></div>
-      <div class="card rv"><svg viewBox="0 0 44 44" fill="none" stroke="#1E2A38" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30h28M12 30V18l10-8 10 8v12M18 30v-7h8v7"/></svg><h3>Parken vor der Tür</h3><p>Parkplätze direkt am Salon, mitten in Eltmann am Johannes-Nas-Platz.</p></div>
-      <div class="card rv"><svg viewBox="0 0 44 44" fill="none" stroke="#1E2A38" stroke-width="2.4" stroke-linecap="round"><circle cx="15" cy="16" r="5"/><circle cx="29" cy="16" r="5"/><path d="M6 34c1-6 5-9 9-9s8 3 9 9M20 34c1-6 5-9 9-9s8 3 9 9"/></svg><h3>Für die ganze Familie</h3><p>Ob Kinderschnitt, Herrenschnitt oder neue Farbe: Bei uns ist jeder willkommen.</p></div>
-    </div>
+<section class="visit" id="besuch">
+  <div class="wrap grid">
+    <div class="vc rv"><h3>Öffnungszeiten</h3><table id="hours">
+      <tr data-d="1"><td>Montag</td><td>geschlossen</td></tr><tr data-d="2"><td>Dienstag</td><td>9 bis 17 Uhr</td></tr><tr data-d="3"><td>Mittwoch</td><td>9 bis 17 Uhr</td></tr><tr data-d="4"><td>Donnerstag</td><td>9 bis 17 Uhr</td></tr><tr data-d="5"><td>Freitag</td><td>9 bis 18 Uhr</td></tr><tr data-d="6"><td>Samstag</td><td>8 bis 12:30 Uhr</td></tr><tr data-d="0"><td>Sonntag</td><td>geschlossen</td></tr></table></div>
+    <div class="vc rv"><h3>Anrufen</h3><a class="tel" href="tel:095227080480">09522 7080480</a><p style="margin:0;color:var(--soft)">Wir freuen uns auf Ihren Anruf.</p></div>
+    <div class="vc rv"><h3>So finden Sie uns</h3><p style="margin:0 0 14px">Johannes-Nas-Platz 4<br>97483 Eltmann</p><p style="margin:0 0 14px;color:var(--soft)">Parkplätze direkt vor dem Salon.</p><a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=Haarstudio+Regina+Eltmann" target="_blank" rel="noopener">Route planen</a></div>
   </div>
 </section>
 
-<section class="visit" id="termin">
-  <div class="wrap">
-    <div class="vbox rv">
-      <div class="l">
-        <h2>Termin vereinbaren</h2>
-        <p>Rufen Sie uns einfach an, wir finden einen passenden Termin für Sie.</p>
-        <a class="tel" href="tel:095227080480">09522 7080480</a>
-        <table class="hours" id="hours">
-          <tr data-d="1"><td>Montag</td><td>geschlossen</td></tr>
-          <tr data-d="2"><td>Dienstag</td><td>9 bis 17 Uhr</td></tr>
-          <tr data-d="3"><td>Mittwoch</td><td>9 bis 17 Uhr</td></tr>
-          <tr data-d="4"><td>Donnerstag</td><td>9 bis 17 Uhr</td></tr>
-          <tr data-d="5"><td>Freitag</td><td>9 bis 18 Uhr</td></tr>
-          <tr data-d="6"><td>Samstag</td><td>8 bis 12:30 Uhr</td></tr>
-          <tr data-d="0"><td>Sonntag</td><td>geschlossen</td></tr>
-        </table>
-      </div>
-      <div class="r">
-        <img src="h0.jpg" alt="" loading="lazy">
-        <div class="addr"><div><b>Haarstudio Regina</b><span>Johannes-Nas-Platz 4, 97483 Eltmann</span></div><a href="https://www.google.com/maps/search/?api=1&amp;query=Haarstudio+Regina+Eltmann" target="_blank" rel="noopener">Route planen</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="izy">
+<section class="big">
   <h2>Gefällt Ihnen der Entwurf?</h2>
   <p>Diese Vorschau hat IZY Media aus Eltmann für das Haarstudio Regina gestaltet. Wir passen Fotos, Texte und Farben gemeinsam mit Ihnen an. Das Kennenlernen ist kostenlos.</p>
-  <a class="btn" href="https://izy-media.de/#kontakt">Kostenlos beraten lassen</a>
+  <a class="btn light mag" href="https://izy-media.de/#kontakt">Kostenlos beraten lassen</a>
   <small>izymedia.kontakt@gmail.com · izy-media.de</small>
+  <div class="wm" aria-hidden="true">Regina</div>
 </section>
 <footer><div class="wrap"><span>Haarstudio Regina · Johannes-Nas-Platz 4 · 97483 Eltmann</span><span>Entwurf von <a href="https://izy-media.de">IZY Media</a> · Fotos: Unsplash</span></div></footer>
 
+<div class="cur" id="cur" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="2"><circle cx="8" cy="24" r="4" fill="#D23A6A"/><circle cx="24" cy="24" r="4" fill="#D23A6A"/><path d="M11 21 25 4M21 21 7 4" stroke-linecap="round"/></svg></div>
+
 <script>
 (function(){
-  var d=new Date(),w=d.getDay(),h=d.getHours()+d.getMinutes()/60;
-  var O={2:[9,17],3:[9,17],4:[9,17],5:[9,18],6:[8,12.5]},st=document.getElementById('st');
-  var o=O[w];
-  if(o&&h>=o[0]&&h<o[1]){st.lastChild.textContent='Jetzt geöffnet bis '+String(o[1]).replace('.5',':30')+' Uhr';}
-  else{st.classList.add('zu');var n=w,k=0;do{n=(n+1)%7;k++;}while(!O[n]&&k<8);var names=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
-    st.lastChild.textContent=(o&&h<o[0])?'Öffnet heute um '+o[0]+' Uhr':'Wieder geöffnet am '+names[n];}
+  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* Status */
+  var d=new Date(),w=d.getDay(),h=d.getHours()+d.getMinutes()/60,O={2:[9,17],3:[9,17],4:[9,17],5:[9,18],6:[8,12.5]},o=O[w],st=document.getElementById('st'),N=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+  if(o&&h>=o[0]&&h<o[1])st.lastChild.textContent='Jetzt geöffnet bis '+String(o[1]).replace('.5',':30')+' Uhr';
+  else{st.classList.add('zu');var n=w,k=0;do{n=(n+1)%7;k++;}while(!O[n]&&k<8);st.lastChild.textContent=(o&&h<o[0])?'Öffnet heute um '+o[0]+' Uhr':'Wieder geöffnet am '+N[n];}
   var tr=document.querySelector('#hours tr[data-d="'+w+'"]');if(tr)tr.classList.add('today');
-  var btns=document.querySelectorAll('#list button'),imgs=document.querySelectorAll('.pic img');
-  btns.forEach(function(b){function go(){btns.forEach(function(x){x.parentNode.classList.toggle('on',x===b);});imgs.forEach(function(im,i){im.classList.toggle('on',i==b.dataset.i);});}b.addEventListener('mouseenter',go);b.addEventListener('focus',go);b.addEventListener('click',go);});
-  var hd=document.getElementById('hd');addEventListener('scroll',function(){hd.classList.toggle('stuck',scrollY>10);},{passive:true});
+  /* Start */
+  document.querySelectorAll('.word span').forEach(function(s,i){s.style.transitionDelay=(.08*i+.1)+'s';});
+  requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('ready');});});
+  /* Kopf */
+  var hd=document.getElementById('hd');
+  /* Scroll-Geschichte */
+  var story=document.querySelector('.story'),steps=document.querySelectorAll('.step'),simg=document.querySelectorAll('#simgs img'),bars=document.querySelectorAll('#sbar b'),snum=document.getElementById('snum'),cur=-1;
+  function onScroll(){
+    var ph=document.querySelector('.prev').offsetHeight;hd.classList.toggle('stuck',scrollY>ph);hd.style.top=Math.max(0,ph-scrollY)+'px';
+    if(innerWidth>900){
+      var r=story.getBoundingClientRect(),total=story.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,-r.top/total)),i=Math.min(3,Math.floor(p*4));
+      bars.forEach(function(b,k){var v=Math.min(1,Math.max(0,p*4-k));b.style.transform='scaleX('+v+')';});
+      setStep(i);
+    }
+  }
+  function setStep(i){if(i===cur)return;cur=i;steps.forEach(function(s,k){s.classList.toggle('on',k===i);});simg.forEach(function(s,k){s.classList.toggle('on',k===i);});snum.textContent='0'+(i+1)+' / 04';}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  if(innerWidth<=900){var mi=0;setInterval(function(){mi=(mi+1)%4;setStep(mi);bars.forEach(function(b,k){b.style.transform='scaleX('+(k<=mi?1:0)+')';});},3500);bars[0].style.transform='scaleX(1)';}
+  /* Vorher/Nachher */
+  var cmp=document.getElementById('cmp'),af=document.getElementById('after'),ln=document.getElementById('cline'),kn=document.getElementById('knob'),drag=false;
+  function setX(x){var r=cmp.getBoundingClientRect(),p=Math.min(100,Math.max(0,(x-r.left)/r.width*100));af.style.clipPath='inset(0 0 0 '+p+'%)';ln.style.left=p+'%';kn.style.left=p+'%';}
+  cmp.addEventListener('pointerdown',function(e){drag=true;setX(e.clientX);});addEventListener('pointerup',function(){drag=false;});
+  cmp.addEventListener('pointermove',function(e){if(drag||e.pointerType==='mouse')setX(e.clientX);});
+  if(!rm){var io0=new IntersectionObserver(function(es){if(es[0].isIntersecting){io0.disconnect();var t0=null;(function a(t){if(!t0)t0=t;var q=(t-t0)/1800;if(q>1)return;var r=cmp.getBoundingClientRect();setX(r.left+r.width*(.5+Math.sin(q*Math.PI*2)*.3));requestAnimationFrame(a);})(performance.now());}},{threshold:.6});io0.observe(cmp);}
+  /* Buchung */
+  var days=document.getElementById('days'),times=document.getElementById('times'),sel={d:null,t:null,s:'Damen'},list=[],x=new Date(),NS=['So','Mo','Di','Mi','Do','Fr','Sa'];
+  while(list.length<6){x.setDate(x.getDate()+1);if(O[x.getDay()])list.push(new Date(x));}
+  function press(group,el){[].forEach.call(group.children,function(c){c.setAttribute('aria-pressed',c===el);});}
+  list.forEach(function(dd,i){var b=document.createElement('button');b.className='day';b.setAttribute('aria-pressed','false');b.innerHTML=NS[dd.getDay()]+'<b>'+dd.getDate()+'.</b>';b.onclick=function(){sel.d=dd;press(days,b);slots(i);};days.appendChild(b);});
+  function slots(seed){times.innerHTML='';var sat=sel.d.getDay()===6,S=sat?['8:00','9:00','10:00','11:00']:['9:00','10:00','11:00','13:00','14:00','15:00','16:00','16:30'];
+    S.forEach(function(t,k){var b=document.createElement('button');b.className='time';b.textContent=t;b.setAttribute('aria-pressed','false');if((k*5+seed*3)%4===0)b.disabled=true;b.onclick=function(){sel.t=t;press(times,b);};times.appendChild(b);});}
+  days.firstChild.click();
+  document.querySelectorAll('#chips .chip').forEach(function(c){c.onclick=function(){sel.s=c.textContent;press(c.parentNode,c);};});
+  document.getElementById('go').onclick=function(){var ok=document.getElementById('ok');ok.style.display='block';ok.innerHTML=sel.t?'<b>Fast geschafft!</b> '+sel.s+' am '+NS[sel.d.getDay()]+', '+sel.d.getDate()+'.'+(sel.d.getMonth()+1)+'. um '+sel.t+' Uhr. Auf der fertigen Seite kommt Ihre Anfrage jetzt direkt im Salon an.':'Bitte wählen Sie noch eine Uhrzeit.';};
+  /* Einblenden */
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -10% 0px'});
-  document.querySelectorAll('section:not(.hero) .rv').forEach(function(el,i){io.observe(el);});
-  document.querySelectorAll('.cards .card').forEach(function(c,i){c.style.transitionDelay=(i*120)+'ms';});
-  requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('load');});});
+  document.querySelectorAll('.rv').forEach(function(el,i){io.observe(el);});
+  document.querySelectorAll('.visit .vc').forEach(function(c,i){c.style.transitionDelay=(i*120)+'ms';});
+  /* Magnetische Buttons + Scheren-Zeiger */
+  if(matchMedia('(pointer:fine)').matches&&!rm){
+    document.querySelectorAll('.mag').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.25)+'px,'+((e.clientY-r.top-r.height/2)*.35)+'px)';});b.addEventListener('mouseleave',function(){b.style.transform='';});});
+    var c=document.getElementById('cur'),cx=-300,cy=-300,tx=-300,ty=-300;document.body.classList.add('cc');
+    addEventListener('mousemove',function(e){tx=e.clientX;ty=e.clientY;});
+    addEventListener('mousedown',function(){c.classList.remove('snip');void c.offsetWidth;c.classList.add('snip');});
+    (function loop(){cx+=(tx-cx)*.35;cy+=(ty-cy)*.35;c.style.transform='translate('+(cx-6)+'px,'+(cy-6)+'px)';requestAnimationFrame(loop);})();
+  }
 })();
 </script>
 </body>
