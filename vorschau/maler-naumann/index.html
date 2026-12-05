@@ -1,0 +1,179 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Entwurf für Maler Naumann – IZY Media</title><meta name="robots" content="noindex, nofollow"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><style>
+@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+:root{--slate:#16263F;--slate2:#22375A;--zinc:#C9D2E0;--paper:#F4F5F7;--copper:#E0A526;--copper-d:#B98512}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--slate);font:400 17px/1.6 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.demo{background:#000;color:#cfd5d8;font-size:13px;text-align:center;padding:9px 16px}
+.demo a{color:#fff;font-weight:600}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--copper);color:#fff;text-decoration:none;font:600 16px Archivo,sans-serif;padding:16px 26px;border-radius:4px;border:0;cursor:pointer}
+.btn:hover{background:var(--copper-d)}
+.btn.line{background:none;box-shadow:inset 0 0 0 2px currentColor;color:#fff}
+.btn.line:hover{background:#fff;color:var(--slate)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+
+/* Header + Hero */
+.hero{position:relative;min-height:min(92vh,820px);color:#fff;display:flex;flex-direction:column;background:linear-gradient(90deg,rgba(18,25,29,.92) 0%,rgba(18,25,29,.7) 45%,rgba(18,25,29,.15) 100%),url(p11.jpg) center/cover}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;font-size:20px;letter-spacing:-.01em;line-height:1}
+.logo svg{width:38px;height:38px}
+.logo small{display:block;font-weight:400;font-size:12px;letter-spacing:0;opacity:.75;margin-top:3px}
+nav{display:flex;gap:30px;align-items:center;font-size:15px}
+nav a{text-decoration:none;opacity:.85}
+nav a:hover{opacity:1}
+.hero>.wrap{width:100%}
+.hero .inner{flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:40px;padding-bottom:70px}
+.hero h1{font-weight:900;font-size:clamp(52px,8.6vw,124px);line-height:.88;letter-spacing:-.035em;margin:0 0 30px;max-width:9ch}
+.hero p{font-size:20px;max-width:470px;margin:0 0 34px;color:#dfe4e6}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.storm{background:var(--copper);color:#fff}
+.storm .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+.storm strong{font-size:19px}
+.storm span{opacity:.9}
+.storm a{color:#fff;font-weight:600}
+
+section{padding:100px 0}
+h2{font-weight:900;font-size:clamp(38px,5vw,66px);line-height:.95;letter-spacing:-.03em;margin:0 0 20px}
+.lede{font-size:19px;color:#4d5b61;max-width:560px;margin:0 0 56px}
+
+/* Leistungen */
+.svc{display:grid;grid-template-columns:1.25fr 1fr;gap:0;margin-bottom:28px;background:#fff;border-radius:6px;overflow:hidden}
+.svc:nth-child(even){grid-template-columns:1fr 1.25fr}
+.svc:nth-child(even) .ph{order:2}
+.svc .ph img{width:100%;height:100%;min-height:340px;object-fit:cover}
+.svc .tx{padding:44px 46px}
+.svc h3{font-weight:800;font-size:30px;letter-spacing:-.02em;margin:0 0 12px}
+.svc p{color:#4d5b61;margin:0 0 20px}
+.svc ul{margin:0;padding:0;list-style:none;columns:2;column-gap:24px}
+.svc li{padding:7px 0 7px 22px;position:relative;break-inside:avoid;font-size:16px}
+.svc li::before{content:"";position:absolute;left:0;top:15px;width:10px;height:3px;background:var(--copper)}
+
+/* Ablauf */
+.steps{background:var(--slate);color:#fff}
+.steps .lede{color:#aab5ba}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:#3a4a52;border:2px solid #3a4a52}
+.st div{background:var(--slate);padding:32px 28px}
+.st b{display:block;font-size:56px;font-weight:900;line-height:1;color:var(--copper);margin-bottom:22px}
+.st h3{margin:0 0 8px;font-size:21px;font-weight:800}
+.st p{margin:0;color:#aab5ba;font-size:16px}
+
+/* Gebiet + Anfrage */
+.req{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 36px}
+.towns span{background:#fff;border:1px solid #d9dedf;border-radius:4px;padding:7px 13px;font-size:15px}
+.contact p{margin:0 0 6px}
+.contact b{font-weight:800}
+form{background:#fff;border-radius:6px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form .full{grid-column:1/-1}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:7px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #cfd6d8;border-radius:4px;background:var(--paper);color:var(--slate)}
+textarea{min-height:110px;resize:vertical}
+.drop{border:1.5px dashed #b9c2c5;border-radius:4px;padding:18px;text-align:center;color:#5d6b71;font-size:15px}
+.ok{display:none;grid-column:1/-1;background:#F6E7DC;border-radius:4px;padding:14px 16px;font-size:15px}
+footer{background:#000;color:#9aa4a8;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#fff}
+
+/* --- Animationen --- */
+.js [data-r]{opacity:0;transform:translateY(42px);transition:opacity .9s ease,transform 1.2s cubic-bezier(.16,1,.3,1),clip-path 1.3s cubic-bezier(.77,0,.18,1)}
+.js [data-r].in{opacity:1;transform:none}
+.js [data-r=clip]{opacity:1;transform:none;clip-path:inset(100% 0 0 0)}
+.js [data-r=clip].in{clip-path:inset(0 0 0 0)}
+.js [data-r=left]{transform:translateX(-50px)}
+.js [data-r=zoom]{transform:scale(.92)}
+.js [data-r=zoom].in,.js [data-r=left].in{transform:none}
+.pxw{overflow:hidden}
+[data-px]{will-change:transform;transform:scale(1.12)}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}
+.ln>span{display:block;transform:translateY(110%);transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.loaded .ln>span{transform:none}
+.ld{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
+.loaded .ld{opacity:1;transform:none}
+.mq{overflow:hidden;white-space:nowrap}
+.mq>div{display:inline-flex;animation:mq 38s linear infinite}
+.mq:hover>div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+[data-sticky]{position:sticky;top:0;z-index:50;transition:background .4s,box-shadow .4s,backdrop-filter .4s}
+.rm *{animation:none!important;transition:none!important}
+.rm .ln>span,.rm .ld{transform:none;opacity:1}
+
+.hero{background:none!important;overflow:hidden;isolation:isolate}
+.hbg{position:absolute;inset:0;z-index:-1}
+.hbg img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);transition:transform 6s cubic-bezier(.16,1,.3,1)}
+.loaded .hbg img{transform:scale(1.02)}
+.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,25,29,.92) 0%,rgba(18,25,29,.7) 45%,rgba(18,25,29,.15) 100%)}
+.hero h1 .ln:nth-child(2)>span{transition-delay:.12s}.hero h1 .ln:nth-child(3)>span{transition-delay:.24s}
+.storm{transform:translateY(100%);transition:transform 1s cubic-bezier(.16,1,.3,1) .9s}
+.loaded .storm{transform:none}
+.nums{background:#fff;border-bottom:1px solid #dfe3e4}
+.nums .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:44px;padding-bottom:44px}
+.nums b{display:block;font-weight:900;font-size:clamp(44px,5vw,72px);line-height:1;letter-spacing:-.04em;color:var(--slate)}
+.nums b i{font-style:normal;color:var(--copper)}
+.nums span{color:#5d6b71;font-size:16px}
+.nums b span{color:inherit;font-size:inherit}
+.svc .ph{overflow:hidden;position:relative}
+.svc .ph::after{content:"";position:absolute;inset:0;background:var(--copper);transform-origin:right;transition:transform 1.1s cubic-bezier(.77,0,.18,1) .1s}
+.svc.in .ph::after{transform:scaleX(0)}
+.svc .ph img{transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
+.svc:hover .ph img{transform:scale(1.06)!important}
+.svc li{opacity:0;transform:translateX(-14px);transition:opacity .6s,transform .8s cubic-bezier(.16,1,.3,1)}
+.svc.in li{opacity:1;transform:none}
+.svc.in li:nth-child(2){transition-delay:.1s}.svc.in li:nth-child(3){transition-delay:.2s}.svc.in li:nth-child(4){transition-delay:.3s}
+.st div{transition:background .3s}
+.st div:hover{background:var(--slate2)}
+.st b{display:inline-block;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.st div:hover b{transform:translateY(-6px)}
+.btn{transition:background .25s,transform .25s}
+.btn:hover{transform:translateY(-2px)}
+@media (max-width:900px){.nums .wrap{grid-template-columns:1fr 1fr 1fr;gap:12px}.nums span{font-size:13px}.hbg::after{background:linear-gradient(180deg,rgba(18,25,29,.55),rgba(18,25,29,.9))}}
+@media (max-width:900px){
+ nav .btn{padding:11px 14px;font-size:14px;white-space:nowrap}.logo{font-size:17px}
+ nav a:not(.btn){display:none}
+ .svc,.svc:nth-child(even){grid-template-columns:1fr}
+ .svc:nth-child(even) .ph{order:0}
+ .svc .ph img{min-height:240px;max-height:300px}
+ .svc .tx{padding:30px 26px}
+ .st{grid-template-columns:1fr 1fr}
+ .req{grid-template-columns:1fr;gap:40px}
+ form{grid-template-columns:1fr;padding:26px}
+ section{padding:72px 0}
+ .hero{background:linear-gradient(180deg,rgba(18,25,29,.55),rgba(18,25,29,.9)),url(p11.jpg) 70% center/cover}
+}
+@media (max-width:520px){.st{grid-template-columns:1fr}.svc ul{columns:1}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.nm{display:inline-block;border:1.5px dashed currentColor;border-radius:8px;padding:.05em .35em;line-height:1.15;opacity:.92}
+
+.prev{background:#111;color:#eee;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:10px 16px}
+.prev b{color:#fff}.prev a{color:#fff;font-weight:700;margin-left:8px;white-space:nowrap}
+.izy{background:#111;color:#fff;text-align:center;padding:70px 24px}
+.izy h2{color:#fff;margin:0 0 14px}
+.izy p{max-width:560px;margin:0 auto 26px;color:#cfcfcf;font-size:18px}
+.izy a.cta{display:inline-block;background:#fff;color:#111;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:999px}
+.izy small{display:block;margin-top:16px;color:#9a9a9a;font-size:13px}
+.hero h1{max-width:none}</style></head><body><div class="prev">Entwurf von <b>IZY Media</b> für Maler Naumann: So könnte eure neue Website aussehen. Texte und Bilder sind Platzhalter. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
+<div class="hero"><div class="hbg"><img src="p11.jpg" alt="" width="1600" height="1067"></div><div class="wrap"><header>
+<a class="logo" href="#"><span>MALER NAUMANN<small>Malerbetrieb in Eltmann</small></span></a>
+<nav><a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#anfrage">Kontakt</a><a class="btn" href="#anfrage">Anfrage senden</a></nav></header></div>
+<div class="wrap inner"><h1><span class="ln"><span>Farbe,</span></span><span class="ln"><span>die bleibt.</span></span></h1><p class="ld" style="--d:450ms">Malerarbeiten in Eltmann und Umgebung. Sauber, zuverlässig und zu einem fairen Preis.</p>
+<div class="row ld" style="--d:600ms"><a class="btn" href="#anfrage">Anfrage senden</a><a class="btn line" href="#leistungen">Unsere Leistungen</a></div></div></div>
+<div class="storm"><div class="wrap"><div><strong>Neue Farbe gewünscht?</strong> <span>Wir beraten euch gerne vor Ort.</span></div><a href="#anfrage">Jetzt anfragen</a></div></div>
+<section id="leistungen"><div class="wrap"><h2 data-r>Was wir machen</h2><p class="lede" data-r>Von der Wohnung bis zur Fassade. Wir bringen Farbe in euer Zuhause.</p><div class="svc" data-r><div class="ph"><img data-px="0.1" src="p7.jpg" alt="" width="1600" height="1067" loading="lazy"></div><div class="tx"><h3>Innenräume</h3><p>Wände und Decken streichen, sauber abgeklebt und ordentlich hinterlassen.</p><ul><li>Streichen</li><li>Tapezieren</li><li>Lackieren</li><li>Spachteln</li></ul></div></div><div class="svc" data-r><div class="ph"><img data-px="0.1" src="p3.jpg" alt="" width="1600" height="1067" loading="lazy"></div><div class="tx"><h3>Farbberatung</h3><p>Wir helfen euch, die passenden Farben für eure Räume zu finden.</p><ul><li>Farbkonzepte</li><li>Muster</li><li>Beratung</li><li>Materialien</li></ul></div></div><div class="svc" data-r><div class="ph"><img data-px="0.1" src="p9.jpg" alt="" width="1600" height="1067" loading="lazy"></div><div class="tx"><h3>Fassade</h3><p>Frische Farbe für außen, die Wind und Wetter lange standhält.</p><ul><li>Fassadenanstrich</li><li>Ausbesserung</li><li>Holzschutz</li><li>Reinigung</li></ul></div></div></div></section>
+<section class="steps" id="ablauf"><div class="wrap"><h2 data-r>So läuft es ab</h2><p class="lede" data-r>Unkompliziert, pünktlich und mit klarem Preis.</p>
+<div class="st" data-stagger="130"><div><b>1</b><h3>Anfrage</h3><p>Ihr schreibt uns oder ruft an. Ein Foto hilft schon viel.</p></div><div><b>2</b><h3>Termin vor Ort</h3><p>Wir schauen uns alles an und beraten euch.</p></div><div><b>3</b><h3>Angebot</h3><p>Ihr bekommt ein klares Angebot ohne versteckte Kosten.</p></div><div><b>4</b><h3>Ausführung</h3><p>Sauber, zuverlässig und so, wie besprochen.</p></div></div></div></section>
+<section id="anfrage"><div class="wrap req"><div><h2 data-r>Anfrage senden</h2><p class="lede" data-r style="margin-bottom:0">Wir sind in Eltmann und Umgebung für euch unterwegs:</p>
+<div class="towns" data-stagger="60"><span>Eltmann</span><span>Ebelsbach</span><span>Haßfurt</span><span>Zeil am Main</span><span>Sand am Main</span><span>Knetzgau</span><span>Bamberg</span></div>
+<div class="contact"><p><b>Maler Naumann</b></p><p>Lärchenweg 12, 97483 Eltmann</p><p style="margin-top:14px"><a href="tel:09522708208">09522 708208</a></p><p style="margin-top:14px">Mo bis Fr, 9 bis 17 Uhr</p></div></div>
+<form id="f" novalidate data-r><div class="full"><label for="art">Worum geht es?</label><select id="art"><option>Innenräume streichen</option><option>Tapezieren</option><option>Fassade</option><option>Farbberatung</option><option>Etwas anderes</option></select></div>
+<div><label for="n">Name</label><input id="n" autocomplete="name"></div><div><label for="o">Ort</label><input id="o" placeholder="z. B. Eltmann"></div>
+<div class="full"><label for="m">Beschreibung</label><textarea id="m" placeholder="Was habt ihr vor?"></textarea></div>
+<div class="full"><button class="btn" type="submit" style="width:100%">Anfrage senden</button></div><div class="ok" id="ok" role="status">Das ist ein Entwurf. Auf der fertigen Seite käme eure Anfrage direkt im Postfach an.</div></form></div></section>
+<section class="izy"><h2>Gefällt euch der Entwurf?</h2><p>Diese Vorschau haben wir von IZY Media aus Eltmann für Maler Naumann gebaut. Wir passen Texte, Bilder und Farben gemeinsam mit euch an. Das Kennenlernen ist kostenlos.</p><a class="cta" href="https://izy-media.de/#kontakt">Kostenlos beraten lassen</a><small>izymedia.kontakt@gmail.com · izy-media.de</small></section>
+<footer><div class="wrap"><span>Maler Naumann</span><span>Entwurf von <a href="https://izy-media.de">IZY Media</a>. Fotos: Unsplash.</span></div></footer>
+<script src="../../beispiele/anim.js"></script><script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});</script></body></html>
