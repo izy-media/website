@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="Haarstudio Regina">
+  <g fill="none" stroke="#B3264F" stroke-width="3" stroke-linecap="round">
+    <path d="M10 46c6-14 14-22 24-24"/>
+    <path d="M16 50c7-15 16-24 27-26"/>
+    <path d="M22 54c8-16 18-26 30-28"/>
+  </g>
+  <text x="62" y="44" font-family="Gloock, Georgia, serif" font-size="38" fill="#1E2A38">Regina</text>
+  <text x="64" y="58" font-family="Instrument Sans, Arial, sans-serif" font-size="10.5" letter-spacing="1.5" fill="#1E2A38" opacity=".7">Haarstudio in Eltmann</text>
+</svg>
