@@ -88,6 +88,59 @@ textarea{min-height:110px;resize:vertical}
 footer{background:#000;color:#9aa4a8;font-size:14px;padding:30px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer a{color:#fff}
+
+/* --- Animationen --- */
+.js [data-r]{opacity:0;transform:translateY(42px);transition:opacity .9s ease,transform 1.2s cubic-bezier(.16,1,.3,1),clip-path 1.3s cubic-bezier(.77,0,.18,1)}
+.js [data-r].in{opacity:1;transform:none}
+.js [data-r=clip]{opacity:1;transform:none;clip-path:inset(100% 0 0 0)}
+.js [data-r=clip].in{clip-path:inset(0 0 0 0)}
+.js [data-r=left]{transform:translateX(-50px)}
+.js [data-r=zoom]{transform:scale(.92)}
+.js [data-r=zoom].in,.js [data-r=left].in{transform:none}
+.pxw{overflow:hidden}
+[data-px]{will-change:transform;transform:scale(1.12)}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}
+.ln>span{display:block;transform:translateY(110%);transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.loaded .ln>span{transform:none}
+.ld{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
+.loaded .ld{opacity:1;transform:none}
+.mq{overflow:hidden;white-space:nowrap}
+.mq>div{display:inline-flex;animation:mq 38s linear infinite}
+.mq:hover>div{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+[data-sticky]{position:sticky;top:0;z-index:50;transition:background .4s,box-shadow .4s,backdrop-filter .4s}
+.rm *{animation:none!important;transition:none!important}
+.rm .ln>span,.rm .ld{transform:none;opacity:1}
+
+.hero{background:none!important;overflow:hidden;isolation:isolate}
+.hbg{position:absolute;inset:0;z-index:-1}
+.hbg img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);transition:transform 6s cubic-bezier(.16,1,.3,1)}
+.loaded .hbg img{transform:scale(1.02)}
+.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,25,29,.92) 0%,rgba(18,25,29,.7) 45%,rgba(18,25,29,.15) 100%)}
+.hero h1 .ln:nth-child(2)>span{transition-delay:.12s}.hero h1 .ln:nth-child(3)>span{transition-delay:.24s}
+.storm{transform:translateY(100%);transition:transform 1s cubic-bezier(.16,1,.3,1) .9s}
+.loaded .storm{transform:none}
+.nums{background:#fff;border-bottom:1px solid #dfe3e4}
+.nums .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:44px;padding-bottom:44px}
+.nums b{display:block;font-weight:900;font-size:clamp(44px,5vw,72px);line-height:1;letter-spacing:-.04em;color:var(--slate)}
+.nums b i{font-style:normal;color:var(--copper)}
+.nums span{color:#5d6b71;font-size:16px}
+.nums b span{color:inherit;font-size:inherit}
+.svc .ph{overflow:hidden;position:relative}
+.svc .ph::after{content:"";position:absolute;inset:0;background:var(--copper);transform-origin:right;transition:transform 1.1s cubic-bezier(.77,0,.18,1) .1s}
+.svc.in .ph::after{transform:scaleX(0)}
+.svc .ph img{transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
+.svc:hover .ph img{transform:scale(1.06)!important}
+.svc li{opacity:0;transform:translateX(-14px);transition:opacity .6s,transform .8s cubic-bezier(.16,1,.3,1)}
+.svc.in li{opacity:1;transform:none}
+.svc.in li:nth-child(2){transition-delay:.1s}.svc.in li:nth-child(3){transition-delay:.2s}.svc.in li:nth-child(4){transition-delay:.3s}
+.st div{transition:background .3s}
+.st div:hover{background:var(--slate2)}
+.st b{display:inline-block;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.st div:hover b{transform:translateY(-6px)}
+.btn{transition:background .25s,transform .25s}
+.btn:hover{transform:translateY(-2px)}
+@media (max-width:900px){.nums .wrap{grid-template-columns:1fr 1fr 1fr;gap:12px}.nums span{font-size:13px}.hbg::after{background:linear-gradient(180deg,rgba(18,25,29,.55),rgba(18,25,29,.9))}}
 @media (max-width:900px){
  nav .btn{padding:11px 14px;font-size:14px;white-space:nowrap}.logo{font-size:17px}
  nav a:not(.btn){display:none}
@@ -109,6 +162,7 @@ footer a{color:#fff}
 <div class="demo">Beispiel-Website von IZY Media. Dachtechnik Maier ist ein erfundener Betrieb. <a href="../../">Zurück zu IZY Media</a></div>
 
 <div class="hero">
+  <div class="hbg"><img src="r9.jpg" alt="" width="1600" height="1067"></div>
   <div class="wrap">
     <header>
       <a class="logo" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 22 20 7l17 15" fill="none" stroke="#B4622D" stroke-width="4.5" stroke-linejoin="round"/><path d="M9 21v14h22V21" fill="none" stroke="#fff" stroke-width="3"/></svg><span>DACHTECHNIK MAIER<small>Meisterbetrieb in Zeil am Main</small></span></a>
@@ -116,29 +170,35 @@ footer a{color:#fff}
     </header>
   </div>
   <div class="wrap inner">
-    <h1>Dicht. Sauber. Pünktlich.</h1>
-    <p>Dächer, Dachrinnen und Kamine für Häuser im Landkreis Haßberge. Ihr bekommt innerhalb von zwei Werktagen ein festes Angebot.</p>
-    <div class="row"><a class="btn" href="#anfrage">Angebot anfragen</a><a class="btn line" href="#leistungen">Unsere Leistungen</a></div>
+    <h1><span class="ln"><span>Dicht.</span></span><span class="ln"><span>Sauber.</span></span><span class="ln"><span>Pünktlich.</span></span></h1>
+    <p class="ld" style="--d:450ms">Dächer, Dachrinnen und Kamine für Häuser im Landkreis Haßberge. Ihr bekommt innerhalb von zwei Werktagen ein festes Angebot.</p>
+    <div class="row ld" style="--d:600ms"><a class="btn" href="#anfrage">Angebot anfragen</a><a class="btn line" href="#leistungen">Unsere Leistungen</a></div>
   </div>
 </div>
 <div class="storm"><div class="wrap"><div><strong>Sturmschaden?</strong> <span>Wir sichern euer Dach so schnell wie möglich, auch am Wochenende.</span></div><a href="#anfrage">Notfall melden</a></div></div>
 
+<div class="nums"><div class="wrap" data-stagger="120">
+  <div><b><span data-count="37">37</span></b><span>Jahre Erfahrung im Dachhandwerk</span></div>
+  <div><b><span data-count="1200">1.200</span><i>+</i></b><span>Dächer im Landkreis gedeckt</span></div>
+  <div><b><span data-count="48">48</span><i> h</i></b><span>bis zu eurem Festpreis-Angebot</span></div>
+</div></div>
+
 <section id="leistungen">
   <div class="wrap">
-    <h2>Was wir machen</h2>
-    <p class="lede">Vom kaputten Ziegel bis zum kompletten Neubau. Alles aus einer Hand, mit eigenem Gerüst und eigenen Leuten.</p>
-    <div class="svc">
-      <div class="ph"><img src="r0.jpg" alt="Dachdecker arbeitet auf einem Dach" width="1600" height="1067" loading="lazy"></div>
+    <h2 data-r>Was wir machen</h2>
+    <p class="lede" data-r>Vom kaputten Ziegel bis zum kompletten Neubau. Alles aus einer Hand, mit eigenem Gerüst und eigenen Leuten.</p>
+    <div class="svc" data-r>
+      <div class="ph"><img data-px="0.1" src="r0.jpg" alt="Dachdecker arbeitet auf einem Dach" width="1600" height="1067" loading="lazy"></div>
       <div class="tx"><h3>Dach</h3><p>Neueindeckung, Sanierung und Reparatur. Wir schauen uns euer Dach vor Ort an und sagen ehrlich, ob eine Reparatur reicht.</p>
         <ul><li>Ziegel und Schiefer</li><li>Dachdämmung</li><li>Dachfenster</li><li>Reparaturen</li></ul></div>
     </div>
-    <div class="svc">
-      <div class="ph"><img src="g8.jpg" alt="Hausfassade mit Dachrinne" width="1600" height="1200" loading="lazy"></div>
+    <div class="svc" data-r>
+      <div class="ph"><img data-px="0.1" src="g8.jpg" alt="Hausfassade mit Dachrinne" width="1600" height="1200" loading="lazy"></div>
       <div class="tx"><h3>Spenglerei</h3><p>Dachrinnen, Fallrohre und Verblechungen aus Zink, Kupfer oder Aluminium, in unserer eigenen Werkstatt gefertigt.</p>
         <ul><li>Dachrinnen</li><li>Fallrohre</li><li>Gauben verkleiden</li><li>Rinnenreinigung</li></ul></div>
     </div>
-    <div class="svc">
-      <div class="ph"><img src="r6.jpg" alt="Handwerker misst ein Holzbauteil aus" width="1600" height="1067" loading="lazy"></div>
+    <div class="svc" data-r>
+      <div class="ph"><img data-px="0.1" src="r6.jpg" alt="Handwerker misst ein Holzbauteil aus" width="1600" height="1067" loading="lazy"></div>
       <div class="tx"><h3>Kamin &amp; Holzbau</h3><p>Kaminverkleidungen, Dachstühle und Gauben. Wir bauen alles so, dass es die nächsten Jahrzehnte hält.</p>
         <ul><li>Kaminverkleidung</li><li>Dachstuhl</li><li>Gauben</li><li>Carports</li></ul></div>
     </div>
@@ -147,9 +207,9 @@ footer a{color:#fff}
 
 <section class="steps" id="ablauf">
   <div class="wrap">
-    <h2>So läuft es ab</h2>
-    <p class="lede">Ohne lange Wartezeit und ohne Überraschungen auf der Rechnung.</p>
-    <div class="st">
+    <h2 data-r>So läuft es ab</h2>
+    <p class="lede" data-r>Ohne lange Wartezeit und ohne Überraschungen auf der Rechnung.</p>
+    <div class="st" data-stagger="130">
       <div><b>1</b><h3>Anfrage</h3><p>Ihr schreibt uns oder ruft an. Ein Foto vom Dach hilft schon viel.</p></div>
       <div><b>2</b><h3>Besichtigung</h3><p>Wir kommen vorbei, messen aus und beraten euch vor Ort.</p></div>
       <div><b>3</b><h3>Festpreis</h3><p>Innerhalb von zwei Werktagen habt ihr ein Angebot zum Festpreis.</p></div>
@@ -161,16 +221,16 @@ footer a{color:#fff}
 <section id="anfrage">
   <div class="wrap req">
     <div>
-      <h2>Angebot anfragen</h2>
+      <h2 data-r>Angebot anfragen</h2>
       <p class="lede" style="margin-bottom:0">Wir sind in diesen Orten und drumherum unterwegs:</p>
-      <div class="towns"><span>Zeil am Main</span><span>Haßfurt</span><span>Eltmann</span><span>Ebelsbach</span><span>Sand am Main</span><span>Knetzgau</span><span>Königsberg</span><span>Bamberg</span></div>
+      <div class="towns" data-stagger="60"><span>Zeil am Main</span><span>Haßfurt</span><span>Eltmann</span><span>Ebelsbach</span><span>Sand am Main</span><span>Knetzgau</span><span>Königsberg</span><span>Bamberg</span></div>
       <div class="contact">
         <p><b>Dachtechnik Maier</b></p>
         <p>Am Steinbruch 7, 97475 Zeil am Main</p>
         <p style="margin-top:14px">Büro: Mo bis Fr, 7 bis 16 Uhr</p>
       </div>
     </div>
-    <form id="f" novalidate>
+    <form id="f" novalidate data-r>
       <div class="full"><label for="art">Worum geht es?</label><select id="art"><option>Dachreparatur</option><option>Neues Dach oder Sanierung</option><option>Dachrinne oder Fallrohr</option><option>Kamin</option><option>Sturmschaden</option><option>Etwas anderes</option></select></div>
       <div><label for="n">Name</label><input id="n" autocomplete="name"></div>
       <div><label for="o">Ort</label><input id="o" placeholder="z. B. Haßfurt"></div>
@@ -183,6 +243,7 @@ footer a{color:#fff}
 </section>
 
 <footer><div class="wrap"><span>Dachtechnik Maier, Zeil am Main</span><span>Diese Seite ist ein Beispiel von <a href="../../">IZY Media</a>. Fotos: Unsplash.</span></div></footer>
+<script src="../anim.js"></script>
 <script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});</script>
 </body>
 </html>
