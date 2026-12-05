@@ -705,6 +705,20 @@ nav.top:not(.solid) ul a.btn-small,nav.top:not(.solid) .btn-small{background:#ff
 .bsp-note{margin-top:28px;font-size:13px;color:var(--dim);text-align:center}
 @media (max-width:900px){.bsp{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-22px;margin-right:-22px;padding:0 22px 10px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.bsp::-webkit-scrollbar{display:none}.bsp figure{scroll-snap-align:center}}
 @media (min-width:601px){.sec{padding-top:110px!important;padding-bottom:110px!important}}
+
+.ex3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:48px;text-align:left}
+.exc{display:block;text-decoration:none;color:inherit}
+.exf{display:block;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 18px 44px rgba(0,0,0,.09);transition:transform .45s var(--ease),box-shadow .45s}
+.exc:hover .exf{transform:translateY(-6px);box-shadow:0 28px 60px rgba(0,0,0,.15)}
+.exb{display:flex;align-items:center;gap:6px;height:28px;padding:0 12px;background:#F1F0EC;border-bottom:1px solid var(--line)}
+.exb b{width:9px;height:9px;border-radius:50%;background:#D6D4CE}
+.exb i{font-style:normal;margin-left:8px;font-size:11px;color:#8C8C90;background:#fff;border-radius:6px;padding:2px 10px}
+.exf img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:top}
+.ext{display:block;margin-top:16px}
+.ext strong{display:block;font-size:19px}
+.ext span{display:block;color:var(--muted);font-size:15px;margin-top:2px}
+.ext em{display:inline-block;font-style:normal;font-weight:600;font-size:15px;margin-top:10px;border-bottom:1.5px solid currentColor}
+@media (max-width:900px){.ex3{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-22px;margin-right:-22px;padding:0 22px 12px;scrollbar-width:none}.ex3::-webkit-scrollbar{display:none}.exc{scroll-snap-align:center}}
 </style>
 <style id="mobile-kurz">
 @media (max-width:600px){
@@ -873,25 +887,13 @@ nav.top:not(.solid) ul a.btn-small,nav.top:not(.solid) .btn-small{background:#ff
   <div class="wrap" style="text-align:center">
     <p class="eyebrow rv">Beispiele</p>
     <h2 class="rv d1">So könnte eure<br>Website aussehen.</h2>
-    <p class="lead rv d2">Jeder Betrieb ist anders, deshalb sieht auch jede Seite anders aus. Drei Entwürfe, wie wir sie für Betriebe aus der Region bauen.</p>
-    <div class="bsp rv d3">
-      <figure><div class="bf"><div class="bb"><b></b><b></b><b></b><span>salon-anna.de</span></div>
-        <div class="bs s1"><div class="nv">Salon Anna<span><i>Leistungen</i><i>Preise</i></span></div>
-          <div class="hd"><small>Friseur · Haßfurt</small><strong>Haare mit Herz.</strong><p>Schnitt, Farbe und Pflege. Termin in 30 Sekunden online buchen, auch abends.</p><span class="bt">Termin buchen</span></div>
-          <div class="rw"><div>Damen<em>ab 39 €</em></div><div>Herren<em>ab 24 €</em></div><div>Farbe<em>ab 49 €</em></div></div></div></div>
-        <figcaption>Friseur<span>Online-Termine</span></figcaption></figure>
-      <figure><div class="bf"><div class="bb"><b></b><b></b><b></b><span>dachtechnik-maier.de</span></div>
-        <div class="bs s2"><div class="nv">DACHTECHNIK MAIER<span><i>Leistungen</i><i>Kontakt</i></span></div>
-          <div class="hd"><small style="color:#F28C28">Meisterbetrieb · Zeil am Main</small><strong>Dach, Rinne, Kamin. Aus einer Hand.</strong><p>Reparatur oder Neubau. Ihr bekommt innerhalb von 24 Stunden ein Angebot.</p><span class="bt">Angebot anfragen</span><span class="bt o">Anrufen</span></div>
-          <div class="rw"><div>Dachrinnen<em>Montage &amp; Reinigung</em></div><div>Kamin<em>Verkleidung</em></div><div>Notdienst<em>bei Sturm</em></div></div></div></div>
-        <figcaption>Handwerk<span>Anfragen &amp; Notdienst</span></figcaption></figure>
-      <figure><div class="bf"><div class="bb"><b></b><b></b><b></b><span>cafe-am-main.de</span></div>
-        <div class="bs s3"><div class="nv">Café am Main<span><i>Karte</i><i>Reservieren</i></span></div>
-          <div class="hd"><small>Café · Eltmann</small><strong>Frühstück bis 14 Uhr.</strong><p>Hausgemachte Kuchen, guter Kaffee und ein Platz an der Sonne direkt am Main.</p><span class="bt">Tisch reservieren</span></div>
-          <div class="rw"><div>Heute<em>bis 18 Uhr</em></div><div>Kuchen<em>täglich frisch</em></div><div>Terrasse<em>am Main</em></div></div></div></div>
-        <figcaption>Café &amp; Gastro<span>Speisekarte &amp; Reservierung</span></figcaption></figure>
+    <p class="lead rv d2">Drei komplette Beispiel-Websites, so wie wir sie für Betriebe aus der Region bauen. Klickt rein und probiert sie aus, auch am Handy.</p>
+    <div class="ex3 rv d3">
+      <a class="exc" href="beispiele/salon-anna/" target="_blank" rel="noopener"><span class="exf"><span class="exb"><b></b><b></b><b></b><i>salon-anna.de</i></span><img src="img/bsp-salon-anna.jpg" alt="Startseite der Beispiel-Website Salon Anna" width="1080" height="720" loading="lazy"></span><span class="ext"><strong>Salon Anna</strong><span>Friseur mit Online-Terminbuchung</span><em>Website ansehen</em></span></a>
+      <a class="exc" href="beispiele/dachtechnik-maier/" target="_blank" rel="noopener"><span class="exf"><span class="exb"><b></b><b></b><b></b><i>dachtechnik-maier.de</i></span><img src="img/bsp-dachtechnik-maier.jpg" alt="Startseite der Beispiel-Website Dachtechnik Maier" width="1080" height="720" loading="lazy"></span><span class="ext"><strong>Dachtechnik Maier</strong><span>Handwerksbetrieb mit Anfrage-Formular</span><em>Website ansehen</em></span></a>
+      <a class="exc" href="beispiele/cafe-am-main/" target="_blank" rel="noopener"><span class="exf"><span class="exb"><b></b><b></b><b></b><i>cafe-am-main.de</i></span><img src="img/bsp-cafe-am-main.jpg" alt="Startseite der Beispiel-Website Café am Main" width="1080" height="720" loading="lazy"></span><span class="ext"><strong>Café am Main</strong><span>Café mit Speisekarte und Reservierung</span><em>Website ansehen</em></span></a>
     </div>
-    <p class="bsp-note">Beispiel-Entwürfe mit erfundenen Betrieben. Eure Seite gestalten wir passend zu eurem Betrieb.</p>
+    <p class="bsp-note">Beispiel-Websites mit erfundenen Betrieben. Eure Seite gestalten wir passend zu eurem Betrieb.</p>
   </div>
 </section>
 
