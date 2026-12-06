@@ -223,13 +223,53 @@ h1,h2{font-family:Gloock,Georgia,serif;font-weight:400;letter-spacing:-.02em}
 header .btn{border-radius:2px!important}
 @media (max-width:860px){.hgrid{grid-template-columns:1fr;min-height:0;gap:36px}.hpic{height:440px;margin-right:26px}.htag{left:-10px}.grow{margin-top:70px}.tile{min-height:460px!important}.fill{padding:100px 0!important}}
 @media (prefers-reduced-motion:reduce){.hpic img{clip-path:none!important}.hblock{transform:translate(26px,26px)!important}.htag{opacity:1!important;transform:none!important}}
+
+/* ===== Erwachsen & edel ===== */
+@font-face{font-family:Cormorant;src:url(cormorant-garamond-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Cormorant;src:url(cormorant-garamond-latin-300-italic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
+@font-face{font-family:Cormorant;src:url(cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--rasp:#8C6A4F;--rasp-d:#6E523C;--ink:#141414;--line:#E6E1DA}
+body{background:#FAF8F5}
+h1,h2,h3,.tile .t h3,.vc h3,.fill p,.mq2 div{font-family:Cormorant,Georgia,serif!important;font-weight:300!important;letter-spacing:-.01em!important}
+.hero{background:#FAF8F5!important}
+.hero h1{font-size:clamp(76px,10.5vw,160px)!important;line-height:.88!important}
+.hero h1 i{font-style:italic!important;color:var(--rasp)!important}
+.eyebrow{color:#8a8a8a!important;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:12px!important}
+.hblock{background:#E9E2D8!important}
+.btn{background:var(--ink)!important;color:#fff!important;font-size:15px!important;letter-spacing:.04em}
+.btn:hover{background:#333!important}
+.link{color:var(--ink)!important;border-bottom:1px solid var(--ink);padding-bottom:2px}
+.fill{background:var(--ink)!important}
+.fill p span{color:rgba(255,255,255,.2)!important}
+.fill p span.on{color:#fff!important}
+.fill p span.r.on{color:#C9A97F!important;font-style:italic}
+.mq2 div{color:var(--ink)!important;font-size:clamp(40px,5vw,72px)!important}
+.mq2 b{color:#C9A97F!important;font-size:.3em!important}
+.mq2 span:nth-of-type(even){color:var(--ink)!important;-webkit-text-stroke:0!important;font-style:italic}
+.tiles,.bk,.visit{background:#FAF8F5!important}
+.tile .t h3{font-size:56px!important}
+.num{background:#FAF8F5!important;color:var(--ink)}
+.num .big{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important;color:var(--ink)!important;font-family:Cormorant,serif;font-weight:300!important}
+.num .stars{color:#C9A97F!important;font-size:22px!important;letter-spacing:10px!important}
+.num p{color:#8a8a8a!important;letter-spacing:.14em;text-transform:uppercase;font-size:12px!important}
+.wiz{background:#fff;border:1px solid var(--line)!important}
+.opt[aria-pressed=true]{border-color:var(--ink)!important;background:#F3EFE9!important}
+.day[aria-pressed=true]{background:var(--ink)!important;border-color:var(--ink)!important}
+.prog i::after{background:var(--ink)!important}
+.check circle,.check path{stroke:var(--ink)!important}
+.confetti{display:none!important}
+.vc .tel{color:var(--ink)!important;font-family:Cormorant,serif;font-weight:500;font-size:36px!important}
+.vc tr.today td{color:var(--rasp)!important}
+.end{background:var(--ink)!important}
+.end .btn{background:#fff!important;color:var(--ink)!important}
+header .logo g{stroke:#8C6A4F}
 </style>
 </head>
 <body>
 <div class="prev">Entwurf von <b>IZY Media</b> für das Haarstudio Regina: So könnte Ihre neue Website aussehen. Fotos sind Platzhalter. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
 
 <header><div class="wrap">
-  <a href="#"><svg class="logo" viewBox="0 0 240 64" role="img" aria-label="Haarstudio Regina"><g fill="none" stroke="#D23A6A" stroke-width="3" stroke-linecap="round"><path d="M10 46c6-14 14-22 24-24"/><path d="M16 50c7-15 16-24 27-26"/><path d="M22 54c8-16 18-26 30-28"/></g><text x="62" y="44" font-family="Gloock, Georgia, serif" font-size="38" fill="#1d1d1f">Regina</text><text x="64" y="58" font-family="Inter, Arial" font-size="10.5" letter-spacing="1.2" fill="#6e6e73">Haarstudio in Eltmann</text></svg></a>
+  <a href="#"><svg class="logo" viewBox="0 0 240 64" role="img" aria-label="Haarstudio Regina"><g fill="none" stroke="#8C6A4F" stroke-width="2.4" stroke-linecap="round"><path d="M10 46c6-14 14-22 24-24"/><path d="M16 50c7-15 16-24 27-26"/><path d="M22 54c8-16 18-26 30-28"/></g><text x="62" y="44" font-family="Gloock, Georgia, serif" font-size="38" fill="#1d1d1f">Regina</text><text x="64" y="58" font-family="Inter, Arial" font-size="10.5" letter-spacing="1.2" fill="#6e6e73">Haarstudio in Eltmann</text></svg></a>
   <nav><a href="#leistungen">Leistungen</a><a href="#salon">Salon</a><a href="#termin">Termin</a><a href="#besuch">Anfahrt</a></nav>
   <a class="btn" href="#termin">Termin buchen</a>
 </div></header>
@@ -262,7 +302,7 @@ header .btn{border-radius:2px!important}
   </div>
 </section>
 
-<section class="num"><div class="wrap rv"><div class="big"><span id="cnt">4,9</span></div><div class="stars">★★★★★</div><p>bei Google</p></div></section>
+<section class="num"><div class="wrap rv"><div class="big"><span id="cnt">4,9</span></div><div class="stars">★ ★ ★ ★ ★</div><p>bei Google</p></div></section>
 
 <section class="gal" id="salon">
   <div class="wrap"><h2 class="rv">Ein Blick in den Salon.</h2></div>
@@ -397,7 +437,7 @@ header .btn{border-radius:2px!important}
     function f(z){return z.getFullYear()+pad(z.getMonth()+1)+pad(z.getDate())+'T'+pad(z.getHours())+pad(z.getMinutes())+'00';}
     var ics='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//IZY Media//Entwurf//DE\r\nBEGIN:VEVENT\r\nUID:'+Date.now()+'@izy-media.de\r\nDTSTAMP:'+f(new Date())+'\r\nDTSTART:'+f(st)+'\r\nDTEND:'+f(en)+'\r\nSUMMARY:'+sel.s+' – Haarstudio Regina\r\nLOCATION:Johannes-Nas-Platz 4\\, 97483 Eltmann\r\nEND:VEVENT\r\nEND:VCALENDAR';
     document.getElementById('ics').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(ics);
-    if(!rm)confetti();
+    
   }
   function confetti(){var c=document.getElementById('conf'),w=c.parentNode,ctx=c.getContext('2d');c.width=w.offsetWidth;c.height=w.offsetHeight;var P=[],cols=['#D23A6A','#F08DB0','#FFB800','#1d1d1f'];
     for(var i=0;i<90;i++)P.push({x:c.width/2,y:c.height*.35,vx:(Math.random()-.5)*14,vy:-Math.random()*12-4,r:Math.random()*6+3,c:cols[i%4],a:Math.random()*6});
