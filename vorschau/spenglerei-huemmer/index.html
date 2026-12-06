@@ -2,321 +2,519 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Entwurf für Spenglerei Hümmer – IZY Media</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spenglerei Hümmer – Spenglermeister in Eltmann | Dachrinnen, Flachdach, Abdichtung</title>
+<meta name="description" content="Meisterbetrieb aus Eltmann für Spenglerarbeiten, Dachrinnen, Kamin- und Wandverkleidung, Flachdach- und Balkonabdichtung sowie Gründächer im Raum Bamberg und Haßberge. 5,0 Sterne bei Google.">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16181A">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"RoofingContractor","name":"Spenglerei Hümmer UG & Co. KG","address":{"@type":"PostalAddress","streetAddress":"Hangleite 14","postalCode":"97483","addressLocality":"Eltmann","addressCountry":"DE"},"telephone":"+4915111862646","openingHours":"Mo-Fr 08:00-16:00","areaServed":["Eltmann","Bamberg","Landkreis Haßberge"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"27"}}</script>
 <style>
 @font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
 @font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
-:root{--slate:#15191C;--slate2:#1F262B;--zinc:#AEB7BD;--paper:#EEF0F1;--cu:#C0662B;--cug:linear-gradient(100deg,#8E4317 0%,#E0915A 35%,#B4581F 60%,#F0B07E 85%,#8E4317 100%);--zng:linear-gradient(100deg,#7E878D,#E4E9EC 40%,#9AA3A9 65%,#D3D9DC)}
+:root{--ink:#16181A;--ink2:#202428;--line:#2E3439;--zinc:#A9B1B7;--paper:#F1F2F3;--wine:#8C2232;--wine2:#6E1826;--rose:#E7A3AC;--zng:linear-gradient(100deg,#7E878D,#E4E9EC 40%,#9AA3A9 65%,#D3D9DC)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--slate);font:400 18px/1.55 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--cu);outline-offset:3px}
-.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
-h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.035em;line-height:.92;text-transform:uppercase}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-weight:800;letter-spacing:-.03em;line-height:1.02}
+h2{font-size:clamp(38px,5vw,64px)}
+.lead{font-size:19px;color:#4a545b;max-width:520px}
+.dark .lead{color:#b5bdc2}
 .prev{background:#000;color:#bbb;font-size:13px;text-align:center;padding:9px 14px;position:relative;z-index:60}
 .prev b{color:#fff}.prev a{color:#fff;font-weight:600;margin-left:6px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--cu);color:#fff;text-decoration:none;font:800 15px Archivo;letter-spacing:.06em;text-transform:uppercase;padding:17px 26px;border:0;cursor:pointer;white-space:nowrap;transition:transform .25s,background .25s;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
-.btn:hover{background:#A9551F;transform:translateY(-2px)}
-.btn.zn{background:var(--zng);color:var(--slate)}
-.btn.line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6);clip-path:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--wine);color:#fff;text-decoration:none;font:700 16px Archivo;padding:16px 24px;border:0;border-radius:4px;cursor:pointer;white-space:nowrap;transition:transform .2s,background .2s}
+.btn:hover{background:var(--wine2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:18px;height:18px}
 
 /* Kopf */
-header{position:fixed;left:0;right:0;z-index:50;transition:background .4s}
-header.stuck{background:rgba(21,25,28,.9);backdrop-filter:blur(12px)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
-.logo svg{width:44px;height:44px}
-.logo b{display:block;font-weight:900;font-size:24px;letter-spacing:-.02em;line-height:1}
-.logo small{display:block;font-size:10.5px;letter-spacing:.2em;color:var(--zinc);margin-top:3px}
-header nav{display:flex;gap:28px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
-header nav a{text-decoration:none;color:rgba(255,255,255,.75)}
+header{position:fixed;left:0;right:0;z-index:50;transition:background .35s,box-shadow .35s}
+header.stuck{background:rgba(22,24,26,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff}
+.logo svg{width:40px;height:40px;flex:none}
+.logo b{display:block;font-weight:900;font-size:21px;letter-spacing:-.01em;line-height:1}
+.logo small{display:block;font-size:12px;color:var(--zinc);margin-top:3px}
+header nav{display:flex;gap:26px;font-size:15px;font-weight:600}
+header nav a{text-decoration:none;color:rgba(255,255,255,.78)}
 header nav a:hover{color:#fff}
-header .btn{padding:12px 18px;font-size:13px}
+.hd-call{padding:11px 16px;font-size:15px}
+.burger{display:none;background:none;border:0;color:#fff;padding:8px;cursor:pointer}
+.burger svg{width:28px;height:28px}
+.menu{position:fixed;inset:0;background:var(--ink);z-index:70;display:flex;flex-direction:column;padding:90px 28px 28px;gap:6px;transform:translateY(-100%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.menu.open{transform:none}
+.menu a{color:#fff;text-decoration:none;font-weight:800;font-size:34px;letter-spacing:-.02em;padding:6px 0;border-bottom:1px solid var(--line)}
+.menu .x{position:absolute;top:18px;right:18px;background:none;border:0;color:#fff;font-size:36px;cursor:pointer}
 
 /* Hero */
-.hero{position:relative;min-height:100vh;color:#fff;overflow:hidden;background:var(--slate);display:flex;align-items:flex-end}
+.hero{position:relative;min-height:100svh;color:#fff;overflow:hidden;background:var(--ink);display:flex;align-items:flex-end}
 .hero .bg{position:absolute;inset:0}
-.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 4s cubic-bezier(.16,1,.3,1)}
-.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,25,28,.55) 0%,rgba(21,25,28,.35) 40%,rgba(21,25,28,.92) 100%)}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 3.5s cubic-bezier(.16,1,.3,1)}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,24,26,.6) 0%,rgba(22,24,26,.3) 38%,rgba(22,24,26,.94) 100%)}
 .ready .hero .bg img{transform:scale(1.02)}
-.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:70px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end}
-.tag{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--zinc);margin-bottom:22px}
-.tag i{display:inline-block;width:34px;height:3px;background:var(--cug)}
-.hero h1{font-size:clamp(64px,10vw,150px)}
-.hero h1 .l{display:block;overflow:hidden}
-.hero h1 .l span{display:block;transform:translateY(105%);transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
-.hero h1 .cu{background:var(--cug);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
-@keyframes sh{to{background-position:-200% 0}}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:64px;display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:end}
+.badge{display:inline-flex;align-items:center;gap:10px;background:rgba(22,24,26,.6);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.18);border-radius:40px;padding:8px 16px 8px 10px;font-size:14px;color:#d8dde0;text-decoration:none;margin-bottom:24px}
+.badge b{background:var(--wine);color:#fff;border-radius:30px;padding:3px 10px;font-weight:800}
+.badge .st{color:#F4C66A;letter-spacing:1px}
+.hero h1{font-size:clamp(46px,7.2vw,104px)}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .l span{display:block;transform:translateY(108%);transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
 .ready .hero h1 .l span{transform:none}
-.hero p{font-size:20px;color:#cfd5d9;max-width:470px;margin:26px 0 32px;opacity:0;transform:translateY(20px);transition:all 1s .7s cubic-bezier(.16,1,.3,1)}
-.hero .row{display:flex;gap:12px;flex-wrap:wrap;opacity:0;transform:translateY(20px);transition:all 1s .85s cubic-bezier(.16,1,.3,1)}
-.ready .hero p,.ready .hero .row{opacity:1;transform:none}
-/* Dachrinne mit Regen */
-.gutter{justify-self:end;width:260px;height:340px;opacity:0;transition:opacity 1s 1s}
-.ready .gutter{opacity:1}
-.drop{fill:#9FD2F0;opacity:.9}
-.rating{position:absolute;right:26px;top:110px;z-index:3;background:rgba(21,25,28,.7);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.15);padding:14px 18px;display:flex;align-items:center;gap:12px;font-size:14px;color:#cfd5d9;opacity:0;transform:translateY(-10px);transition:all .9s 1.3s}
-.rating b{font-size:28px;font-weight:900;color:#fff}
-.rating span{color:#F0B07E;letter-spacing:2px}
-.ready .rating{opacity:1;transform:none}
+.hero p{font-size:20px;color:#d3d8db;max-width:500px;margin:22px 0 30px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.fade{opacity:0;transform:translateY(18px);transition:opacity 1s,transform 1s cubic-bezier(.16,1,.3,1)}
+.ready .fade{opacity:1;transform:none}
+.gutter{justify-self:end;width:250px;height:330px}
+.drop{fill:#A8D8F2}
 
-/* Streifen */
-.strip{background:var(--cug);color:#fff;overflow:hidden;white-space:nowrap;padding:18px 0}
-.strip div{display:inline-flex;gap:40px;animation:mq 26s linear infinite;font-weight:900;font-size:clamp(26px,3.4vw,44px);text-transform:uppercase;letter-spacing:-.02em}
-.strip em{font-style:normal;color:transparent;-webkit-text-stroke:1.3px #fff}
-@keyframes mq{to{transform:translateX(-50%)}}
+/* Vertrauensleiste */
+.trust{background:var(--ink);color:#fff;border-top:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust div{padding:26px 18px;border-left:1px solid var(--line)}
+.trust div:first-child{border-left:0;padding-left:0}
+.trust b{display:block;font-size:26px;font-weight:800;letter-spacing:-.02em}
+.trust span{color:var(--zinc);font-size:15px}
 
-/* Text-Füllung */
-.fill{background:var(--slate);color:#fff;padding:150px 0}
-.fill p{margin:0;font-weight:900;text-transform:uppercase;letter-spacing:-.035em;font-size:clamp(44px,6.6vw,100px);line-height:.95}
-.fill p span{color:rgba(255,255,255,.14);transition:color .3s}
-.fill p span.on{color:#fff}
-.fill p span.r.on{color:#E0915A}
+section{padding:120px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+.dark{background:var(--ink);color:#fff}
 
-/* Leistungen: wachsende Bilder */
-.svc{padding:130px 0 60px}
-.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:60px;flex-wrap:wrap}
-.head h2{font-size:clamp(48px,7vw,100px)}
-.head p{max-width:380px;color:#4d585e;margin:0}
-.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.sv{position:relative;background:#fff;overflow:hidden;transform:translateY(80px);opacity:0;transition:transform 1.1s cubic-bezier(.16,1,.3,1),opacity .9s}
-.sv.in{transform:none;opacity:1}
-.sv .im{height:300px;overflow:hidden;position:relative}
-.sv .im img{width:100%;height:100%;object-fit:cover;transform:scale(1.3);transition:transform 1.8s cubic-bezier(.16,1,.3,1)}
-.sv.in .im img{transform:scale(1)}
-.sv:hover .im img{transform:scale(1.07)}
-.sv .im::after{content:"";position:absolute;inset:0;background:var(--cug);transform-origin:right;transition:transform 1.1s cubic-bezier(.77,0,.18,1) .15s}
-.sv.in .im::after{transform:scaleX(0)}
-.sv .t{padding:28px 28px 30px}
-.sv .n{font-weight:900;font-size:14px;color:var(--cu);letter-spacing:.1em}
-.sv h3{font-size:34px;margin:8px 0 12px}
-.sv p{margin:0 0 16px;color:#4d585e;font-size:16px}
-.sv ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.sv li{font-size:13px;font-weight:600;background:var(--paper);padding:6px 10px}
+/* Leistungen */
+.svc .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{background:#fff;border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.sv .im{aspect-ratio:4/3;overflow:hidden;position:relative;background:var(--ink)}
+.sv .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.sv:hover .im img{transform:scale(1.06)}
+.sv .im svg{width:100%;height:100%}
+.sv .t{padding:24px 24px 26px;flex:1;display:flex;flex-direction:column}
+.sv h3{font-size:24px;margin-bottom:10px}
+.sv p{margin:0 0 16px;color:#4a545b;font-size:16px;line-height:1.55}
+.sv ul{list-style:none;margin:auto 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.sv li{font-size:13px;font-weight:600;background:var(--paper);padding:5px 10px;border-radius:30px}
 
-/* Großes Bild wächst */
-.grow{height:170vh;position:relative}
-.grow .pin{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.grow .frame{width:100%;height:100%;overflow:hidden;position:relative}
+/* Bewertungen */
+.rev .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.score{display:flex;align-items:baseline;gap:18px}
+.score b{font-size:clamp(110px,14vw,190px);font-weight:900;letter-spacing:-.05em;line-height:.85}
+.score div{font-size:18px;color:var(--zinc)}
+.stars{display:flex;gap:6px;margin:18px 0 26px}
+.stars svg{width:34px;height:34px;fill:#F4C66A;transform:scale(0);transition:transform .6s cubic-bezier(.34,1.56,.64,1)}
+.stars.in svg{transform:none}
+.praise{display:grid;gap:12px}
+.pr{display:flex;gap:16px;align-items:center;background:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
+.pr i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--wine);display:grid;place-items:center}
+.pr i svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.2}
+.pr b{display:block;font-size:19px}
+.pr span{color:var(--zinc);font-size:15px}
+.glink{display:inline-flex;margin-top:22px;color:#fff;font-weight:600}
+
+/* Transparenz */
+.clear .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.offer{background:#fff;border-radius:6px;padding:34px;box-shadow:0 30px 60px -30px rgba(22,24,26,.35);position:relative;max-width:480px;margin-left:auto}
+.offer h4{margin:0 0 4px;font-size:15px;color:#7a858c;font-weight:600}
+.offer .ttl{font-weight:800;font-size:22px;margin-bottom:20px}
+.pos{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;padding:14px 0;border-top:1px solid #e4e7e9}
+.pos b{display:block;font-size:16px}
+.pos span{font-size:14px;color:#7a858c}
+.qr{width:54px;height:54px;border:2px solid var(--ink);border-radius:4px;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:4px;position:relative}
+.qr i{background:var(--ink);opacity:0;transition:opacity .2s}
+.offer.in .qr i{opacity:1}
+.qr::after{content:"";position:absolute;left:-4px;right:-4px;height:3px;background:var(--wine);top:0;opacity:0}
+.offer.in .qr::after{animation:scan 1.6s .6s ease-in-out 2}
+@keyframes scan{0%{top:0;opacity:1}100%{top:100%;opacity:0}}
+.play{position:absolute;right:-26px;bottom:-26px;background:var(--ink);color:#fff;border-radius:6px;padding:16px 18px;display:flex;gap:12px;align-items:center;font-size:14px;transform:translateY(20px);opacity:0;transition:all .8s 1.4s cubic-bezier(.16,1,.3,1)}
+.offer.in .play{opacity:1;transform:none}
+.play i{width:36px;height:36px;border-radius:50%;background:var(--wine);display:grid;place-items:center}
+.play i::after{content:"";border-left:11px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.checks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;font-size:17px}
+.checks svg{flex:none;width:24px;height:24px;stroke:var(--wine);fill:none;stroke-width:2.6;margin-top:2px}
+
+/* Schichten */
+.layers .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.tabs{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
+.tab{all:unset;cursor:pointer;padding:10px 18px;border-radius:30px;border:1.5px solid var(--line);font-weight:600;font-size:15px;color:#cdd3d7}
+.tab[aria-selected=true]{background:#fff;color:var(--ink);border-color:#fff}
+.stack{position:relative;height:380px}
+.stack svg{width:100%;height:100%;overflow:visible}
+.ly{transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .5s;cursor:pointer}
+.ly.hl rect,.ly.hl path{filter:brightness(1.25)}
+.ldesc{min-height:160px}
+.ldesc h3{font-size:30px;margin-bottom:10px}
+.ldesc ol{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.ldesc li{display:flex;gap:12px;align-items:center;font-size:16px;color:#cdd3d7;cursor:pointer;padding:6px 10px;border-radius:4px;transition:background .2s}
+.ldesc li:hover,.ldesc li.hl{background:var(--ink2);color:#fff}
+.ldesc li i{width:16px;height:16px;border-radius:3px;flex:none}
+
+/* Bild wächst */
+.grow{height:160vh;position:relative;padding:0}
+.grow .pin{position:sticky;top:0;height:100vh;overflow:hidden}
+.grow .frame{position:absolute;inset:0;overflow:hidden}
 .grow img{width:100%;height:100%;object-fit:cover}
-.grow .cap{position:absolute;left:0;right:0;bottom:9vh;text-align:center;color:#fff;font-weight:900;text-transform:uppercase;font-size:clamp(34px,5vw,74px);letter-spacing:-.035em;line-height:.95;text-shadow:0 6px 30px rgba(0,0,0,.45);opacity:0}
+.grow .cap{position:absolute;left:24px;right:24px;bottom:9vh;text-align:center;color:#fff;font-weight:800;font-size:clamp(32px,4.6vw,66px);letter-spacing:-.03em;line-height:1.05;text-shadow:0 6px 30px rgba(0,0,0,.5);opacity:0}
 
-/* Anfrage-Assistent */
-.req{background:var(--slate);color:#fff;padding:130px 0}
+/* Ablauf */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;position:relative}
+.step{background:#fff;border-radius:6px;padding:30px}
+.step .n{width:48px;height:48px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;margin-bottom:20px}
+.step h3{font-size:24px;margin-bottom:8px}
+.step p{margin:0;color:#4a545b;font-size:16px}
+.bar{height:4px;background:#d9dde0;border-radius:4px;margin:0 0 28px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--wine);transition:width 1.6s cubic-bezier(.16,1,.3,1)}
+.bar.in i{width:100%}
+
+/* Anfrage */
 .req .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
-.req h2{font-size:clamp(46px,6vw,88px);margin-bottom:22px}
-.req .lede{color:#aeb7bd;font-size:19px;margin:0 0 30px;max-width:420px}
-.contact{border-top:1px solid #333c42;padding-top:22px;font-size:16px;color:#cfd5d9}
-.contact a.tel{display:block;font-weight:900;font-size:36px;color:#fff;text-decoration:none;letter-spacing:-.02em;margin:6px 0}
-.wiz{background:var(--slate2);border:1px solid #2f3a41;padding:36px;position:relative}
-.prog{display:flex;gap:6px;margin-bottom:28px}
-.prog i{flex:1;height:4px;background:#2f3a41;position:relative;overflow:hidden}
-.prog i::after{content:"";position:absolute;inset:0;background:var(--cug);transform:scaleX(0);transform-origin:left;transition:transform .6s}
+.contact{margin-top:30px;border-top:1px solid var(--line);padding-top:22px;color:#cdd3d7;font-size:16px}
+.contact a.tel{display:block;font-weight:800;font-size:34px;color:#fff;text-decoration:none;letter-spacing:-.02em;margin:4px 0}
+.wiz{background:var(--ink2);border:1px solid var(--line);border-radius:8px;padding:34px}
+.prog{display:flex;gap:6px;margin-bottom:26px}
+.prog i{flex:1;height:4px;background:var(--line);border-radius:4px;overflow:hidden;position:relative}
+.prog i::after{content:"";position:absolute;inset:0;background:var(--rose);transform:scaleX(0);transform-origin:left;transition:transform .5s}
 .prog i.on::after{transform:none}
-.pane{display:none;animation:in .55s cubic-bezier(.16,1,.3,1)}
+.pane{display:none;animation:in .5s cubic-bezier(.16,1,.3,1)}
 .pane.on{display:block}
-@keyframes in{from{opacity:0;transform:translateX(40px)}}
-.pane h3{font-size:30px;margin-bottom:20px}
+@keyframes in{from{opacity:0;transform:translateX(30px)}}
+.pane h3{font-size:27px;margin-bottom:18px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.opt{all:unset;box-sizing:border-box;cursor:pointer;border:1.5px solid #34414a;padding:18px;display:flex;align-items:center;gap:12px;font-weight:600;transition:all .2s}
-.opt svg{width:30px;height:30px;flex:none}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;border:1.5px solid #3a4248;border-radius:6px;padding:16px;display:flex;align-items:center;gap:12px;font-weight:600;font-size:16px;transition:all .2s}
+.opt svg{width:28px;height:28px;flex:none;stroke:var(--rose);fill:none;stroke-width:2}
 .opt:hover{border-color:var(--zinc)}
-.opt[aria-pressed=true]{border-color:var(--cu);background:rgba(192,102,43,.12)}
+.opt[aria-pressed=true]{border-color:var(--rose);background:rgba(231,163,172,.1)}
 .field{margin-bottom:12px}
-.field label{display:block;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--zinc);margin-bottom:6px}
-.field input,.field textarea{width:100%;font:inherit;font-size:16px;padding:14px;background:#11161a;border:1.5px solid #34414a;color:#fff}
-.field textarea{min-height:90px;resize:vertical}
-.photo{display:flex;align-items:center;gap:10px;border:1.5px dashed #4a5861;padding:14px;color:var(--zinc);font-size:15px;cursor:pointer}
-.nav{display:flex;justify-content:space-between;align-items:center;margin-top:26px}
+.field label{display:block;font-size:14px;font-weight:600;color:var(--zinc);margin-bottom:6px}
+.field input{width:100%;font:inherit;font-size:16px;padding:13px 14px;background:#121416;border:1.5px solid #3a4248;border-radius:5px;color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.photo{display:flex;align-items:center;gap:10px;border:1.5px dashed #4a535a;border-radius:5px;padding:13px;color:var(--zinc);font-size:15px;cursor:pointer}
+.err{color:var(--rose);font-size:14px;min-height:20px;margin-top:6px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
 .back{all:unset;cursor:pointer;color:var(--zinc);font-weight:600}
-.back[hidden]{visibility:hidden;display:inline}
-.done{text-align:center;padding:16px 0}
-.done svg{width:90px;height:90px;margin:0 auto 18px;display:block}
-.done circle{stroke:#E0915A;stroke-width:4;fill:none;stroke-dasharray:290;stroke-dashoffset:290}
-.done path{stroke:#E0915A;stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:70;stroke-dashoffset:70}
+.done{text-align:center;padding:10px 0}
+.done svg{width:88px;height:88px;margin:0 auto 16px;display:block}
+.done circle{stroke:var(--rose);stroke-width:4;fill:none;stroke-dasharray:290;stroke-dashoffset:290}
+.done path{stroke:var(--rose);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:70;stroke-dashoffset:70}
 .pane.on .done circle{animation:dr .8s forwards}.pane.on .done path{animation:dr .5s .7s forwards}
 @keyframes dr{to{stroke-dashoffset:0}}
-.done p{color:#aeb7bd}
-.demo{font-size:13px;color:#6c7a82;margin-top:10px}
+.done p{color:#b5bdc2}
+.demo{font-size:13px;color:#7b868d;margin-top:8px}
 
-/* Gebiet */
-.area{padding:120px 0}
-.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
-.towns span{background:#fff;font-weight:800;text-transform:uppercase;letter-spacing:.02em;padding:14px 20px;font-size:clamp(16px,1.8vw,22px);opacity:0;transform:translateY(20px);transition:all .7s cubic-bezier(.16,1,.3,1)}
-.towns.in span{opacity:1;transform:none}
-.towns span.home{background:var(--cug);color:#fff}
-.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px}
-.info div{background:#fff;padding:28px;border-top:4px solid var(--cu)}
-.info b{display:block;font-weight:900;text-transform:uppercase;font-size:20px;margin-bottom:8px}
-.info span{color:#4d585e;font-size:16px}
+/* Fragen */
+.faq .grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px}
+details{border-top:1px solid #d4d8db}
+details:last-child{border-bottom:1px solid #d4d8db}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:700;font-size:19px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:14px;height:14px;margin-top:-10px;border-right:2.5px solid var(--wine);border-bottom:2.5px solid var(--wine);transform:rotate(45deg);transition:transform .3s}
+details[open] summary::after{transform:rotate(-135deg);margin-top:-3px}
+details p{margin:0 0 22px;color:#4a545b;max-width:640px}
 
-.end{background:var(--slate);color:#fff;text-align:center;padding:110px 24px;position:relative;overflow:hidden}
-.end h2{font-size:clamp(40px,5vw,70px);margin-bottom:16px}
-.end p{color:#aeb7bd;max-width:560px;margin:0 auto 28px}
-.end small{display:block;margin-top:18px;color:#6c7a82;font-size:13px}
-footer{background:#0d1013;color:#6c7a82;font-size:13px;padding:24px 0}
+/* Kontakt */
+.find .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#fff;border-radius:6px;padding:30px}
+.card h3{font-size:22px;margin-bottom:12px}
+.card p{margin:0;color:#4a545b}
+.hours{display:grid;grid-template-columns:auto 1fr;gap:4px 24px;font-size:17px}
+.open{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin-top:14px;padding:5px 12px;border-radius:30px;background:var(--paper)}
+.open i{width:8px;height:8px;border-radius:50%;background:#9aa3a9}
+.open.y i{background:#2E9E5B}
+.mapc{grid-column:1/-1;position:relative;border-radius:6px;overflow:hidden;background:#22272b;min-height:300px;display:flex;align-items:flex-end}
+.mapc svg{position:absolute;inset:0;width:100%;height:100%}
+.mapc .in{position:relative;padding:28px;display:flex;justify-content:space-between;align-items:end;width:100%;gap:20px;flex-wrap:wrap}
+.mapc b{color:#fff;font-size:26px;font-weight:800;display:block}
+.mapc span{color:var(--zinc)}
+.pinp{transform-origin:50% 100%;animation:pin 2.4s ease-in-out infinite}
+@keyframes pin{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.ring{transform-origin:center;transform-box:fill-box;animation:ring 2.4s ease-out infinite}
+@keyframes ring{from{transform:scale(.3);opacity:.9}to{transform:scale(2.4);opacity:0}}
+
+.end{text-align:center;padding:100px 24px;background:var(--wine);color:#fff}
+.end h2{margin-bottom:14px}
+.end p{color:#f3d8dc;max-width:560px;margin:0 auto 26px}
+.end .btn{background:#fff;color:var(--wine)}
+.end small{display:block;margin-top:16px;color:#f3d8dc;font-size:14px}
+footer{background:#0f1113;color:#7b868d;font-size:14px;padding:26px 0 26px}
 footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:#b5bdc2;margin-left:16px}
 
-.rv{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1.2s cubic-bezier(.16,1,.3,1)}
+/* Handy-Leiste */
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:55;background:rgba(22,24,26,.96);backdrop-filter:blur(10px);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px;transform:translateY(110%);transition:transform .4s}
+.mbar.show{transform:none}
+.mbar .btn{flex:1;padding:14px}
+
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s,transform 1s cubic-bezier(.16,1,.3,1)}
 .rv.in{opacity:1;transform:none}
 
-@media (max-width:900px){
- header nav{display:none}.logo b{font-size:20px}
- .hero .wrap{grid-template-columns:1fr;padding-bottom:50px}
- .gutter{display:none}.rating{top:auto;bottom:auto;right:16px;top:96px}
- .row3,.info,.req .grid{grid-template-columns:1fr}
- .opts{grid-template-columns:1fr}
- .grow{height:130vh}
- .fill,.svc,.req,.area{padding:80px 0}
+@media (max-width:980px){
+ header nav,.hd-call{display:none}.burger{display:block}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);padding-bottom:44px}.hero h1{font-size:clamp(34px,10.4vw,60px)}
+ .gutter{display:none}
+ .trust .wrap{grid-template-columns:1fr 1fr}.trust div{padding:20px 14px}.trust div:nth-child(3){border-left:0;padding-left:0}
+ .svc .grid{grid-template-columns:1fr 1fr}
+ .rev .grid,.clear .grid,.layers .grid,.req .grid,.faq .grid{grid-template-columns:1fr;gap:44px}
+ .steps,.find .grid{grid-template-columns:1fr}
+ .offer{margin:0 auto}.play{right:10px;bottom:-24px}
+ .mbar{display:flex}
+ body{padding-bottom:76px}
+ section{padding:84px 0}
+ .stack{height:320px}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.sv,.hero p,.hero .row,.hero h1 .l span,.towns span{opacity:1!important;transform:none!important}.gutter,.rating{opacity:1!important}}
+@media (max-width:560px){.svc .grid,.opts,.two{grid-template-columns:1fr}.hero p{font-size:18px}.trust b{font-size:22px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.fade,.hero h1 .l span,.stars svg{opacity:1!important;transform:none!important}.qr i{opacity:1!important}.play{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
-<div class="prev">Entwurf von <b>IZY Media</b> für die Spenglerei Hümmer: So könnte Ihre neue Website aussehen. Fotos sind Platzhalter. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
+<div class="prev">Entwurf von <b>IZY Media</b> für die Spenglerei Hümmer. Die Fotos sind Platzhalter und werden durch Ihre eigenen ersetzt. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
 
 <header id="hd"><div class="wrap">
-  <a class="logo" href="#"><svg viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="cu" x1="0" x2="1"><stop offset="0" stop-color="#8E4317"/><stop offset=".4" stop-color="#F0B07E"/><stop offset="1" stop-color="#B4581F"/></linearGradient></defs><path d="M4 22 22 6l18 16" fill="none" stroke="url(#cu)" stroke-width="5" stroke-linejoin="miter"/><path d="M8 26h28v4a4 4 0 0 1-4 4H12a4 4 0 0 1-4-4z" fill="none" stroke="#AEB7BD" stroke-width="3"/><path d="M30 34v8" stroke="#AEB7BD" stroke-width="3"/></svg><span><b>HÜMMER</b><small>SPENGLEREI · ELTMANN</small></span></a>
-  <nav><a href="#leistungen">Leistungen</a><a href="#gebiet">Einsatzgebiet</a><a href="#anfrage">Anfrage</a></nav>
-  <a class="btn" href="#anfrage">Anfrage</a>
+  <a class="logo" href="#top" aria-label="Spenglerei Hümmer, zum Seitenanfang"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#8C2232"/><path d="M7 21 20 10l13 11" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round"/><path d="M10 24h20v2.5a3.5 3.5 0 0 1-3.5 3.5h-13A3.5 3.5 0 0 1 10 26.5z" fill="#fff"/><path d="M25 30v5" stroke="#fff" stroke-width="2.6"/></svg><span><b>Spenglerei Hümmer</b><small>Meisterbetrieb aus Eltmann</small></span></a>
+  <nav aria-label="Hauptmenü"><a href="#leistungen">Leistungen</a><a href="#bewertungen">Bewertungen</a><a href="#ablauf">Ablauf</a><a href="#fragen">Fragen</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="btn hd-call" href="tel:+4915111862646"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>01511 1862646</a>
+  <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
 </div></header>
+<div class="menu" id="menu" aria-hidden="true"><button class="x" id="mx" aria-label="Menü schließen">×</button><a href="#leistungen">Leistungen</a><a href="#bewertungen">Bewertungen</a><a href="#ablauf">Ablauf</a><a href="#fragen">Fragen</a><a href="#kontakt">Kontakt</a><a class="btn" style="margin-top:20px;font-size:18px" href="tel:+4915111862646">Jetzt anrufen</a></div>
 
-<section class="hero">
-  <div class="bg"><img src="r9.jpg" alt=""></div>
-  <div class="rating"><b>5,0</b><div><span>★★★★★</span><br>bei Google</div></div>
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="bg"><img src="r9.jpg" alt="" fetchpriority="high"></div>
   <div class="wrap">
     <div>
-      <div class="tag"><i></i>Spenglerei aus Eltmann</div>
-      <h1><span class="l"><span>Rinnen.</span></span><span class="l"><span>Bleche.</span></span><span class="l"><span class="cu">Kamine.</span></span></h1>
-      <p>Spenglerarbeiten rund ums Dach. Schnell vor Ort, sauber gemacht.</p>
-      <div class="row"><a class="btn" href="#anfrage">Kostenlos anfragen</a><a class="btn line" href="tel:015111862646">0151 11862646</a></div>
+      <a class="badge fade" href="https://www.google.com/maps/search/Spenglerei+H%C3%BCmmer+Hangleite+14+Eltmann" target="_blank" rel="noopener"><b>5,0</b><span class="st">★★★★★</span>27 Bewertungen bei Google</a>
+      <h1><span class="l"><span>Spenglerarbeiten,</span></span><span class="l"><span>Flachdach und</span></span><span class="l"><span>Abdichtung.</span></span></h1>
+      <p class="fade">Ihr Spenglermeister aus Eltmann für den Raum Bamberg und die Haßberge. Persönlich beraten, verständlich erklärt, sauber ausgeführt.</p>
+      <div class="row fade"><a class="btn" href="#anfrage">Anfrage stellen</a><a class="btn ghost" href="tel:+4915111862646">01511 1862646 anrufen</a></div>
     </div>
-    <svg class="gutter" viewBox="0 0 260 340" aria-hidden="true">
+    <svg class="gutter fade" viewBox="0 0 250 330" aria-hidden="true">
       <defs><linearGradient id="zn" x1="0" x2="1"><stop offset="0" stop-color="#7E878D"/><stop offset=".45" stop-color="#E4E9EC"/><stop offset=".7" stop-color="#9AA3A9"/><stop offset="1" stop-color="#D3D9DC"/></linearGradient></defs>
-      <path d="M10 40h210a18 18 0 0 1-18 18H28A18 18 0 0 1 10 40z" fill="url(#zn)"/>
-      <rect x="182" y="56" width="22" height="270" fill="url(#zn)"/>
-      <path d="M176 318h34v14h-34z" fill="url(#zn)"/>
+      <path d="M8 40h206a18 18 0 0 1-18 18H26A18 18 0 0 1 8 40z" fill="url(#zn)"/>
+      <rect x="176" y="56" width="22" height="262" fill="url(#zn)"/>
+      <path d="M170 310h34v14h-34z" fill="url(#zn)"/>
       <g id="drops"></g>
     </svg>
   </div>
 </section>
 
-<div class="strip" aria-hidden="true"><div><span>Dachrinnen</span><em>Fallrohre</em><span>Kaminverkleidung</span><em>Titanzink</em><span>Traufbleche</span><em>Abdichtung</em><span>Dachrinnen</span><em>Fallrohre</em><span>Kaminverkleidung</span><em>Titanzink</em><span>Traufbleche</span><em>Abdichtung</em></div></div>
-
-<section class="fill"><div class="wrap"><p id="fill">Wenn es <span class="r">tropft</span>, kommen wir. Schnell, sauber und zu einem <span class="r">fairen Preis.</span></p></div></section>
+<div class="trust"><div class="wrap">
+  <div><b>Meisterbetrieb</b><span>Spenglermeister</span></div>
+  <div><b>5,0 ★</b><span>27 Google-Bewertungen</span></div>
+  <div><b>Eltmann</b><span>Raum Bamberg und Haßberge</span></div>
+  <div><b>Mo bis Fr</b><span>8 bis 16 Uhr erreichbar</span></div>
+</div></div>
 
 <section class="svc" id="leistungen">
   <div class="wrap">
-    <div class="head"><h2 class="rv">Was wir<br>machen.</h2><p class="rv">Vom kleinen Loch in der Rinne bis zur kompletten Kaminverkleidung.</p></div>
-    <div class="row3">
-      <div class="sv"><div class="im"><img src="g8.jpg" alt="Haus mit Dachrinne" loading="lazy"></div><div class="t"><div class="n">01</div><h3>Rinnen &amp; Rohre</h3><p>Neue Dachrinnen, Reparatur und Abdichtung.</p><ul><li>Dachrinnen</li><li>Fallrohre</li><li>Traufbleche</li></ul></div></div>
-      <div class="sv"><div class="im"><img src="r0.jpg" alt="Handwerker auf dem Dach" loading="lazy"></div><div class="t"><div class="n">02</div><h3>Wand &amp; Kamin</h3><p>Verkleidungen aus Titanzink, die Jahrzehnte halten.</p><ul><li>Kamin</li><li>Wand</li><li>Gauben</li></ul></div></div>
-      <div class="sv"><div class="im"><img src="r6.jpg" alt="Handwerker misst ein Bauteil aus" loading="lazy"></div><div class="t"><div class="n">03</div><h3>Reparatur</h3><p>Kleine Schäden beheben, bevor sie teuer werden.</p><ul><li>Abdichtung</li><li>Kontrolle</li><li>Reinigung</li></ul></div></div>
+    <div class="head"><h2 class="rv">Was ich für Sie mache</h2><p class="lead rv">Vom undichten Fallrohr bis zum neuen Gründach. Für private und gewerbliche Kunden.</p></div>
+    <div class="grid">
+      <article class="sv rv"><div class="im"><img src="g8.jpg" alt="Hausdach mit Dachrinne" loading="lazy"></div><div class="t"><h3>Spenglerei</h3><p>Blecharbeiten für Dach und Fassade aus Titanzink, Kupfer oder Aluminium.</p><ul><li>Dachrinnen</li><li>Fallrohre</li><li>Traufbleche</li><li>Vordächer</li></ul></div></article>
+      <article class="sv rv"><div class="im"><img src="r0.jpg" alt="Handwerker arbeitet auf einem Dach" loading="lazy"></div><div class="t"><h3>Kamin und Wand</h3><p>Verkleidungen, die das Mauerwerk schützen und lange gut aussehen.</p><ul><li>Kaminverkleidung</li><li>Wandverkleidung</li><li>Gauben</li></ul></div></article>
+      <article class="sv rv"><div class="im"><svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#22272b"/><g transform="translate(40 110)"><rect y="0" width="320" height="26" rx="2" fill="#5E8B4A"/><rect y="30" width="320" height="18" fill="#7A6A55"/><rect y="52" width="320" height="10" fill="#1d1f21"/><rect y="66" width="320" height="10" fill="#3b3f43"/><rect y="80" width="320" height="26" fill="#d9dde0"/><rect y="110" width="320" height="30" fill="#8a9298"/></g><g fill="#7FB06A"><path d="M70 110c4-14 10-14 12 0M110 110c3-18 9-18 11 0M170 110c4-12 10-12 12 0M230 110c3-16 9-16 11 0M300 110c4-13 10-13 12 0"/></g></svg></div><div class="t"><h3>Flachdach und Balkon</h3><p>Dauerhafte Abdichtung für Flachdach, Balkon und Terrasse.</p><ul><li>Abdichtung</li><li>Attika</li><li>Gefälle</li></ul></div></article>
+      <article class="sv rv"><div class="im"><img src="r6.jpg" alt="Handwerker misst ein Bauteil aus" loading="lazy"></div><div class="t"><h3>Gründach und Reparatur</h3><p>Dachbegrünung als Wasserspeicher und Schutz. Und schnelle Hilfe, wenn etwas undicht ist.</p><ul><li>Extensive Begrünung</li><li>Intensive Begrünung</li><li>Reparatur</li></ul></div></article>
     </div>
   </div>
 </section>
 
-<div class="grow" id="grow"><div class="pin"><div class="frame" id="frame"><img id="gimg" src="r9.jpg" alt=""></div><div class="cap" id="gcap">Gemacht für die nächsten<br>30 Winter.</div></div></div>
+<section class="rev dark" id="bewertungen">
+  <div class="wrap grid">
+    <div class="rv">
+      <div class="score"><b id="cnt">0,0</b><div>von 5 Sternen<br>bei Google</div></div>
+      <div class="stars" id="stars"><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+      <h2>27 Kunden haben bewertet.</h2>
+      <a class="glink" href="https://www.google.com/maps/search/Spenglerei+H%C3%BCmmer+Hangleite+14+Eltmann" target="_blank" rel="noopener">Alle Bewertungen auf Google lesen</a>
+    </div>
+    <div class="praise">
+      <p class="lead rv" style="margin:0 0 8px">Das loben Kunden am häufigsten:</p>
+      <div class="pr rv"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><b>Kurzfristige Termine</b><span>Oft schon wenige Tage nach dem Anruf vor Ort.</span></div></div>
+      <div class="pr rv"><i><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></i><div><b>Saubere Arbeit</b><span>Technisch und optisch ordentlich ausgeführt.</span></div></div>
+      <div class="pr rv"><i><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4zM8 12h8"/></svg></i><div><b>Faire Preise</b><span>Gut kalkulierte Angebote ohne Überraschungen.</span></div></div>
+      <div class="pr rv"><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.3A8 8 0 1 1 21 12z"/></svg></i><div><b>Ehrliche Beratung</b><span>Jeder Schritt wird vorher verständlich erklärt.</span></div></div>
+    </div>
+  </div>
+</section>
 
-<section class="req" id="anfrage">
+<section class="clear">
   <div class="wrap grid">
     <div>
-      <h2 class="rv">Anfrage in<br>60 Sekunden.</h2>
-      <p class="lede rv">Kurz sagen, worum es geht. Foto dazu. Wir melden uns mit einem Termin.</p>
-      <div class="contact rv">Lieber anrufen?<a class="tel" href="tel:015111862646">0151 11862646</a>Mo bis Fr, 8 bis 16 Uhr</div>
+      <h2 class="rv">Sie verstehen, was auf Ihrem Dach passiert.</h2>
+      <p class="lead rv" style="margin-top:20px">Technische Details erkläre ich vor der Ausführung. Wichtige Positionen im Angebot haben einen QR-Code. Scannen Sie ihn und sehen Sie ein kurzes Erklärvideo.</p>
+      <ul class="checks rv">
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Klare Angebote statt Verkaufsfloskeln</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Kurze Fachvideos zu Traufblech, Attika und Gefälle</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg>Ein Ansprechpartner von der Planung bis zur Abnahme</li>
+      </ul>
     </div>
-    <div class="wiz rv" id="wiz">
-      <div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
-      <div class="pane on"><h3>Worum geht es?</h3><div class="opts" id="o1">
-        <button class="opt" aria-pressed="false"><svg viewBox="0 0 30 30" fill="none" stroke="#E0915A" stroke-width="2.2"><path d="M3 10h24a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6zM21 16v12"/></svg>Dachrinne</button>
-        <button class="opt" aria-pressed="false"><svg viewBox="0 0 30 30" fill="none" stroke="#E0915A" stroke-width="2.2"><path d="M10 28V8h10v20M8 8h14M12 4h6v4"/></svg>Kamin</button>
-        <button class="opt" aria-pressed="false"><svg viewBox="0 0 30 30" fill="none" stroke="#E0915A" stroke-width="2.2"><path d="M4 26V4h22v22zM4 11h22M4 18h22"/></svg>Wandverkleidung</button>
-        <button class="opt" aria-pressed="false"><svg viewBox="0 0 30 30" fill="none" stroke="#E0915A" stroke-width="2.2"><path d="M18 4a7 7 0 0 0-6 10L4 22l4 4 8-8a7 7 0 0 0 10-6l-4 2-3-3 2-4z"/></svg>Reparatur</button>
-      </div></div>
-      <div class="pane"><h3>Wie dringend?</h3><div class="opts" id="o2">
-        <button class="opt" aria-pressed="false"><svg viewBox="0 0 30 30" fill="none" stroke="#E0915A" stroke-width="2.2"><path d="M15 3v14M15 23v2"/><circle cx="15" cy="15" r="12"/></svg>Es tropft schon</button>
-        <button class="opt" aria-pressed="false"><svg viewBox="0 0 30 30" fill="none" stroke="#E0915A" stroke-width="2.2"><rect x="4" y="6" width="22" height="20"/><path d="M4 12h22M10 3v6M20 3v6"/></svg>In den nächsten Wochen</button>
-        <button class="opt" aria-pressed="false"><svg viewBox="0 0 30 30" fill="none" stroke="#E0915A" stroke-width="2.2"><circle cx="15" cy="15" r="12"/><path d="M15 8v7l5 3"/></svg>Ohne Eile, erst Angebot</button>
-      </div></div>
-      <div class="pane"><h3>Ihre Daten</h3>
-        <div class="field"><label for="nm">Name</label><input id="nm" autocomplete="name"></div>
-        <div class="field"><label for="ort">Ort</label><input id="ort" placeholder="z. B. Eltmann"></div>
-        <div class="photo">＋ Foto vom Dach hinzufügen (optional)</div>
-      </div>
-      <div class="pane"><div class="done"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><path d="M30 52 44 66 71 37"/></svg><h3>Anfrage gesendet!</h3><p id="sum"></p><div class="demo">Vorführung: In diesem Entwurf wird nichts verschickt.</div></div></div>
-      <div class="nav" id="nav"><button class="back" id="back" hidden type="button">‹ Zurück</button><button class="btn" id="next" type="button">Weiter</button></div>
+    <div class="offer" id="offer">
+      <h4>Angebot (Beispiel)</h4>
+      <div class="ttl">Dachentwässerung Einfamilienhaus</div>
+      <div class="pos"><div><b>Dachrinne Titanzink</b><span>inkl. Rinnenhalter</span></div><div class="qr"></div></div>
+      <div class="pos"><div><b>Traufblech</b><span>Was ist das? Video im Code</span></div><div class="qr"></div></div>
+      <div class="pos"><div><b>Fallrohr mit Anschluss</b><span>an die Grundleitung</span></div><div class="qr"></div></div>
+      <div class="play"><i></i><div><b style="display:block">Was ist ein Traufblech?</b>Erklärvideo, 1 Minute</div></div>
     </div>
   </div>
 </section>
 
-<section class="area" id="gebiet">
+<section class="layers dark">
+  <div class="wrap grid">
+    <div>
+      <h2 class="rv" style="margin-bottom:16px">So ist Ihr Dach aufgebaut.</h2>
+      <p class="lead rv">Tippen Sie auf eine Schicht. So sehen Sie, wofür sie da ist.</p>
+      <div class="tabs" role="tablist" style="margin-top:26px"><button class="tab" role="tab" aria-selected="true" data-k="g">Gründach</button><button class="tab" role="tab" aria-selected="false" data-k="f">Flachdach</button><button class="tab" role="tab" aria-selected="false" data-k="b">Balkon</button></div>
+      <div class="ldesc" id="ldesc"></div>
+    </div>
+    <div class="stack"><svg id="stack" viewBox="0 0 460 380" aria-hidden="true"></svg></div>
+  </div>
+</section>
+
+<section class="grow" id="grow"><div class="pin"><div class="frame" id="frame"><img id="gimg" src="r9.jpg" alt="" loading="lazy"></div><div class="cap" id="gcap">Sauber ausgeführt.<br>Dauerhaft gelöst.</div></div></section>
+
+<section id="ablauf">
   <div class="wrap">
-    <div class="head"><h2 class="rv">Hier sind<br>wir unterwegs.</h2><p class="rv">Von Eltmann aus im ganzen Landkreis Haßberge und bis Bamberg.</p></div>
-    <div class="towns" id="towns"><span class="home">Eltmann</span><span>Ebelsbach</span><span>Haßfurt</span><span>Zeil am Main</span><span>Sand am Main</span><span>Knetzgau</span><span>Oberaurach</span><span>Bamberg</span></div>
-    <div class="info">
-      <div class="rv"><b>Adresse</b><span>Hangleite 14<br>97483 Eltmann</span></div>
-      <div class="rv"><b>Telefon</b><span><a href="tel:015111862646">0151 11862646</a></span></div>
-      <div class="rv"><b>Erreichbar</b><span>Montag bis Freitag<br>8 bis 16 Uhr</span></div>
+    <div class="head"><h2 class="rv">So läuft es ab</h2><p class="lead rv">Drei Schritte von Ihrer Anfrage bis zum fertigen Dach.</p></div>
+    <div class="bar" id="bar"><i></i></div>
+    <div class="steps">
+      <div class="step rv"><div class="n">1</div><h3>Anfrage</h3><p>Rufen Sie an oder schicken Sie die Anfrage unten ab, gern mit einem Foto.</p></div>
+      <div class="step rv"><div class="n">2</div><h3>Besichtigung und Angebot</h3><p>Ich schaue mir alles vor Ort an und erstelle ein verständliches Angebot.</p></div>
+      <div class="step rv"><div class="n">3</div><h3>Ausführung</h3><p>Zum vereinbarten Termin, sauber gemacht und gemeinsam abgenommen.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="req dark" id="anfrage">
+  <div class="wrap grid">
+    <div>
+      <h2 class="rv">Anfrage in einer Minute</h2>
+      <p class="lead rv" style="margin-top:18px">Sagen Sie kurz, worum es geht. Ich melde mich mit einem Termin für die Besichtigung.</p>
+      <div class="contact rv">Lieber direkt anrufen?<a class="tel" href="tel:+4915111862646">01511 1862646</a>Montag bis Freitag, 8 bis 16 Uhr</div>
+    </div>
+    <form class="wiz rv" id="wiz" novalidate onsubmit="return false">
+      <div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="pane on"><h3>Worum geht es?</h3><div class="opts" id="o1">
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><path d="M3 10h24a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6zM21 16v12"/></svg>Dachrinne oder Fallrohr</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><path d="M10 28V8h10v20M8 8h14M12 4h6v4"/></svg>Kamin oder Wand</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><path d="M3 14h24M3 19h24M5 24h20"/></svg>Flachdach oder Balkon</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><path d="M3 22h24M8 22c0-6 3-9 7-11M15 22c0-5 2-8 6-10M22 22c0-3 1-5 3-6"/></svg>Gründach</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><path d="M18 4a7 7 0 0 0-6 10L4 22l4 4 8-8a7 7 0 0 0 10-6l-4 2-3-3 2-4z"/></svg>Reparatur</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><circle cx="15" cy="15" r="11"/><path d="M12 12a3 3 0 1 1 4 3c-1 .5-1 1-1 2M15 21v1"/></svg>Etwas anderes</button>
+      </div></div>
+      <div class="pane"><h3>Wie dringend ist es?</h3><div class="opts" id="o2">
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><path d="M15 4c5 7 7 10 7 14a7 7 0 0 1-14 0c0-4 2-7 7-14z"/></svg>Es ist schon undicht</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><rect x="4" y="6" width="22" height="20" rx="2"/><path d="M4 12h22M10 3v6M20 3v6"/></svg>In den nächsten Wochen</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><path d="M6 4h13l5 5v17H6zM10 14h10M10 19h10"/></svg>Erst ein Angebot</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><path d="M4 26V12l11-8 11 8v14zM11 26v-8h8v8"/></svg>Für einen Neubau</button>
+      </div></div>
+      <div class="pane"><h3>Wie erreiche ich Sie?</h3>
+        <div class="field"><label for="nm">Name</label><input id="nm" autocomplete="name"></div>
+        <div class="two"><div class="field"><label for="tl">Telefon oder E-Mail</label><input id="tl" autocomplete="tel"></div><div class="field"><label for="ort">Ort</label><input id="ort" placeholder="z. B. Eltmann" autocomplete="address-level2"></div></div>
+        <label class="photo"><input type="file" accept="image/*" hidden id="ph">＋ <span id="phl">Foto anhängen (optional)</span></label>
+        <div class="err" id="err" role="alert"></div>
+      </div>
+      <div class="pane"><div class="done"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><path d="M30 52 44 66 71 37"/></svg><h3>Anfrage gesendet</h3><p id="sum"></p><div class="demo">Vorführung: In diesem Entwurf wird nichts verschickt.</div></div></div>
+      <div class="nav" id="nav"><button class="back" id="back" type="button" style="visibility:hidden">Zurück</button><button class="btn" id="next" type="button">Weiter</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="faq" id="fragen">
+  <div class="wrap grid">
+    <div><h2 class="rv">Häufige Fragen</h2><p class="lead rv" style="margin-top:18px">Ihre Frage ist nicht dabei? Rufen Sie einfach an.</p></div>
+    <div class="rv">
+      <details><summary>Was kostet eine neue Dachrinne?</summary><p>Das hängt von der Länge, dem Material und davon ab, ob ein Gerüst nötig ist. Nach der Besichtigung bekommen Sie ein genaues Angebot, in dem jede Position erklärt ist.</p></details>
+      <details><summary>Kann ich die Kosten von der Steuer absetzen?</summary><p>In der Regel ja. Bei Handwerkerleistungen an Ihrem Haus können Sie 20 Prozent der Arbeitskosten absetzen, bis zu 1.200 Euro im Jahr. Wichtig sind eine Rechnung und die Zahlung per Überweisung. Fragen Sie im Zweifel Ihren Steuerberater.</p></details>
+      <details><summary>Welches Material ist das richtige?</summary><p>Titanzink ist langlebig und der Klassiker. Kupfer hält sehr lange und bekommt mit der Zeit eine schöne Patina. Aluminium ist leicht und günstig. Ich berate Sie, was zu Ihrem Haus passt.</p></details>
+      <details><summary>Wie oft sollte die Dachrinne gereinigt werden?</summary><p>Ein bis zwei Mal im Jahr, am besten im Frühjahr und im Herbst. Stehen Bäume in der Nähe, auch öfter.</p></details>
+      <details><summary>Kommen Sie auch für kleine Reparaturen?</summary><p>Ja. Eine undichte Stelle früh zu beheben ist günstiger, als später einen Wasserschaden zu reparieren.</p></details>
+      <details><summary>Wo sind Sie im Einsatz?</summary><p>Von Eltmann aus im Raum Bamberg und im Landkreis Haßberge, zum Beispiel in Ebelsbach, Haßfurt, Zeil am Main, Knetzgau und Bamberg.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="kontakt" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><h2 class="rv">So finden Sie mich</h2></div>
+    <div class="grid">
+      <div class="card rv"><h3>Kontakt</h3><p>Spenglerei Hümmer UG &amp; Co. KG<br>Hangleite 14<br>97483 Eltmann<br><a href="tel:+4915111862646"><b>01511 1862646</b></a></p></div>
+      <div class="card rv"><h3>Erreichbar</h3><div class="hours"><span>Montag bis Freitag</span><b>8 bis 16 Uhr</b><span>Samstag und Sonntag</span><span>geschlossen</span></div><div class="open" id="open"><i></i><span>Öffnungszeiten</span></div></div>
+      <div class="mapc rv">
+        <svg viewBox="0 0 1000 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-20 210C120 170 230 240 380 200S620 130 760 170 920 220 1020 180" fill="none" stroke="#2f5d75" stroke-width="22" stroke-linecap="round"/><g stroke="#3a4248" stroke-width="3" fill="none"><path d="M0 90h1000M0 150h1000M180 0v300M420 0v300M640 0v300M860 0v300"/></g><g stroke="#4d565c" stroke-width="6" fill="none"><path d="M0 120 300 110 520 140 1000 100"/><path d="M520 0 500 300"/></g><circle class="ring" cx="510" cy="132" r="18" fill="none" stroke="#E7A3AC" stroke-width="3"/><g class="pinp"><path d="M510 132c-14-18-22-28-22-40a22 22 0 0 1 44 0c0 12-8 22-22 40z" fill="#8C2232"/><circle cx="510" cy="92" r="8" fill="#fff"/></g></svg>
+        <div class="in"><div><b>Hangleite 14, Eltmann</b><span>Am Main zwischen Bamberg und Haßfurt</span></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hangleite+14+97483+Eltmann" target="_blank" rel="noopener">Route planen</a></div>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="end">
   <h2>Gefällt Ihnen der Entwurf?</h2>
-  <p>Wir setzen Ihre eigenen Fotos ein und passen alles mit Ihnen an. Kostenlos und unverbindlich.</p>
+  <p>Wir setzen Ihre eigenen Projektfotos und Videos ein und stimmen alles mit Ihnen ab. Kostenlos und unverbindlich.</p>
   <a class="btn" href="https://izy-media.de/#kontakt">Kostenlos beraten lassen</a>
-  <small>izymedia.kontakt@gmail.com · izy-media.de</small>
+  <small>IZY Media · izymedia.kontakt@gmail.com · izy-media.de</small>
 </section>
-<footer><div class="wrap"><span>Spenglerei Hümmer · Hangleite 14 · 97483 Eltmann</span><span>Entwurf von IZY Media · Platzhalter-Fotos: Unsplash</span></div></footer>
+</main>
+<footer><div class="wrap"><span>© Spenglerei Hümmer UG &amp; Co. KG, Eltmann</span><span><a href="#">Impressum</a><a href="#">Datenschutz</a></span></div></footer>
+<div class="mbar" id="mbar"><a class="btn ghost" href="tel:+4915111862646">Anrufen</a><a class="btn" href="#anfrage">Anfrage stellen</a></div>
 
 <script>
 (function(){
-  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll('.hero h1 .l span').forEach(function(s,i){s.style.transitionDelay=(.15+i*.13)+'s';});
-  requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('ready');});});
-  /* Regentropfen in der Rinne */
-  var g=document.getElementById('drops'),NS='http://www.w3.org/2000/svg';
-  function drop(){if(document.hidden)return;var c=document.createElementNS(NS,'ellipse');c.setAttribute('class','drop');c.setAttribute('rx','3.5');c.setAttribute('ry','6');var x=20+Math.random()*150;c.setAttribute('cx',x);c.setAttribute('cy',-10);g.appendChild(c);
-    if(!c.animate){return;}
-    var fall=c.animate([{transform:'translate(0,0)'},{transform:'translate(0,50px)'}],{duration:500,easing:'ease-in'});
-    fall.onfinish=function(){var a=c.animate([{transform:'translate(0,50px)',opacity:1},{transform:'translate('+(193-x)+'px,50px)',opacity:1},{transform:'translate('+(193-x)+'px,330px)',opacity:.9},{transform:'translate('+(193-x)+'px,345px)',opacity:0}],{duration:1600+Math.random()*400,easing:'cubic-bezier(.5,0,.8,.6)'});a.onfinish=function(){c.remove();};};}
-  if(!rm)setInterval(drop,260);
-  /* Text-Füllung */
-  var fp=document.getElementById('fill'),parts=[];
-  [].slice.call(fp.childNodes).forEach(function(n){var isR=n.nodeType===1;n.textContent.split(/(\s+)/).forEach(function(w){if(!w.trim()){parts.push(document.createTextNode(w));return;}var s=document.createElement('span');if(isR)s.className='r';s.textContent=w;parts.push(s);});});
-  fp.innerHTML='';parts.forEach(function(p){fp.appendChild(p);});var words=fp.querySelectorAll('span');
-  var hd=document.getElementById('hd'),grow=document.getElementById('grow'),frame=document.getElementById('frame'),gimg=document.getElementById('gimg'),gcap=document.getElementById('gcap');
-  function cl(v){return Math.max(0,Math.min(1,v));}
-  function tick(){var vh=innerHeight,ph=document.querySelector('.prev').offsetHeight;
-    hd.style.top=Math.max(0,ph-scrollY)+'px';hd.classList.toggle('stuck',scrollY>ph);
-    var fr=fp.getBoundingClientRect(),n=Math.floor(cl((vh*.85-fr.top)/(fr.height+vh*.35))*words.length*1.05);words.forEach(function(w,i){w.classList.toggle('on',i<n);});
-    var r=grow.getBoundingClientRect(),p=cl(-r.top/(grow.offsetHeight-vh*.9)),e=1-Math.pow(1-p,3);
-    frame.style.clipPath='inset('+(18*(1-e))+'% '+(24*(1-e))+'% '+(18*(1-e))+'% '+(24*(1-e))+'%)';gimg.style.transform='scale('+(1.3-.3*e)+')';
-    var c=cl((p-.6)/.25);gcap.style.opacity=c;gcap.style.transform='translateY('+(30*(1-c))+'px)';}
-  if(!rm){addEventListener('scroll',function(){requestAnimationFrame(tick);},{passive:true});addEventListener('resize',tick);}else{words.forEach(function(w){w.classList.add('on');});gcap.style.opacity=1;}
-  tick();
-  /* Einblenden */
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -12% 0px'});
-  document.querySelectorAll('.rv,.sv,#towns').forEach(function(el){io.observe(el);});
-  document.querySelectorAll('.row3 .sv').forEach(function(s,i){s.style.transitionDelay=(i*.14)+'s';});
-  document.querySelectorAll('#towns span').forEach(function(s,i){s.style.transitionDelay=(i*.07)+'s';});
-  /* Anfrage */
-  var step=0,sel={a:null,b:null},panes=document.querySelectorAll('.pane'),bars=document.querySelectorAll('.prog i'),next=document.getElementById('next'),back=document.getElementById('back');
-  function pick(id,key,adv){document.querySelectorAll('#'+id+' .opt').forEach(function(o){o.onclick=function(){sel[key]=o.textContent.trim();[].forEach.call(o.parentNode.children,function(c){c.setAttribute('aria-pressed',c===o);});setTimeout(function(){go(adv);},250);};});}
-  pick('o1','a',1);pick('o2','b',2);
-  function shake(){var w=document.getElementById('wiz');if(!rm&&w.animate)w.animate([{transform:'translateX(0)'},{transform:'translateX(-8px)'},{transform:'translateX(8px)'},{transform:'translateX(0)'}],{duration:300});}
-  function go(s){if(s===1&&!sel.a)return shake();if(s===2&&!sel.b)return shake();if(s===3&&!document.getElementById('nm').value.trim()){document.getElementById('nm').focus();return shake();}
-    step=s;panes.forEach(function(p,i){p.classList.toggle('on',i===s);});bars.forEach(function(b,i){b.classList.toggle('on',i<=s);});
-    back.hidden=(s===0||s===3);next.style.display=s===3?'none':'';next.textContent=s===2?'Anfrage senden':'Weiter';
-    if(s===3)document.getElementById('sum').textContent=sel.a+' · '+sel.b+'. Wir melden uns schnellstmöglich bei Ihnen.';}
-  next.onclick=function(){go(step+1);};back.onclick=function(){go(step-1);};
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+$$('.hero h1 .l span').forEach(function(s,i){s.style.transitionDelay=(.12+i*.12)+'s'});
+$$('.hero .fade').forEach(function(s,i){s.style.transitionDelay=(.5+i*.15)+'s'});
+requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('ready')})});
+/* Menü */
+var menu=$('#menu'),bg=$('#burger');function mt(o){menu.classList.toggle('open',o);menu.setAttribute('aria-hidden',!o);bg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+bg.onclick=function(){mt(true)};$('#mx').onclick=function(){mt(false)};menu.querySelectorAll('a').forEach(function(a){a.onclick=function(){mt(false)}});
+/* Regen */
+var g=$('#drops'),NS='http://www.w3.org/2000/svg';
+function drop(){if(document.hidden||!g.animate)return;var c=document.createElementNS(NS,'ellipse');c.setAttribute('class','drop');c.setAttribute('rx','3.4');c.setAttribute('ry','6');var x=18+Math.random()*150;c.setAttribute('cx',x);c.setAttribute('cy',-10);g.appendChild(c);
+ c.animate([{transform:'translate(0,0)'},{transform:'translate(0,50px)'}],{duration:480,easing:'ease-in'}).onfinish=function(){c.animate([{transform:'translate(0,50px)'},{transform:'translate('+(187-x)+'px,50px)'},{transform:'translate('+(187-x)+'px,318px)',opacity:.9},{transform:'translate('+(187-x)+'px,335px)',opacity:0}],{duration:1600+Math.random()*400,easing:'cubic-bezier(.5,0,.8,.6)'}).onfinish=function(){c.remove()}}}
+if(!rm&&innerWidth>980)setInterval(drop,280);
+/* Geöffnet? (Zeit in Deutschland) */
+try{var p=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date()),wd='',hr=0;p.forEach(function(x){if(x.type==='weekday')wd=x.value;if(x.type==='hour')hr=+x.value});var on=['Mo','Di','Mi','Do','Fr'].some(function(d){return wd.indexOf(d)===0})&&hr>=8&&hr<16;var o=$('#open');o.classList.toggle('y',on);o.lastChild.textContent=on?'Jetzt erreichbar':'Gerade geschlossen, Anfrage geht immer'}catch(e){}
+/* Einblenden */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add('in');io.unobserve(t);if(t.id==='stars')count()})},{rootMargin:'0px 0px -10% 0px'});
+$$('.rv,#stars,#offer,#bar').forEach(function(el){io.observe(el)});
+['.svc .grid','.praise','.steps','.find .grid','.checks'].forEach(function(s){$$(s+' > .rv, '+s+' > li').forEach(function(c,i){c.style.transitionDelay=(i*.1)+'s'})});
+$$('#stars svg').forEach(function(s,i){s.style.transitionDelay=(.2+i*.12)+'s'});
+$$('.qr').forEach(function(q,k){for(var i=0;i<25;i++){var b=document.createElement('i');if((i*7+k*3)%3===0||[0,4,20].indexOf(i)>-1)b.style.background='#16181A';else b.style.background='transparent';b.style.transitionDelay=(.3+k*.25+i*.015)+'s';q.appendChild(b)}});
+function count(){var el=$('#cnt');if(rm){el.textContent='5,0';return}var t0=null;function f(t){t0=t0||t;var p=Math.min(1,(t-t0)/1400),v=5*(1-Math.pow(1-p,3));el.textContent=v.toFixed(1).replace('.',',');if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+/* Schichten */
+var L={g:{t:'Gründach',d:'Die Pflanzen speichern Regenwasser, kühlen im Sommer und schützen die Abdichtung vor Sonne und Hagel.',l:[['Pflanzen','#6FA35A'],['Substrat','#7A6A55'],['Drainage','#3b3f43'],['Wurzelschutz','#2a2d30'],['Abdichtung','#8C2232'],['Dämmung','#d9dde0'],['Tragwerk','#8a9298']]},
+ f:{t:'Flachdach',d:'Wichtig sind die richtige Abdichtung, genug Gefälle und eine saubere Attika am Rand, damit das Wasser sicher abläuft.',l:[['Attika-Blech','#C9D0D4'],['Abdichtung, 2 Lagen','#8C2232'],['Gefälledämmung','#d9dde0'],['Dampfsperre','#3b3f43'],['Tragwerk','#8a9298']]},
+ b:{t:'Balkon und Terrasse',d:'Unter dem Belag schützt eine Bitumenabdichtung die Decke. Ein Tropfblech am Rand leitet das Wasser ab.',l:[['Belag','#B9A58A'],['Splitt oder Stelzlager','#7d7468'],['Schutzlage','#3b3f43'],['Abdichtung','#8C2232'],['Gefälleestrich','#9aa1a6'],['Betondecke','#6c757b']]}};
+var st=$('#stack'),ld=$('#ldesc');
+function draw(k){var d=L[k],n=d.l.length,h=Math.min(44,260/n),s='';d.l.forEach(function(x,i){var y=60+i*(h+10);s+='<g class="ly" data-i="'+i+'" style="transform:translate('+(i%2?14:-14)+'px,'+(-30-i*8)+'px);opacity:0"><path d="M60 '+(y+h)+' L120 '+y+' L440 '+y+' L380 '+(y+h)+' Z" fill="'+x[1]+'"/><rect x="60" y="'+(y+h)+'" width="320" height="8" fill="'+x[1]+'" style="filter:brightness(.7)"/></g>'});
+ st.innerHTML=s;ld.innerHTML='<h3>'+d.t+'</h3><p class="lead" style="margin:0">'+d.d+'</p><ol>'+d.l.map(function(x,i){return '<li data-i="'+i+'"><i style="background:'+x[1]+'"></i>'+x[0]+'</li>'}).join('')+'</ol>';
+ var gs=st.querySelectorAll('.ly');gs.forEach(function(gl,i){setTimeout(function(){gl.style.transform='';gl.style.opacity=1},rm?0:80+i*90)});
+ function hl(i){gs.forEach(function(gl,j){gl.classList.toggle('hl',j==i);gl.style.transform=j==i?'translateX(-16px)':''});ld.querySelectorAll('li').forEach(function(li,j){li.classList.toggle('hl',j==i)})}
+ ld.querySelectorAll('li').forEach(function(li){li.onmouseenter=li.onclick=function(){hl(li.dataset.i)}});gs.forEach(function(gl){gl.onmouseenter=gl.onclick=function(){hl(gl.dataset.i)}})}
+$$('.tab').forEach(function(t){t.onclick=function(){$$('.tab').forEach(function(x){x.setAttribute('aria-selected',x===t)});draw(t.dataset.k)}});
+var lio=new IntersectionObserver(function(es){if(es[0].isIntersecting){draw('g');lio.disconnect()}},{threshold:.3});lio.observe(st);
+/* Scroll */
+var hd=$('#hd'),pv=$('.prev'),grow=$('#grow'),frame=$('#frame'),gimg=$('#gimg'),gcap=$('#gcap'),mbar=$('#mbar'),req=$('#anfrage');
+function cl(v){return Math.max(0,Math.min(1,v))}
+function tick(){var vh=innerHeight,ph=pv.offsetHeight,y=scrollY;hd.style.top=Math.max(0,ph-y)+'px';hd.classList.toggle('stuck',y>ph+10);
+ var rr=req.getBoundingClientRect();mbar.classList.toggle('show',y>vh*.6&&!(rr.top<vh&&rr.bottom>0));
+ if(rm)return;var r=grow.getBoundingClientRect(),p=cl(-r.top/(grow.offsetHeight-vh)),e=1-Math.pow(1-p,3);
+ frame.style.clipPath='inset('+(16*(1-e))+'% '+(22*(1-e))+'% '+(16*(1-e))+'% '+(22*(1-e))+'% round '+(24*(1-e))+'px)';gimg.style.transform='scale('+(1.25-.25*e)+')';
+ var c=cl((p-.55)/.3);gcap.style.opacity=c;gcap.style.transform='translateY('+(30*(1-c))+'px)'}
+addEventListener('scroll',function(){requestAnimationFrame(tick)},{passive:true});addEventListener('resize',tick);tick();
+if(rm)gcap.style.opacity=1;
+/* Anfrage */
+var step=0,sel={a:null,b:null},panes=$$('.pane'),bars=$$('.prog i'),next=$('#next'),back=$('#back'),err=$('#err');
+function pick(id,key,adv){$$('#'+id+' .opt').forEach(function(o){o.onclick=function(){sel[key]=o.textContent.trim();[].forEach.call(o.parentNode.children,function(c){c.setAttribute('aria-pressed',c===o)});setTimeout(function(){go(adv)},220)}})}
+pick('o1','a',1);pick('o2','b',2);
+$('#ph').onchange=function(){if(this.files[0])$('#phl').textContent='Foto angehängt: '+this.files[0].name};
+function shake(){var w=$('#wiz');if(!rm&&w.animate)w.animate([{transform:'translateX(0)'},{transform:'translateX(-7px)'},{transform:'translateX(7px)'},{transform:'translateX(0)'}],{duration:280})}
+function go(s){if(s===1&&!sel.a){err.textContent='';return shake()}if(s===2&&!sel.b)return shake();
+ if(s===3){if(!$('#nm').value.trim()){err.textContent='Bitte geben Sie Ihren Namen ein.';$('#nm').focus();return shake()}if($('#tl').value.trim().length<5){err.textContent='Bitte geben Sie eine Telefonnummer oder E-Mail-Adresse ein, damit ich Sie erreichen kann.';$('#tl').focus();return shake()}err.textContent=''}
+ step=s;panes.forEach(function(p,i){p.classList.toggle('on',i===s)});bars.forEach(function(b,i){b.classList.toggle('on',i<=s)});
+ back.style.visibility=(s===0||s===3)?'hidden':'visible';next.style.display=s===3?'none':'';next.textContent=s===2?'Anfrage senden':'Weiter';
+ if(s===3)$('#sum').textContent=sel.a+', '+sel.b.toLowerCase()+'. Ich melde mich in Kürze bei Ihnen.'}
+next.onclick=function(){go(step+1)};back.onclick=function(){go(step-1)};
 })();
 </script>
 </body>
