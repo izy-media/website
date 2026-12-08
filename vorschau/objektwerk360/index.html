@@ -1,179 +1,174 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Entwurf für Objektwerk360 – IZY Media</title><meta name="robots" content="noindex, nofollow"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><style>
-@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
-@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
-:root{--slate:#16281E;--slate2:#203A2C;--zinc:#C6D3C9;--paper:#F1F4F0;--copper:#7DB33B;--copper-d:#5E8D27}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--slate);font:400 17px/1.6 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-img{display:block;max-width:100%}
-.demo{background:#000;color:#cfd5d8;font-size:13px;text-align:center;padding:9px 16px}
-.demo a{color:#fff;font-weight:600}
-.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--copper);color:#fff;text-decoration:none;font:600 16px Archivo,sans-serif;padding:16px 26px;border-radius:4px;border:0;cursor:pointer}
-.btn:hover{background:var(--copper-d)}
-.btn.line{background:none;box-shadow:inset 0 0 0 2px currentColor;color:#fff}
-.btn.line:hover{background:#fff;color:var(--slate)}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
-
-/* Header + Hero */
-.hero{position:relative;min-height:min(92vh,820px);color:#fff;display:flex;flex-direction:column;background:linear-gradient(90deg,rgba(18,25,29,.92) 0%,rgba(18,25,29,.7) 45%,rgba(18,25,29,.15) 100%),url(g2.jpg) center/cover}
-header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;font-size:20px;letter-spacing:-.01em;line-height:1}
-.logo svg{width:38px;height:38px}
-.logo small{display:block;font-weight:400;font-size:12px;letter-spacing:0;opacity:.75;margin-top:3px}
-nav{display:flex;gap:30px;align-items:center;font-size:15px}
-nav a{text-decoration:none;opacity:.85}
-nav a:hover{opacity:1}
-.hero>.wrap{width:100%}
-.hero .inner{flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:40px;padding-bottom:70px}
-.hero h1{font-weight:900;font-size:clamp(52px,8.6vw,124px);line-height:.88;letter-spacing:-.035em;margin:0 0 30px;max-width:9ch}
-.hero p{font-size:20px;max-width:470px;margin:0 0 34px;color:#dfe4e6}
-.hero .row{display:flex;gap:12px;flex-wrap:wrap}
-.storm{background:var(--copper);color:#fff}
-.storm .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
-.storm strong{font-size:19px}
-.storm span{opacity:.9}
-.storm a{color:#fff;font-weight:600}
-
-section{padding:100px 0}
-h2{font-weight:900;font-size:clamp(38px,5vw,66px);line-height:.95;letter-spacing:-.03em;margin:0 0 20px}
-.lede{font-size:19px;color:#4d5b61;max-width:560px;margin:0 0 56px}
-
-/* Leistungen */
-.svc{display:grid;grid-template-columns:1.25fr 1fr;gap:0;margin-bottom:28px;background:#fff;border-radius:6px;overflow:hidden}
-.svc:nth-child(even){grid-template-columns:1fr 1.25fr}
-.svc:nth-child(even) .ph{order:2}
-.svc .ph img{width:100%;height:100%;min-height:340px;object-fit:cover}
-.svc .tx{padding:44px 46px}
-.svc h3{font-weight:800;font-size:30px;letter-spacing:-.02em;margin:0 0 12px}
-.svc p{color:#4d5b61;margin:0 0 20px}
-.svc ul{margin:0;padding:0;list-style:none;columns:2;column-gap:24px}
-.svc li{padding:7px 0 7px 22px;position:relative;break-inside:avoid;font-size:16px}
-.svc li::before{content:"";position:absolute;left:0;top:15px;width:10px;height:3px;background:var(--copper)}
-
-/* Ablauf */
-.steps{background:var(--slate);color:#fff}
-.steps .lede{color:#aab5ba}
-.st{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:#3a4a52;border:2px solid #3a4a52}
-.st div{background:var(--slate);padding:32px 28px}
-.st b{display:block;font-size:56px;font-weight:900;line-height:1;color:var(--copper);margin-bottom:22px}
-.st h3{margin:0 0 8px;font-size:21px;font-weight:800}
-.st p{margin:0;color:#aab5ba;font-size:16px}
-
-/* Gebiet + Anfrage */
-.req{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
-.towns{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 36px}
-.towns span{background:#fff;border:1px solid #d9dedf;border-radius:4px;padding:7px 13px;font-size:15px}
-.contact p{margin:0 0 6px}
-.contact b{font-weight:800}
-form{background:#fff;border-radius:6px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-form .full{grid-column:1/-1}
-label{display:block;font-weight:600;font-size:14px;margin-bottom:7px}
-input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #cfd6d8;border-radius:4px;background:var(--paper);color:var(--slate)}
-textarea{min-height:110px;resize:vertical}
-.drop{border:1.5px dashed #b9c2c5;border-radius:4px;padding:18px;text-align:center;color:#5d6b71;font-size:15px}
-.ok{display:none;grid-column:1/-1;background:#F6E7DC;border-radius:4px;padding:14px 16px;font-size:15px}
-footer{background:#000;color:#9aa4a8;font-size:14px;padding:30px 0}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer a{color:#fff}
-
-/* --- Animationen --- */
-.js [data-r]{opacity:0;transform:translateY(42px);transition:opacity .9s ease,transform 1.2s cubic-bezier(.16,1,.3,1),clip-path 1.3s cubic-bezier(.77,0,.18,1)}
-.js [data-r].in{opacity:1;transform:none}
-.js [data-r=clip]{opacity:1;transform:none;clip-path:inset(100% 0 0 0)}
-.js [data-r=clip].in{clip-path:inset(0 0 0 0)}
-.js [data-r=left]{transform:translateX(-50px)}
-.js [data-r=zoom]{transform:scale(.92)}
-.js [data-r=zoom].in,.js [data-r=left].in{transform:none}
-.pxw{overflow:hidden}
-[data-px]{will-change:transform;transform:scale(1.12)}
-.ln{display:block;overflow:hidden;padding-bottom:.06em}
-.ln>span{display:block;transform:translateY(110%);transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
-.loaded .ln>span{transform:none}
-.ld{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-.loaded .ld{opacity:1;transform:none}
-.mq{overflow:hidden;white-space:nowrap}
-.mq>div{display:inline-flex;animation:mq 38s linear infinite}
-.mq:hover>div{animation-play-state:paused}
-@keyframes mq{to{transform:translateX(-50%)}}
-[data-sticky]{position:sticky;top:0;z-index:50;transition:background .4s,box-shadow .4s,backdrop-filter .4s}
-.rm *{animation:none!important;transition:none!important}
-.rm .ln>span,.rm .ld{transform:none;opacity:1}
-
-.hero{background:none!important;overflow:hidden;isolation:isolate}
-.hbg{position:absolute;inset:0;z-index:-1}
-.hbg img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);transition:transform 6s cubic-bezier(.16,1,.3,1)}
-.loaded .hbg img{transform:scale(1.02)}
-.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,25,29,.92) 0%,rgba(18,25,29,.7) 45%,rgba(18,25,29,.15) 100%)}
-.hero h1 .ln:nth-child(2)>span{transition-delay:.12s}.hero h1 .ln:nth-child(3)>span{transition-delay:.24s}
-.storm{transform:translateY(100%);transition:transform 1s cubic-bezier(.16,1,.3,1) .9s}
-.loaded .storm{transform:none}
-.nums{background:#fff;border-bottom:1px solid #dfe3e4}
-.nums .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:44px;padding-bottom:44px}
-.nums b{display:block;font-weight:900;font-size:clamp(44px,5vw,72px);line-height:1;letter-spacing:-.04em;color:var(--slate)}
-.nums b i{font-style:normal;color:var(--copper)}
-.nums span{color:#5d6b71;font-size:16px}
-.nums b span{color:inherit;font-size:inherit}
-.svc .ph{overflow:hidden;position:relative}
-.svc .ph::after{content:"";position:absolute;inset:0;background:var(--copper);transform-origin:right;transition:transform 1.1s cubic-bezier(.77,0,.18,1) .1s}
-.svc.in .ph::after{transform:scaleX(0)}
-.svc .ph img{transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
-.svc:hover .ph img{transform:scale(1.06)!important}
-.svc li{opacity:0;transform:translateX(-14px);transition:opacity .6s,transform .8s cubic-bezier(.16,1,.3,1)}
-.svc.in li{opacity:1;transform:none}
-.svc.in li:nth-child(2){transition-delay:.1s}.svc.in li:nth-child(3){transition-delay:.2s}.svc.in li:nth-child(4){transition-delay:.3s}
-.st div{transition:background .3s}
-.st div:hover{background:var(--slate2)}
-.st b{display:inline-block;transition:transform .5s cubic-bezier(.16,1,.3,1)}
-.st div:hover b{transform:translateY(-6px)}
-.btn{transition:background .25s,transform .25s}
-.btn:hover{transform:translateY(-2px)}
-@media (max-width:900px){.nums .wrap{grid-template-columns:1fr 1fr 1fr;gap:12px}.nums span{font-size:13px}.hbg::after{background:linear-gradient(180deg,rgba(18,25,29,.55),rgba(18,25,29,.9))}}
-@media (max-width:900px){
- nav .btn{padding:11px 14px;font-size:14px;white-space:nowrap}.logo{font-size:17px}
- nav a:not(.btn){display:none}
- .svc,.svc:nth-child(even){grid-template-columns:1fr}
- .svc:nth-child(even) .ph{order:0}
- .svc .ph img{min-height:240px;max-height:300px}
- .svc .tx{padding:30px 26px}
- .st{grid-template-columns:1fr 1fr}
- .req{grid-template-columns:1fr;gap:40px}
- form{grid-template-columns:1fr;padding:26px}
- section{padding:72px 0}
- .hero{background:linear-gradient(180deg,rgba(18,25,29,.55),rgba(18,25,29,.9)),url(g2.jpg) 70% center/cover}
-}
-@media (max-width:520px){.st{grid-template-columns:1fr}.svc ul{columns:1}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-.nm{display:inline-block;border:1.5px dashed currentColor;border-radius:8px;padding:.05em .35em;line-height:1.15;opacity:.92}
-
-.prev{background:#111;color:#eee;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:10px 16px}
-.prev b{color:#fff}.prev a{color:#fff;font-weight:700;margin-left:8px;white-space:nowrap}
-.izy{background:#111;color:#fff;text-align:center;padding:70px 24px}
-.izy h2{color:#fff;margin:0 0 14px}
-.izy p{max-width:560px;margin:0 auto 26px;color:#cfcfcf;font-size:18px}
-.izy a.cta{display:inline-block;background:#fff;color:#111;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:999px}
-.izy small{display:block;margin-top:16px;color:#9a9a9a;font-size:13px}
-.hero h1{max-width:none}</style></head><body><div class="prev">Entwurf von <b>IZY Media</b> für Objektwerk360: So könnte eure neue Website aussehen. Texte und Bilder sind Platzhalter. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
-<div class="hero"><div class="hbg"><img src="g2.jpg" alt="" width="1600" height="1067"></div><div class="wrap"><header>
-<a class="logo" href="#"><span>OBJEKTWERK360<small>Haus- und Gartenservice · Eltmann</small></span></a>
-<nav><a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#anfrage">Kontakt</a><a class="btn" href="#anfrage">Anfrage senden</a></nav></header></div>
-<div class="wrap inner"><h1><span class="ln"><span>Haus & Garten</span></span><span class="ln"><span>in guten Händen.</span></span></h1><p class="ld" style="--d:450ms">Hausmeisterservice, Gartenpflege und kleine Reparaturen aus Eltmann. Zuverlässig, pünktlich und mit Blick fürs Detail.</p>
-<div class="row ld" style="--d:600ms"><a class="btn" href="#anfrage">Anfrage senden</a><a class="btn line" href="#leistungen">Unsere Leistungen</a></div></div></div>
-<div class="storm"><div class="wrap"><div><strong>Hecke, Terrasse oder Reparatur?</strong> <span>Wir kümmern uns darum.</span></div><a href="#anfrage">Jetzt anfragen</a></div></div>
-<section id="leistungen"><div class="wrap"><h2 data-r>Was wir machen</h2><p class="lede" data-r>Damit Haus und Grundstück immer gepflegt aussehen, ohne dass ihr euch darum kümmern müsst.</p><div class="svc" data-r><div class="ph"><img data-px="0.1" src="g7.jpg" alt="" width="1600" height="1067" loading="lazy"></div><div class="tx"><h3>Gartenpflege</h3><p>Hecken schneiden, Rasen mähen und alles in Form halten, regelmäßig oder einmalig.</p><ul><li>Heckenschnitt</li><li>Rasenpflege</li><li>Grünschnitt</li><li>Pflanzarbeiten</li></ul></div></div><div class="svc" data-r><div class="ph"><img data-px="0.1" src="g1.jpg" alt="" width="1600" height="1067" loading="lazy"></div><div class="tx"><h3>Reinigung</h3><p>Terrassen, Wege und Flächen wieder sauber und schön.</p><ul><li>Terrassenreinigung</li><li>Wege</li><li>Fassaden</li><li>Nach Absprache</li></ul></div></div><div class="svc" data-r><div class="ph"><img data-px="0.1" src="g8.jpg" alt="" width="1600" height="1067" loading="lazy"></div><div class="tx"><h3>Hausmeisterservice</h3><p>Kleine Reparaturen und Pflege rund ums Haus, schnell erledigt.</p><ul><li>Kleinreparaturen</li><li>Objektbetreuung</li><li>Kontrollgänge</li><li>Winterdienst</li></ul></div></div></div></section>
-<section class="steps" id="ablauf"><div class="wrap"><h2 data-r>So läuft es ab</h2><p class="lede" data-r>Unkompliziert, pünktlich und mit klarem Preis.</p>
-<div class="st" data-stagger="130"><div><b>1</b><h3>Anfrage</h3><p>Ihr schreibt uns oder ruft an. Ein Foto hilft schon viel.</p></div><div><b>2</b><h3>Termin vor Ort</h3><p>Wir schauen uns alles an und beraten euch.</p></div><div><b>3</b><h3>Angebot</h3><p>Ihr bekommt ein klares Angebot ohne versteckte Kosten.</p></div><div><b>4</b><h3>Ausführung</h3><p>Sauber, zuverlässig und so, wie besprochen.</p></div></div></div></section>
-<section id="anfrage"><div class="wrap req"><div><h2 data-r>Anfrage senden</h2><p class="lede" data-r style="margin-bottom:0">Wir sind in Eltmann und Umgebung für euch unterwegs:</p>
-<div class="towns" data-stagger="60"><span>Eltmann</span><span>Ebelsbach</span><span>Haßfurt</span><span>Zeil am Main</span><span>Sand am Main</span><span>Knetzgau</span><span>Bamberg</span></div>
-<div class="contact"><p><b>Objektwerk360</b></p><p>Kleinhenzstraße 11, 97483 Eltmann</p><p style="margin-top:14px"><a href="tel:01743165281">0174 3165281</a></p><p style="margin-top:14px">Mo bis Fr, 8 bis 17 Uhr</p></div></div>
-<form id="f" novalidate data-r><div class="full"><label for="art">Worum geht es?</label><select id="art"><option>Gartenpflege</option><option>Heckenschnitt</option><option>Terrassenreinigung</option><option>Hausmeisterservice</option><option>Etwas anderes</option></select></div>
-<div><label for="n">Name</label><input id="n" autocomplete="name"></div><div><label for="o">Ort</label><input id="o" placeholder="z. B. Eltmann"></div>
-<div class="full"><label for="m">Beschreibung</label><textarea id="m" placeholder="Was habt ihr vor?"></textarea></div>
-<div class="full"><button class="btn" type="submit" style="width:100%">Anfrage senden</button></div><div class="ok" id="ok" role="status">Das ist ein Entwurf. Auf der fertigen Seite käme eure Anfrage direkt im Postfach an.</div></form></div></section>
-<section class="izy"><h2>Gefällt euch der Entwurf?</h2><p>Diese Vorschau haben wir von IZY Media aus Eltmann für Objektwerk360 gebaut. Wir passen Texte, Bilder und Farben gemeinsam mit euch an. Das Kennenlernen ist kostenlos.</p><a class="cta" href="https://izy-media.de/#kontakt">Kostenlos beraten lassen</a><small>izymedia.kontakt@gmail.com · izy-media.de</small></section>
-<footer><div class="wrap"><span>Objektwerk360</span><span>Entwurf von <a href="https://izy-media.de">IZY Media</a>. Fotos: Unsplash.</span></div></footer>
-<script src="../../beispiele/anim.js"></script><script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});</script></body></html>
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Objektwerk360 – Hausmeisterservice & Gartenpflege in Eltmann</title><meta name="description" content="Objektwerk360 aus Eltmann: Hausmeisterservice, Gartenpflege, Terrassenreinigung und kleine Reparaturen. Zuverlässig und ordentlich. 5,0 Sterne bei Google."><meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Objektwerk360", "address": {"@type": "PostalAddress", "streetAddress": "Kleinhenzstraße 11", "postalCode": "97483", "addressLocality": "Eltmann", "addressCountry": "DE"}, "telephone": "+491743165281", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "6"}}</script>
+<style>@font-face{font-family:Mr;src:url(../../beispiele/fonts/manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:Mr;src:url(../../beispiele/fonts/manrope-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}@font-face{font-family:Bg;src:url(../../beispiele/fonts/bricolage-grotesque-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}:root{--bg:#F4F7F2;--ink:#14261C;--mute:#56685C;--acc:#2F8F4E;--onacc:#fff;--line:#DCE6DC;--card:#fff;--soft:#E3F1E6;--dark:#14261C;--hdbg:rgba(244,247,242,.92);--badgebg:#fff;--trustbg:#fff;--disp:Mr;--body:Mr;--dw:700;--ls:-.035em;--r:14px;--r2:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}main{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 var(--body),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-family:var(--disp);font-weight:var(--dw);letter-spacing:var(--ls);line-height:1}
+h2{font-size:clamp(40px,5.4vw,70px)}.lead{font-size:19px;color:var(--mute);max-width:520px}
+section{padding:120px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.prev{background:#111;color:#c8ccd0;font-size:13px;text-align:center;padding:9px 14px;position:relative;z-index:60}.prev b{color:#fff}.prev a{color:#fff;font-weight:600;margin-left:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--acc);color:var(--onacc);text-decoration:none;font:700 16px var(--body);padding:16px 26px;border:0;border-radius:var(--r);cursor:pointer;white-space:nowrap;transition:transform .2s,filter .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(.92);box-shadow:0 12px 26px -12px var(--acc)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+header{position:fixed;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
+header.stuck{background:var(--hdbg);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:10px;line-height:1}.logo svg{width:40px;height:40px;flex:none}
+.logo b{display:block;font-family:var(--disp);font-weight:var(--dw);font-size:22px}.logo small{display:block;font-size:11px;letter-spacing:.12em;color:var(--mute);margin-top:3px}
+header nav{display:flex;gap:28px;font-size:15px;font-weight:600}header nav a{text-decoration:none;opacity:.75}header nav a:hover{opacity:1}
+.hd-btn{padding:11px 18px;font-size:15px}.burger{display:none;background:none;border:0;padding:8px;cursor:pointer;color:inherit}.burger svg{width:28px;height:28px}
+.menu{position:fixed;inset:0;background:var(--bg);z-index:70;display:flex;flex-direction:column;padding:90px 28px 28px;gap:4px;transform:translateY(-100%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.menu.open{transform:none}.menu a{text-decoration:none;font-family:var(--disp);font-weight:var(--dw);font-size:38px;padding:6px 0;border-bottom:1px solid var(--line)}
+.menu .x{position:absolute;top:18px;right:18px;background:none;border:0;font-size:36px;cursor:pointer;color:inherit}
+.fade{opacity:0;transform:translateY(16px);transition:opacity .9s,transform .9s cubic-bezier(.16,1,.3,1)}.ready .fade{opacity:1;transform:none}
+.h1l{display:block;overflow:hidden;padding-bottom:.06em}.h1l>span{display:block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.16,1,.3,1)}.ready .h1l>span{transform:none}
+.badge{display:inline-flex;align-items:center;gap:10px;border-radius:40px;padding:8px 16px 8px 10px;font-size:14px;font-weight:600;text-decoration:none;margin-bottom:22px;background:var(--badgebg);border:1px solid var(--line)}
+.badge b{background:var(--acc);color:var(--onacc);border-radius:30px;padding:3px 10px}.badge .st{color:#F2B33D;letter-spacing:1px}
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--trustbg)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}.trust div{padding:24px 18px;border-left:1px solid var(--line)}.trust div:first-child{border-left:0;padding-left:0}
+.trust b{display:block;font-family:var(--disp);font-weight:var(--dw);font-size:26px}.trust span{color:var(--mute);font-size:15px}
+.svc .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{border-radius:var(--r2);overflow:hidden;background:var(--card);display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s}
+.sv:hover{transform:translateY(-6px);box-shadow:0 24px 50px -30px rgba(0,0,0,.45)}
+.sv .im{aspect-ratio:4/3.2;overflow:hidden;position:relative}.sv .im img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}.sv:hover .im img{transform:scale(1.06)}
+.sv .im::after{content:"";position:absolute;inset:0;background:var(--acc);transform-origin:left;transition:transform 1s cubic-bezier(.77,0,.18,1) .1s}.sv.in .im::after{transform:scaleX(0);transform-origin:right}
+.sv .t{padding:24px}.sv h3{font-size:25px;margin-bottom:8px}.sv p{margin:0;color:var(--mute);font-size:16px}
+.rev .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.rq{border:1.5px solid var(--line);border-radius:var(--r2);padding:26px;background:var(--card)}
+.rq i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--soft);margin-bottom:16px}.rq svg{width:24px;height:24px;stroke:var(--acc);fill:none;stroke-width:2.2}
+.rq b{display:block;font-family:var(--disp);font-weight:var(--dw);font-size:22px;margin-bottom:6px}.rq span{color:var(--mute);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{position:relative;padding:30px;border-radius:var(--r2);background:var(--card);overflow:hidden}
+.step .n{font-family:var(--disp);font-weight:var(--dw);font-size:60px;color:var(--acc);line-height:1;margin-bottom:14px}.step h3{font-size:24px;margin-bottom:8px}.step p{margin:0;color:var(--mute);font-size:16px}
+.step::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:100%;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}.step.in::after{transform:none}
+.req{background:var(--dark);color:#fff}.req .lead{color:rgba(255,255,255,.7)}.req .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.contact{margin-top:30px;border-top:1px solid rgba(255,255,255,.18);padding-top:22px;color:rgba(255,255,255,.75);font-size:16px}
+.contact a{display:block;color:#fff;font-family:var(--disp);font-weight:var(--dw);font-size:32px;text-decoration:none;margin:4px 0}
+.wiz{background:#fff;color:#1d2125;border-radius:var(--r2);padding:34px}.prog{display:flex;gap:6px;margin-bottom:24px}
+.prog i{flex:1;height:5px;background:#e6e6e3;border-radius:5px;overflow:hidden;position:relative}.prog i::after{content:"";position:absolute;inset:0;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform .5s}.prog i.on::after{transform:none}
+.pane{display:none;animation:in .5s cubic-bezier(.16,1,.3,1)}.pane.on{display:block}@keyframes in{from{opacity:0;transform:translateX(30px)}}
+.pane h3{font-size:30px;margin-bottom:18px}.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;border:2px solid #e6e6e3;border-radius:12px;padding:16px;font-weight:700;font-size:16px;transition:all .2s}
+.opt:hover{border-color:#bfc3c7}.opt[aria-pressed=true]{border-color:var(--acc);background:var(--soft)}
+.field{margin-bottom:12px}.field label{display:block;font-size:14px;font-weight:700;color:#5c6268;margin-bottom:6px}
+.field input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:2px solid #e6e6e3;border-radius:10px}.field input:focus{outline:none;border-color:var(--acc)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.err{color:#b3261e;font-size:14px;min-height:20px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:20px}.back{all:unset;cursor:pointer;color:#5c6268;font-weight:700}
+.done{text-align:center}.done svg{width:88px;height:88px;margin:0 auto 14px;display:block}
+.done circle{stroke:var(--acc);stroke-width:4;fill:none;stroke-dasharray:290;stroke-dashoffset:290}.done path{stroke:var(--acc);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:70;stroke-dashoffset:70}
+.pane.on .done circle{animation:dr .8s forwards}.pane.on .done path{animation:dr .5s .7s forwards}@keyframes dr{to{stroke-dashoffset:0}}
+.done p{color:#5c6268}.demo{font-size:13px;color:#8a8f94;margin-top:8px}
+.faq .grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px}details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:700;font-size:19px;position:relative}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-family:var(--disp);font-size:34px;color:var(--acc);transition:transform .3s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}details p{margin:0 0 22px;color:var(--mute);max-width:640px}
+.find .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1.5px solid var(--line);border-radius:var(--r2);padding:28px;background:var(--card)}
+.card h3{font-size:24px;margin-bottom:12px}.card p{margin:0;color:var(--mute)}.card p a{color:var(--ink);font-weight:700}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;font-size:16px;color:var(--mute)}.hrs .td{color:var(--ink);font-weight:700}.card .btn{margin-top:16px}
+.openb{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;margin-top:14px;padding:5px 12px;border-radius:30px;background:var(--soft)}
+.openb i{width:8px;height:8px;border-radius:50%;background:#9aa3a9}.openb.y i{background:#2E9E5B}
+.mapc{grid-column:1/-1;position:relative;border-radius:var(--r2);overflow:hidden;min-height:360px}
+.mapimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.5)}
+.mpin{position:absolute;left:50%;top:50%;width:44px;height:56px;margin:-56px 0 0 -22px;animation:mpin 2.4s ease-in-out infinite}.mpin svg{width:100%;height:100%;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
+.mpin i{position:absolute;left:50%;bottom:-6px;width:60px;height:60px;margin:0 0 -24px -30px;border-radius:50%;border:3px solid var(--acc);animation:mring 2.4s ease-out infinite}
+@keyframes mpin{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes mring{from{transform:scale(.3);opacity:.9}to{transform:scale(1.6);opacity:0}}
+.mlab{position:absolute;left:20px;bottom:20px;background:#fff;color:#1d2125;font-weight:700;padding:12px 18px;border-radius:12px;box-shadow:0 10px 24px -12px rgba(0,0,0,.4)}
+.osm{position:absolute;right:8px;top:6px;font-size:11px;color:#333;background:rgba(255,255,255,.85);padding:2px 6px;border-radius:3px}
+.end{text-align:center;padding:100px 24px;background:var(--acc);color:var(--onacc)}.end h2{margin-bottom:14px}.end p{opacity:.85;max-width:560px;margin:0 auto 26px}
+.end .btn{background:var(--onacc);color:var(--acc)}.end small{display:block;margin-top:16px;opacity:.8;font-size:14px}
+footer{background:#111;color:#8a8f94;font-size:14px;padding:24px 0}footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}footer a{color:#c8ccd0;margin-left:16px}
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:55;background:var(--hdbg);backdrop-filter:blur(10px);box-shadow:0 -1px 0 var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px;transform:translateY(110%);transition:transform .4s}
+.mbar.show{transform:none}.mbar .btn{flex:1;padding:14px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform 1s cubic-bezier(.16,1,.3,1)}.rv.in{opacity:1;transform:none}
+@media (max-width:980px){header nav,.hd-btn{display:none}.burger{display:block}.svc .grid,.rev .grid{grid-template-columns:1fr 1fr}
+ .req .grid,.faq .grid{grid-template-columns:1fr;gap:40px}.steps,.find .grid{grid-template-columns:1fr}.trust .wrap{grid-template-columns:1fr 1fr}.trust div:nth-child(3){border-left:0;padding-left:0}
+ .mbar{display:flex}body{padding-bottom:76px}section{padding:84px 0}}
+@media (max-width:560px){.svc .grid,.rev .grid,.opts,.two{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.fade,.h1l>span{opacity:1!important;transform:none!important}}
+.hero{min-height:100svh;display:flex;align-items:center;overflow:hidden}.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:120px;padding-bottom:70px;width:100%}
+.hero h1{font-size:clamp(54px,7vw,104px);line-height:.98}.g{color:var(--acc)}.hero p{font-size:20px;color:var(--mute);max-width:470px;margin:24px 0 32px}.row{display:flex;gap:12px;flex-wrap:wrap}
+.hcirc{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:end}.orb{position:absolute;inset:0;width:100%;height:100%;animation:spin 30s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.ci{position:absolute;inset:11%;border-radius:50%;overflow:hidden;clip-path:circle(0 at 50% 50%);transition:clip-path 1.4s .3s cubic-bezier(.77,0,.18,1)}.ready .ci{clip-path:circle(50% at 50% 50%)}
+.ci img{width:100%;height:100%;object-fit:cover;transform:scale(1.2);transition:transform 2.6s .3s cubic-bezier(.16,1,.3,1)}.ready .ci img{transform:scale(1)}
+.c360{position:absolute;right:4%;bottom:8%;width:120px;height:120px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:700;font-size:34px;transform:scale(0) rotate(-90deg);transition:transform .8s 1.4s cubic-bezier(.34,1.56,.64,1);box-shadow:0 20px 40px -20px var(--acc)}.ready .c360{transform:none}
+.ring360 circle{transform-origin:20px 20px;animation:spin 8s linear infinite}
+.scrub{background:var(--soft)}.sg{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.cv{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;touch-action:none;box-shadow:0 30px 60px -30px rgba(20,38,28,.5);cursor:crosshair}.cv img,.cv canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hint{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;color:var(--ink);font-weight:700;padding:12px 20px;border-radius:40px;pointer-events:none;box-shadow:0 10px 24px -12px rgba(0,0,0,.4);animation:bob 1.6s ease-in-out infinite;transition:opacity .4s}@keyframes bob{50%{transform:translate(-50%,-62%)}}
+.meter{display:flex;align-items:center;gap:14px;margin-top:26px;font-weight:700}.meter div{flex:1;height:10px;border-radius:10px;background:#fff;overflow:hidden}.meter i{display:block;height:100%;width:0;background:var(--acc);transition:width .2s}
+@media (max-width:980px){.hg,.sg{grid-template-columns:1fr}.hcirc{max-width:380px;justify-self:center}}</style></head><body>
+<div class="prev">Entwurf von <b>IZY Media</b> für Objektwerk360. Die Fotos sind Platzhalter und werden durch Ihre eigenen ersetzt. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
+<header id="hd"><div class="wrap"><a class="logo" href="#top" aria-label="Objektwerk360, zum Seitenanfang"><svg viewBox="0 0 40 40" aria-hidden="true" class="ring360"><circle cx="20" cy="20" r="15" fill="none" stroke="#2F8F4E" stroke-width="3.5" stroke-dasharray="80 15"/><path d="M33 9l2 8-8-1" fill="#2F8F4E"/><path d="M13 23l7-7 7 7M15 21v6h10v-6" fill="none" stroke="#14261C" stroke-width="2.2"/></svg><span><b>Objektwerk360</b><small>HAUS · GARTEN · SERVICE</small></span></a>
+<nav aria-label="Hauptmenü"><a href="#leistungen">Leistungen</a><a href="#terrasse">Terrasse</a><a href="#bewertungen">Bewertungen</a><a href="#fragen">Fragen</a><a href="#kontakt">Kontakt</a></nav><a class="btn hd-btn" href="#anfrage">Anfrage stellen</a>
+<button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button></div></header>
+<div class="menu" id="menu" aria-hidden="true"><button class="x" id="mx" aria-label="Menü schließen">×</button><a href="#leistungen">Leistungen</a><a href="#terrasse">Terrasse</a><a href="#bewertungen">Bewertungen</a><a href="#fragen">Fragen</a><a href="#kontakt">Kontakt</a><a class="btn" style="margin-top:20px;font-family:var(--body);font-size:18px" href="tel:+491743165281">Anrufen</a></div>
+<main id="top">
+<section class="hero" style="padding:0"><div class="wrap hg"><div><span class="badge fade"><b>5,0</b><span class="st">★★★★★</span>6 Bewertungen bei Google</span><h1><span class="h1l"><span>Haus und Garten.</span></span><span class="h1l"><span>Rundum <span class="g">gepflegt.</span></span></span></h1>
+<p class="fade">Hausmeisterservice, Gartenpflege und kleine Reparaturen aus Eltmann. Zuverlässig, ordentlich und mit Blick fürs Detail.</p>
+<div class="row fade"><a class="btn" href="#anfrage">Anfrage stellen</a><a class="btn ghost" href="tel:+491743165281">0174 3165281</a></div></div>
+<div class="hcirc"><svg class="orb" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="cp" d="M200 200m-180 0a180 180 0 1 1 360 0a180 180 0 1 1-360 0"/></defs><text font-family="Manrope" font-weight="700" font-size="17" letter-spacing="5" fill="#2F8F4E"><textPath href="#cp">GARTEN · TERRASSE · REPARATUR · HAUSMEISTER · RASEN · HECKE · </textPath></text></svg>
+<div class="ci"><img src="hero.jpg" alt="Rasenmähen im Garten" fetchpriority="high"></div><div class="c360">360°</div></div></div></section>
+<div class="trust"><div class="wrap"><div><b>5,0 ★</b><span>6 Google-Bewertungen</span></div><div><b>Alles rund ums Haus</b><span>ein Ansprechpartner</span></div><div><b>Eltmann</b><span>und Umgebung</span></div><div><b>Mo bis Fr</b><span>8 bis 17 Uhr</span></div></div></div>
+<section class="svc" id="leistungen"><div class="wrap"><div class="head"><h2 class="rv">Was wir machen</h2><p class="lead rv">Damit Haus und Grundstück immer gepflegt aussehen, ohne dass Sie sich darum kümmern müssen.</p></div><div class="grid"><article class="sv rv"><div class="im"><img src="garten.jpg" alt="Hände bei der Gartenarbeit" loading="lazy"></div><div class="t"><h3>Gartenpflege</h3><p>Beete, Pflanzen und alles, was im Garten anfällt.</p></div></article><article class="sv rv"><div class="im"><img src="rasen.jpg" alt="Frisch gemähter Rasen" loading="lazy"></div><div class="t"><h3>Rasen und Hecke</h3><p>Rasen mähen, Hecken schneiden, Grünschnitt entsorgen.</p></div></article><article class="sv rv"><div class="im"><img src="terrasse.jpg" alt="Terrasse wird mit Hochdruck gereinigt" loading="lazy"></div><div class="t"><h3>Terrassenreinigung</h3><p>Stein und Holz wieder wie neu.</p></div></article><article class="sv rv"><div class="im"><img src="reparatur.jpg" alt="Werkzeug auf einer Holzplatte" loading="lazy"></div><div class="t"><h3>Kleine Reparaturen</h3><p>Im und am Haus, schnell und ordentlich erledigt.</p></div></article></div></div></section>
+<section class="scrub" id="terrasse"><div class="wrap sg"><div><h2 class="rv">Ihre Terrasse. Wieder wie neu.</h2><p class="lead rv" style="margin-top:18px">Fahren Sie mit dem Finger oder der Maus über das Bild und machen Sie die Terrasse selbst sauber.</p>
+<div class="meter rv"><span>Sauber:</span><div><i id="mf"></i></div><b id="mp">0 %</b></div></div>
+<div class="cv rv"><img src="terrasse.jpg" alt="Saubere Terrasse"><canvas id="dirt"></canvas><div class="hint" id="hint">Hier wischen</div></div></div></section>
+<section class="rev" id="bewertungen"><div class="wrap"><div class="head"><h2 class="rv">Das sagen unsere Kunden</h2><p class="lead rv">Was in den Google-Bewertungen (5,0 Sterne) am häufigsten gelobt wird.</p></div><div class="grid"><div class="rq rv"><i><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></i><b>Sehr ordentlich</b><span>Sauber gearbeitet, auch bei der Terrasse.</span></div><div class="rq rv"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><b>Zuverlässig</b><span>Kümmert sich dauerhaft ums Grundstück.</span></div><div class="rq rv"><i><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg></i><b>Denkt mit</b><span>Mit großem Wert auf Qualität.</span></div><div class="rq rv"><i><svg viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></i><b>Klare Empfehlung</b><span>Betreuung von Anfang bis Ende.</span></div></div></div></section>
+<section id="ablauf" style="padding-top:0"><div class="wrap"><div class="head"><h2 class="rv">So läuft es ab</h2></div><div class="steps"><div class="step rv"><div class="n">1</div><h3>Anfrage</h3><p>Rufen Sie an oder schicken Sie unten eine Anfrage.</p></div><div class="step rv"><div class="n">2</div><h3>Besichtigung</h3><p>Wir schauen uns Haus und Grundstück an und machen ein Angebot.</p></div><div class="step rv"><div class="n">3</div><h3>Wir kümmern uns</h3><p>Einmalig oder regelmäßig, ganz wie Sie möchten.</p></div></div></div></section>
+<section class="req" id="anfrage"><div class="wrap grid"><div><h2 class="rv">Anfrage in einer Minute</h2><p class="lead rv" style="margin-top:18px">Sagen Sie uns kurz, was zu tun ist. Wir melden uns mit einem Termin.</p>
+<div class="contact rv">Lieber anrufen?<a href="tel:+491743165281">0174 3165281</a>Mo bis Fr 8 bis 17 Uhr</div></div>
+<form class="wiz rv" id="wiz" novalidate onsubmit="return false"><div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
+<div class="pane on"><h3>Was sollen wir übernehmen?</h3><div class="opts" id="o1"><button type="button" class="opt" aria-pressed="false">Gartenpflege</button><button type="button" class="opt" aria-pressed="false">Rasen und Hecke</button><button type="button" class="opt" aria-pressed="false">Terrassenreinigung</button><button type="button" class="opt" aria-pressed="false">Reparatur im Haus</button></div></div>
+<div class="pane"><h3>Wie oft?</h3><div class="opts" id="o2"><button type="button" class="opt" aria-pressed="false">Einmalig</button><button type="button" class="opt" aria-pressed="false">Regelmäßig</button><button type="button" class="opt" aria-pressed="false">Saisonal</button><button type="button" class="opt" aria-pressed="false">Weiß ich noch nicht</button></div></div>
+<div class="pane"><h3>Wie erreichen wir Sie?</h3><div class="field"><label for="nm">Name</label><input id="nm" autocomplete="name"></div>
+<div class="two"><div class="field"><label for="tl">Telefon oder E-Mail</label><input id="tl"></div><div class="field"><label for="ort">Ort</label><input id="ort" placeholder="z. B. Eltmann"></div></div><div class="err" id="err" role="alert"></div></div>
+<div class="pane"><div class="done"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><path d="M30 52 44 66 71 37"/></svg><h3>Anfrage gesendet</h3><p id="sum"></p><div class="demo">Vorführung: In diesem Entwurf wird nichts verschickt.</div></div></div>
+<div class="nav"><button class="back" id="back" type="button" style="visibility:hidden">Zurück</button><button class="btn" id="next" type="button">Weiter</button></div></form></div></section>
+<section class="faq" id="fragen"><div class="wrap grid"><div><h2 class="rv">Häufige Fragen</h2><p class="lead rv" style="margin-top:18px">Ihre Frage ist nicht dabei? Rufen Sie einfach an.</p></div><div class="rv"><details><summary>Kann ich Sie regelmäßig buchen?</summary><p>Ja. Viele Kunden lassen sich ihr Grundstück dauerhaft betreuen, zum Beispiel jede Woche oder jeden Monat.</p></details><details><summary>Kümmern Sie sich auch um Ferienwohnungen oder vermietete Häuser?</summary><p>Ja, sprechen Sie uns an. Wir besprechen gemeinsam, was regelmäßig zu tun ist.</p></details><details><summary>Entsorgen Sie auch den Grünschnitt?</summary><p>Sprechen Sie uns darauf an. Wir sagen Ihnen im Angebot, was alles enthalten ist.</p></details><details><summary>Kann ich die Kosten von der Steuer absetzen?</summary><p>In der Regel ja. Haushaltsnahe Dienstleistungen und Handwerkerleistungen können Sie anteilig von der Steuer absetzen. Fragen Sie im Zweifel Ihren Steuerberater.</p></details></div></div></section>
+<section class="find" id="kontakt" style="padding-top:0"><div class="wrap"><div class="head"><h2 class="rv">Kontakt</h2></div><div class="grid">
+<div class="card rv"><h3>Adresse</h3><p>Objektwerk360<br>Kleinhenzstraße 11<br>97483 Eltmann</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Kleinhenzstra%C3%9Fe+11+97483+Eltmann" target="_blank" rel="noopener">Route planen</a></div>
+<div class="card rv"><h3>Erreichbar</h3><div class="hrs" id="hrs"></div><div class="openb" id="openb"><i></i><span>Öffnungszeiten</span></div></div>
+<div class="card rv"><h3>Telefon</h3><p><a href="tel:+491743165281">0174 3165281</a></p></div>
+<div class="mapc rv"><img class="mapimg" src="map.png" alt="Karte: Kleinhenzstraße 11, Eltmann" loading="lazy"><div class="mpin" aria-hidden="true"><i></i><svg viewBox="0 0 44 56"><path d="M22 56C10 40 2 30 2 20a20 20 0 0 1 40 0c0 10-8 20-20 36z" fill="#2F8F4E"/><circle cx="22" cy="20" r="8" fill="#fff"/></svg></div><div class="mlab">Kleinhenzstraße 11, Eltmann</div><small class="osm">© OpenStreetMap-Mitwirkende</small></div>
+</div></div></section>
+<section class="end"><h2>Gefällt Ihnen der Entwurf?</h2><p>Wir setzen Ihre eigenen Fotos ein und stimmen alles mit Ihnen ab. Kostenlos und unverbindlich.</p><a class="btn" href="https://izy-media.de/#kontakt">Kostenlos beraten lassen</a><small>IZY Media · izymedia.kontakt@gmail.com · izy-media.de</small></section>
+</main>
+<footer><div class="wrap"><span>© Objektwerk360, Eltmann · Fotos: Unsplash (Platzhalter)</span><span><a href="#">Impressum</a><a href="#">Datenschutz</a></span></div></footer>
+<div class="mbar" id="mbar"><a class="btn ghost" href="tel:+491743165281">Anrufen</a><a class="btn" href="#anfrage">Anfrage stellen</a></div>
+<script>window.HRS={"0": null, "1": [8, 17], "2": [8, 17], "3": [8, 17], "4": [8, 17], "5": [8, 17], "6": null};(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+$$('.h1l>span').forEach(function(s,i){s.style.transitionDelay=(.25+i*.12)+'s'});$$('.hero .fade').forEach(function(s,i){s.style.transitionDelay=(.6+i*.13)+'s'});
+requestAnimationFrame(function(){requestAnimationFrame(function(){document.body.classList.add('ready')})});
+var menu=$('#menu'),bg=$('#burger');function mt(o){menu.classList.toggle('open',o);menu.setAttribute('aria-hidden',!o);bg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+bg.onclick=function(){mt(true)};$('#mx').onclick=function(){mt(false)};menu.querySelectorAll('a').forEach(function(a){a.onclick=function(){mt(false)}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
+$$('.rv').forEach(function(el){io.observe(el)});['.svc .grid','.rev .grid','.steps','.find .grid'].forEach(function(s){$$(s+' > .rv').forEach(function(c,i){c.style.transitionDelay=(i*.1)+'s'})});
+var HRS=window.HRS,DN=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+try{var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=x.value});
+ var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday),h=+o.hour+(+o.minute)/60,x=HRS[d],on=x&&h>=x[0]&&h<x[1],ob=$('#openb');ob.classList.toggle('y',!!on);ob.lastChild.textContent=on?'Jetzt erreichbar':'Gerade geschlossen, Anfrage geht immer';
+ var hs='';[1,2,3,4,5,6,0].forEach(function(k){var y=HRS[k],c=k===d?' class="td"':'';function f(v){return Math.floor(v)+(v%1?':'+String(Math.round(v%1*60)).padStart(2,'0'):'')}hs+='<span'+c+'>'+DN[k]+'</span><span'+c+'>'+(y?f(y[0])+' bis '+f(y[1])+' Uhr':'geschlossen')+'</span>'});$('#hrs').innerHTML=hs}catch(e){}
+var hd=$('#hd'),pv=$('.prev'),mbar=$('#mbar'),req=$('#anfrage');
+function tick(){var y=scrollY,ph=pv.offsetHeight;hd.style.top=Math.max(0,ph-y)+'px';hd.classList.toggle('stuck',y>ph+10);var r=req.getBoundingClientRect();mbar.classList.toggle('show',y>innerHeight*.6&&!(r.top<innerHeight&&r.bottom>0));if(window.onTick)window.onTick()}
+addEventListener('scroll',function(){requestAnimationFrame(tick)},{passive:true});addEventListener('resize',tick);tick();
+var step=0,sel={a:null,b:null},panes=$$('.pane'),bars=$$('.prog i'),next=$('#next'),back=$('#back'),err=$('#err');
+function pick(id,key,adv){$$('#'+id+' .opt').forEach(function(o){o.onclick=function(){sel[key]=o.textContent.trim();$$('#'+id+' .opt').forEach(function(c){c.setAttribute('aria-pressed',c===o)});setTimeout(function(){go(adv)},220)}})}
+pick('o1','a',1);pick('o2','b',2);
+function shake(){var w=$('#wiz');if(!rm&&w.animate)w.animate([{transform:'translateX(0)'},{transform:'translateX(-7px)'},{transform:'translateX(7px)'},{transform:'translateX(0)'}],{duration:280})}
+function go(s){if(s===1&&!sel.a)return shake();if(s===2&&!sel.b)return shake();
+ if(s===3){if(!$('#nm').value.trim()){err.textContent='Bitte geben Sie Ihren Namen ein.';$('#nm').focus();return shake()}if($('#tl').value.trim().length<5){err.textContent='Bitte geben Sie eine Telefonnummer oder E-Mail-Adresse ein.';$('#tl').focus();return shake()}err.textContent=''}
+ step=s;panes.forEach(function(p,i){p.classList.toggle('on',i===s)});bars.forEach(function(b,i){b.classList.toggle('on',i<=s)});
+ back.style.visibility=(s===0||s===3)?'hidden':'visible';next.style.display=s===3?'none':'';next.textContent=s===2?'Anfrage senden':'Weiter';
+ if(s===3)$('#sum').textContent=sel.a+', '+sel.b.toLowerCase()+'. Wir melden uns in Kürze bei Ihnen.'}
+next.onclick=function(){go(step+1)};back.onclick=function(){go(step-1)};
+var cv=$('#dirt'),ctx=cv.getContext('2d'),box=$('.cv'),hint=$('#hint'),W,Hh,cleaned=0,last=0;
+function init(){var r=box.getBoundingClientRect();W=cv.width=Math.round(r.width);Hh=cv.height=Math.round(r.height);var im=new Image();im.onload=function(){var s=Math.max(W/im.width,Hh/im.height),w=im.width*s,h=im.height*s;ctx.globalCompositeOperation='source-over';ctx.filter='grayscale(.6) sepia(.55) brightness(.5) contrast(.9)';ctx.drawImage(im,(W-w)/2,(Hh-h)/2,w,h);ctx.filter='none';
+ for(var i=0;i<1400;i++){ctx.fillStyle='rgba('+(40+Math.random()*40|0)+','+(55+Math.random()*40|0)+','+(25+Math.random()*20|0)+','+(Math.random()*.25)+')';ctx.beginPath();ctx.arc(Math.random()*W,Math.random()*Hh,Math.random()*14+2,0,7);ctx.fill()}};im.src='terrasse.jpg'}
+function wipe(x,y){ctx.globalCompositeOperation='destination-out';var g=ctx.createRadialGradient(x,y,0,x,y,46);g.addColorStop(0,'rgba(0,0,0,1)');g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,46,0,7);ctx.fill();hint.style.opacity=0;
+ var now=performance.now();if(now-last>200){last=now;var d=ctx.getImageData(0,0,W,Hh).data,c=0,t=0;for(var i=3;i<d.length;i+=160){t++;if(d[i]<40)c++}cleaned=Math.round(c/t*100);$('#mf').style.width=cleaned+'%';$('#mp').textContent=cleaned+' %'}}
+function pos(e){var r=cv.getBoundingClientRect(),p=e.touches?e.touches[0]:e;return[(p.clientX-r.left)*W/r.width,(p.clientY-r.top)*Hh/r.height]}
+var down=false;cv.addEventListener('pointerdown',function(e){down=true;wipe.apply(null,pos(e))});addEventListener('pointerup',function(){down=false});cv.addEventListener('pointermove',function(e){if(down||e.pointerType==='mouse'){wipe.apply(null,pos(e))}});
+init();var dio=new IntersectionObserver(function(es){if(!es[0].isIntersecting||rm)return;dio.disconnect();setTimeout(function(){var t0=null;function f(t){t0=t0||t;var k=(t-t0)/1400;if(k>1)return;wipe(W*(.15+.7*k),Hh*(.5+.18*Math.sin(k*9)));requestAnimationFrame(f)}requestAnimationFrame(f)},700)},{threshold:.5});dio.observe(box);})();</script>
+</body></html>
