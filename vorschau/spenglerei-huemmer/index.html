@@ -145,13 +145,13 @@ section{padding:120px 0}
 .stack{position:relative;height:380px}
 .stack svg{width:100%;height:100%;overflow:visible}
 .ly{transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .5s;cursor:pointer}
-.ly.hl rect,.ly.hl path{filter:brightness(1.25)}
+.ly.hl{filter:brightness(1.2) drop-shadow(0 8px 14px rgba(0,0,0,.5))}
 .ldesc{min-height:160px}
 .ldesc h3{font-size:30px;margin-bottom:10px}
 .ldesc ol{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px}
 .ldesc li{display:flex;gap:12px;align-items:center;font-size:16px;color:#cdd3d7;cursor:pointer;padding:6px 10px;border-radius:4px;transition:background .2s}
 .ldesc li:hover,.ldesc li.hl{background:var(--ink2);color:#fff}
-.ldesc li i{width:16px;height:16px;border-radius:3px;flex:none}
+.ldesc li i{width:30px;height:22px;border-radius:4px;flex:none}
 
 /* Bild wächst */
 .grow{height:160vh;position:relative;padding:0}
@@ -224,15 +224,15 @@ details p{margin:0 0 22px;color:#4a545b;max-width:640px}
 .open{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;margin-top:14px;padding:5px 12px;border-radius:30px;background:var(--paper)}
 .open i{width:8px;height:8px;border-radius:50%;background:#9aa3a9}
 .open.y i{background:#2E9E5B}
-.mapc{grid-column:1/-1;position:relative;border-radius:6px;overflow:hidden;background:#22272b;min-height:300px;display:flex;align-items:flex-end}
-.mapc svg{position:absolute;inset:0;width:100%;height:100%}
+.mapc{grid-column:1/-1;position:relative;border-radius:6px;overflow:hidden;background:#22272b;min-height:380px;display:flex;align-items:flex-end}
+.mapimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.55) contrast(1.05)}.mapc::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,24,26,.92) 0%,rgba(22,24,26,.2) 45%,transparent 70%);z-index:1}.mapc .in{z-index:2}.mpin{position:absolute;left:50%;top:50%;width:44px;height:56px;margin:-56px 0 0 -22px;z-index:2;animation:pin 2.4s ease-in-out infinite}.mpin svg{width:100%;height:100%;filter:drop-shadow(0 6px 8px rgba(0,0,0,.4))}.mpin i{position:absolute;left:50%;bottom:-6px;width:60px;height:60px;margin:0 0 -24px -30px;border-radius:50%;border:3px solid #8C2232;animation:ring 2.4s ease-out infinite}.osm{position:absolute;right:8px;top:6px;z-index:2;font-size:11px;color:#333;background:rgba(255,255,255,.8);padding:2px 6px;border-radius:3px}
 .mapc .in{position:relative;padding:28px;display:flex;justify-content:space-between;align-items:end;width:100%;gap:20px;flex-wrap:wrap}
 .mapc b{color:#fff;font-size:26px;font-weight:800;display:block}
 .mapc span{color:var(--zinc)}
 .pinp{transform-origin:50% 100%;animation:pin 2.4s ease-in-out infinite}
 @keyframes pin{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 .ring{transform-origin:center;transform-box:fill-box;animation:ring 2.4s ease-out infinite}
-@keyframes ring{from{transform:scale(.3);opacity:.9}to{transform:scale(2.4);opacity:0}}
+@keyframes ring{from{transform:scale(.3);opacity:.9}to{transform:scale(1.6);opacity:0}}
 
 .end{text-align:center;padding:100px 24px;background:var(--wine);color:#fff}
 .end h2{margin-bottom:14px}
@@ -313,8 +313,8 @@ footer a{color:#b5bdc2;margin-left:16px}
     <div class="grid">
       <article class="sv rv"><div class="im"><img src="g8.jpg" alt="Hausdach mit Dachrinne" loading="lazy"></div><div class="t"><h3>Spenglerei</h3><p>Blecharbeiten für Dach und Fassade aus Titanzink, Kupfer oder Aluminium.</p><ul><li>Dachrinnen</li><li>Fallrohre</li><li>Traufbleche</li><li>Vordächer</li></ul></div></article>
       <article class="sv rv"><div class="im"><img src="r0.jpg" alt="Handwerker arbeitet auf einem Dach" loading="lazy"></div><div class="t"><h3>Kamin und Wand</h3><p>Verkleidungen, die das Mauerwerk schützen und lange gut aussehen.</p><ul><li>Kaminverkleidung</li><li>Wandverkleidung</li><li>Gauben</li></ul></div></article>
-      <article class="sv rv"><div class="im"><svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#22272b"/><g transform="translate(40 110)"><rect y="0" width="320" height="26" rx="2" fill="#5E8B4A"/><rect y="30" width="320" height="18" fill="#7A6A55"/><rect y="52" width="320" height="10" fill="#1d1f21"/><rect y="66" width="320" height="10" fill="#3b3f43"/><rect y="80" width="320" height="26" fill="#d9dde0"/><rect y="110" width="320" height="30" fill="#8a9298"/></g><g fill="#7FB06A"><path d="M70 110c4-14 10-14 12 0M110 110c3-18 9-18 11 0M170 110c4-12 10-12 12 0M230 110c3-16 9-16 11 0M300 110c4-13 10-13 12 0"/></g></svg></div><div class="t"><h3>Flachdach und Balkon</h3><p>Dauerhafte Abdichtung für Flachdach, Balkon und Terrasse.</p><ul><li>Abdichtung</li><li>Attika</li><li>Gefälle</li></ul></div></article>
-      <article class="sv rv"><div class="im"><img src="r6.jpg" alt="Handwerker misst ein Bauteil aus" loading="lazy"></div><div class="t"><h3>Gründach und Reparatur</h3><p>Dachbegrünung als Wasserspeicher und Schutz. Und schnelle Hilfe, wenn etwas undicht ist.</p><ul><li>Extensive Begrünung</li><li>Intensive Begrünung</li><li>Reparatur</li></ul></div></article>
+      <article class="sv rv"><div class="im"><img src="flach.jpg" alt="Terrasse mit Holzbelag auf einem Flachdach" loading="lazy"></div><div class="t"><h3>Flachdach und Balkon</h3><p>Dauerhafte Abdichtung für Flachdach, Balkon und Terrasse.</p><ul><li>Abdichtung</li><li>Attika</li><li>Gefälle</li></ul></div></article>
+      <article class="sv rv"><div class="im"><img src="gruen.jpg" alt="Begrüntes Dach mit Sedum-Pflanzen" loading="lazy"></div><div class="t"><h3>Gründach und Reparatur</h3><p>Dachbegrünung als Wasserspeicher und Schutz. Und schnelle Hilfe, wenn etwas undicht ist.</p><ul><li>Extensive Begrünung</li><li>Intensive Begrünung</li><li>Reparatur</li></ul></div></article>
     </div>
   </div>
 </section>
@@ -440,8 +440,7 @@ footer a{color:#b5bdc2;margin-left:16px}
     <div class="grid">
       <div class="card rv"><h3>Kontakt</h3><p>Spenglerei Hümmer UG &amp; Co. KG<br>Hangleite 14<br>97483 Eltmann<br><a href="tel:+4915111862646"><b>01511 1862646</b></a></p></div>
       <div class="card rv"><h3>Erreichbar</h3><div class="hours"><span>Montag bis Freitag</span><b>8 bis 16 Uhr</b><span>Samstag und Sonntag</span><span>geschlossen</span></div><div class="open" id="open"><i></i><span>Öffnungszeiten</span></div></div>
-      <div class="mapc rv">
-        <svg viewBox="0 0 1000 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-20 210C120 170 230 240 380 200S620 130 760 170 920 220 1020 180" fill="none" stroke="#2f5d75" stroke-width="22" stroke-linecap="round"/><g stroke="#3a4248" stroke-width="3" fill="none"><path d="M0 90h1000M0 150h1000M180 0v300M420 0v300M640 0v300M860 0v300"/></g><g stroke="#4d565c" stroke-width="6" fill="none"><path d="M0 120 300 110 520 140 1000 100"/><path d="M520 0 500 300"/></g><circle class="ring" cx="510" cy="132" r="18" fill="none" stroke="#E7A3AC" stroke-width="3"/><g class="pinp"><path d="M510 132c-14-18-22-28-22-40a22 22 0 0 1 44 0c0 12-8 22-22 40z" fill="#8C2232"/><circle cx="510" cy="92" r="8" fill="#fff"/></g></svg>
+      <div class="mapc rv"><img class="mapimg" src="map.png" alt="Karte: Hangleite 14 in Eltmann"><div class="mpin" aria-hidden="true"><i></i><svg viewBox="0 0 44 56"><path d="M22 56C10 40 2 30 2 20a20 20 0 0 1 40 0c0 10-8 20-20 36z" fill="#8C2232"/><circle cx="22" cy="20" r="8" fill="#fff"/></svg></div><small class="osm">© OpenStreetMap-Mitwirkende</small>
         <div class="in"><div><b>Hangleite 14, Eltmann</b><span>Am Main zwischen Bamberg und Haßfurt</span></div><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hangleite+14+97483+Eltmann" target="_blank" rel="noopener">Route planen</a></div>
       </div>
     </div>
@@ -482,14 +481,17 @@ $$('#stars svg').forEach(function(s,i){s.style.transitionDelay=(.2+i*.12)+'s'});
 $$('.qr').forEach(function(q,k){for(var i=0;i<25;i++){var b=document.createElement('i');if((i*7+k*3)%3===0||[0,4,20].indexOf(i)>-1)b.style.background='#16181A';else b.style.background='transparent';b.style.transitionDelay=(.3+k*.25+i*.015)+'s';q.appendChild(b)}});
 function count(){var el=$('#cnt');if(rm){el.textContent='5,0';return}var t0=null;function f(t){t0=t0||t;var p=Math.min(1,(t-t0)/1400),v=5*(1-Math.pow(1-p,3));el.textContent=v.toFixed(1).replace('.',',');if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
 /* Schichten */
-var L={g:{t:'Gründach',d:'Die Pflanzen speichern Regenwasser, kühlen im Sommer und schützen die Abdichtung vor Sonne und Hagel.',l:[['Pflanzen','#6FA35A'],['Substrat','#7A6A55'],['Drainage','#3b3f43'],['Wurzelschutz','#2a2d30'],['Abdichtung','#8C2232'],['Dämmung','#d9dde0'],['Tragwerk','#8a9298']]},
- f:{t:'Flachdach',d:'Wichtig sind die richtige Abdichtung, genug Gefälle und eine saubere Attika am Rand, damit das Wasser sicher abläuft.',l:[['Attika-Blech','#C9D0D4'],['Abdichtung, 2 Lagen','#8C2232'],['Gefälledämmung','#d9dde0'],['Dampfsperre','#3b3f43'],['Tragwerk','#8a9298']]},
- b:{t:'Balkon und Terrasse',d:'Unter dem Belag schützt eine Bitumenabdichtung die Decke. Ein Tropfblech am Rand leitet das Wasser ab.',l:[['Belag','#B9A58A'],['Splitt oder Stelzlager','#7d7468'],['Schutzlage','#3b3f43'],['Abdichtung','#8C2232'],['Gefälleestrich','#9aa1a6'],['Betondecke','#6c757b']]}};
+var L={g:{t:'Gründach',d:'Die Pflanzen speichern Regenwasser, kühlen im Sommer und schützen die Abdichtung vor Sonne und Hagel.',l:[['Sedum-Pflanzen','plants'],['Substrat','soil'],['Drainageschicht','drain'],['Wurzelschutzbahn','dark'],['Abdichtung','bit','#8C2232'],['Dämmung','ins'],['Betondecke','conc']]},
+ f:{t:'Flachdach',d:'Wichtig sind die richtige Abdichtung, genug Gefälle und eine saubere Attika am Rand, damit das Wasser sicher abläuft.',l:[['Attika-Blech aus Titanzink','zinc'],['Kiesschüttung','gravel'],['Abdichtung, 2 Lagen','bit','#8C2232'],['Gefälledämmung','ins'],['Dampfsperre','dark'],['Betondecke','conc']]},
+ b:{t:'Balkon und Terrasse',d:'Unter dem Belag schützt eine Bitumenabdichtung die Decke. Ein Tropfblech am Rand leitet das Wasser ab.',l:[['Holzbelag','wood'],['Splittbett','grit'],['Schutzlage','dark'],['Abdichtung','bit','#8C2232'],['Gefälleestrich','screed'],['Betondecke','conc']]}};
 var st=$('#stack'),ld=$('#ldesc');
-function draw(k){var d=L[k],n=d.l.length,h=Math.min(44,260/n),s='';d.l.forEach(function(x,i){var y=60+i*(h+10);s+='<g class="ly" data-i="'+i+'" style="transform:translate('+(i%2?14:-14)+'px,'+(-30-i*8)+'px);opacity:0"><path d="M60 '+(y+h)+' L120 '+y+' L440 '+y+' L380 '+(y+h)+' Z" fill="'+x[1]+'"/><rect x="60" y="'+(y+h)+'" width="320" height="8" fill="'+x[1]+'" style="filter:brightness(.7)"/></g>'});
- st.innerHTML=s;ld.innerHTML='<h3>'+d.t+'</h3><p class="lead" style="margin:0">'+d.d+'</p><ol>'+d.l.map(function(x,i){return '<li data-i="'+i+'"><i style="background:'+x[1]+'"></i>'+x[0]+'</li>'}).join('')+'</ol>';
+function draw(k){var d=L[k],n=d.l.length,h=Math.min(42,250/n),s='<defs>';d.l.forEach(function(x,i){s+='<pattern id="p'+k+i+'" patternUnits="userSpaceOnUse" width="460" height="380"><image href="tex-'+x[1]+'.jpg" width="460" height="380" preserveAspectRatio="xMidYMid slice"/></pattern>'});s+='</defs>';
+ d.l.forEach(function(x,i){var y=50+i*(h+12),top='M60 '+(y+h)+' L120 '+y+' L440 '+y+' L380 '+(y+h)+' Z',side='M380 '+(y+h)+' L440 '+y+' L440 '+(y+12)+' L380 '+(y+h+12)+' Z';
+  s+='<g class="ly" data-i="'+i+'" style="transform:translate('+(i%2?14:-14)+'px,'+(-30-i*8)+'px);opacity:0"><path d="'+top+'" fill="url(#p'+k+i+')"/>'+(x[2]?'<path d="'+top+'" fill="'+x[2]+'" opacity=".45"/>':'')+'<path d="'+top+'" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1"/>'
+  +'<rect x="60" y="'+(y+h)+'" width="320" height="12" fill="url(#p'+k+i+')"/><rect x="60" y="'+(y+h)+'" width="320" height="12" fill="#000" opacity=".45"/><path d="'+side+'" fill="url(#p'+k+i+')"/><path d="'+side+'" fill="#000" opacity=".6"/></g>'});
+ st.innerHTML=s;ld.innerHTML='<h3>'+d.t+'</h3><p class="lead" style="margin:0">'+d.d+'</p><ol>'+d.l.map(function(x,i){return '<li data-i="'+i+'"><i style="background:url(tex-'+x[1]+'.jpg) center/cover'+(x[2]?';box-shadow:inset 0 0 0 20px '+x[2]+'88':'')+'"></i>'+x[0]+'</li>'}).join('')+'</ol>';
  var gs=st.querySelectorAll('.ly');gs.forEach(function(gl,i){setTimeout(function(){gl.style.transform='';gl.style.opacity=1},rm?0:80+i*90)});
- function hl(i){gs.forEach(function(gl,j){gl.classList.toggle('hl',j==i);gl.style.transform=j==i?'translateX(-16px)':''});ld.querySelectorAll('li').forEach(function(li,j){li.classList.toggle('hl',j==i)})}
+ function hl(i){gs.forEach(function(gl,j){gl.classList.toggle('hl',j==i);gl.style.transform=j==i?'translateX(-18px)':''});ld.querySelectorAll('li').forEach(function(li,j){li.classList.toggle('hl',j==i)})}
  ld.querySelectorAll('li').forEach(function(li){li.onmouseenter=li.onclick=function(){hl(li.dataset.i)}});gs.forEach(function(gl){gl.onmouseenter=gl.onclick=function(){hl(gl.dataset.i)}})}
 $$('.tab').forEach(function(t){t.onclick=function(){$$('.tab').forEach(function(x){x.setAttribute('aria-selected',x===t)});draw(t.dataset.k)}});
 var lio=new IntersectionObserver(function(es){if(es[0].isIntersecting){draw('g');lio.disconnect()}},{threshold:.3});lio.observe(st);
