@@ -1,179 +1,414 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Entwurf für Maler Naumann – IZY Media</title><meta name="robots" content="noindex, nofollow"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><style>
-@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
-@font-face{font-family:Archivo;src:url(../../beispiele/fonts/archivo-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
-:root{--slate:#16263F;--slate2:#22375A;--zinc:#C9D2E0;--paper:#F4F5F7;--copper:#E0A526;--copper-d:#B98512}
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maler Naumann – Malerfachbetrieb in Eltmann | Streichen, Tapezieren, Lackieren, Fassade</title>
+<meta name="description" content="Malerfachbetrieb Naumann in Eltmann: Maler-, Tapezier- und Lackierarbeiten, Fassadenanstriche. Sauber, zuverlässig und zu fairen Preisen.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HousePainter","name":"Maler Naumann","address":{"@type":"PostalAddress","streetAddress":"Lärchenweg 12","postalCode":"97483","addressLocality":"Eltmann","addressCountry":"DE"},"telephone":"+499522708208","email":"info@naumann-maler.de","url":"https://www.naumann-maler.de/"}</script>
+<style>
+@font-face{font-family:Br;src:url(../../beispiele/fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Br;src:url(../../beispiele/fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Mr;src:url(../../beispiele/fonts/manrope-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Mr;src:url(../../beispiele/fonts/manrope-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Mr;src:url(../../beispiele/fonts/manrope-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--red:#C8232C;--red2:#A31B23;--ink:#1E2124;--gray:#5C6268;--line:#E5E5E3;--paper:#FAF9F6;--wall:#E9D8C4}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--slate);font:400 17px/1.6 Archivo,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.6 Mr,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
-.demo{background:#000;color:#cfd5d8;font-size:13px;text-align:center;padding:9px 16px}
-.demo a{color:#fff;font-weight:600}
-.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--copper);color:#fff;text-decoration:none;font:600 16px Archivo,sans-serif;padding:16px 26px;border-radius:4px;border:0;cursor:pointer}
-.btn:hover{background:var(--copper-d)}
-.btn.line{background:none;box-shadow:inset 0 0 0 2px currentColor;color:#fff}
-.btn.line:hover{background:#fff;color:var(--slate)}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;font-family:Br,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1}
+h2{font-size:clamp(40px,5.4vw,70px)}
+.lead{font-size:19px;color:var(--gray);max-width:520px}
+section{padding:120px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px;flex-wrap:wrap}
+.prev{background:var(--ink);color:#c8ccd0;font-size:13px;text-align:center;padding:9px 14px;position:relative;z-index:60}
+.prev b{color:#fff}.prev a{color:#fff;font-weight:600;margin-left:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font:700 16px Mr;padding:16px 26px;border:0;border-radius:10px;cursor:pointer;white-space:nowrap;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(200,35,44,.6)}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+/* Streifen unter Logo wie im Original */
+.stripes{display:block;height:4px;background:linear-gradient(var(--red) 0 50%,#8A8F94 50% 100%);background-size:100% 4px;margin-top:3px}
 
-/* Header + Hero */
-.hero{position:relative;min-height:min(92vh,820px);color:#fff;display:flex;flex-direction:column;background:linear-gradient(90deg,rgba(18,25,29,.92) 0%,rgba(18,25,29,.7) 45%,rgba(18,25,29,.15) 100%),url(p11.jpg) center/cover}
-header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;font-size:20px;letter-spacing:-.01em;line-height:1}
-.logo svg{width:38px;height:38px}
-.logo small{display:block;font-weight:400;font-size:12px;letter-spacing:0;opacity:.75;margin-top:3px}
-nav{display:flex;gap:30px;align-items:center;font-size:15px}
-nav a{text-decoration:none;opacity:.85}
-nav a:hover{opacity:1}
-.hero>.wrap{width:100%}
-.hero .inner{flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:40px;padding-bottom:70px}
-.hero h1{font-weight:900;font-size:clamp(52px,8.6vw,124px);line-height:.88;letter-spacing:-.035em;margin:0 0 30px;max-width:9ch}
-.hero p{font-size:20px;max-width:470px;margin:0 0 34px;color:#dfe4e6}
+header{position:fixed;left:0;right:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);transition:box-shadow .3s}
+header.stuck{box-shadow:0 1px 0 var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.logo{text-decoration:none;line-height:1}
+.logo small{display:block;font:700 11px Mr;letter-spacing:.28em;color:var(--gray)}
+.logo b{display:block;font-family:Br;font-weight:800;font-size:28px;letter-spacing:.01em}
+header nav{display:flex;gap:28px;font-size:15px;font-weight:600}
+header nav a{text-decoration:none;color:var(--gray)}
+header nav a:hover{color:var(--red)}
+.hd-btn{padding:11px 18px;font-size:15px}
+.burger{display:none;background:none;border:0;padding:8px;cursor:pointer}
+.burger svg{width:28px;height:28px}
+.menu{position:fixed;inset:0;background:#fff;z-index:70;display:flex;flex-direction:column;padding:90px 28px 28px;gap:4px;transform:translateX(100%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.menu.open{transform:none}
+.menu a{text-decoration:none;font-family:Br;font-weight:800;font-size:38px;padding:6px 0;border-bottom:1px solid var(--line)}
+.menu .x{position:absolute;top:18px;right:18px;background:none;border:0;font-size:36px;cursor:pointer}
+
+/* Hero: Rolle streicht die Wand */
+.hero{position:relative;min-height:100svh;padding:0;display:flex;align-items:center;overflow:hidden;background:#fff}
+.paint{position:absolute;inset:0;background:var(--wall);clip-path:inset(0 100% 0 0);transition:background .8s}
+.paint::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 3px,rgba(0,0,0,.03) 3px 7px)}
+.roller{position:absolute;top:0;width:150px;height:100%;pointer-events:none;z-index:2}
+.roller .cyl{position:absolute;left:0;top:calc(50% - 160px);width:70px;height:320px;border-radius:18px;background:var(--wall);box-shadow:inset -10px 0 18px rgba(0,0,0,.18),inset 6px 0 10px rgba(255,255,255,.35);transition:background .8s}
+.roller .arm{position:absolute;left:70px;top:calc(50% - 12px);width:46px;height:24px;border:6px solid #8A8F94;border-left:0;border-radius:0 14px 14px 0}
+.roller .hdl{position:absolute;left:108px;top:calc(50% + 6px);width:20px;height:150px;border-radius:10px;background:var(--red);transform:rotate(-12deg);transform-origin:top}
+.hero .wrap{position:relative;z-index:3;width:100%;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center;padding-top:110px;padding-bottom:70px}
+.kicker{display:inline-flex;gap:10px;align-items:center;font-weight:700;font-size:15px;color:var(--red);margin-bottom:22px}
+.kicker i{width:30px;height:3px;background:var(--red)}
+.hero h1{font-size:clamp(56px,7.6vw,118px);line-height:.94}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.05em}
+.hero h1 .l span{display:block;transform:translateY(110%);transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.ready .hero h1 .l span{transform:none}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{font-size:20px;color:#3d4248;max-width:470px;margin:24px 0 32px}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
-.storm{background:var(--copper);color:#fff}
-.storm .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
-.storm strong{font-size:19px}
-.storm span{opacity:.9}
-.storm a{color:#fff;font-weight:600}
-
-section{padding:100px 0}
-h2{font-weight:900;font-size:clamp(38px,5vw,66px);line-height:.95;letter-spacing:-.03em;margin:0 0 20px}
-.lede{font-size:19px;color:#4d5b61;max-width:560px;margin:0 0 56px}
+.fade{opacity:0;transform:translateY(16px);transition:opacity .9s,transform .9s cubic-bezier(.16,1,.3,1)}
+.ready .fade{opacity:1;transform:none}
+.heropic{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(30,33,36,.5);transform:rotate(2deg) scale(.9);opacity:0;transition:all 1.2s 1.4s cubic-bezier(.16,1,.3,1)}
+.ready .heropic{transform:rotate(2deg);opacity:1}
+.heropic img{width:100%;height:100%;object-fit:cover}
+.chipcol{position:absolute;left:-26px;bottom:30px;display:flex;flex-direction:column;gap:8px}
+.chipcol span{display:flex;align-items:center;gap:10px;background:#fff;border-radius:40px;padding:9px 16px 9px 9px;font-weight:700;font-size:14px;box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
+.chipcol i{width:24px;height:24px;border-radius:50%}
 
 /* Leistungen */
-.svc{display:grid;grid-template-columns:1.25fr 1fr;gap:0;margin-bottom:28px;background:#fff;border-radius:6px;overflow:hidden}
-.svc:nth-child(even){grid-template-columns:1fr 1.25fr}
-.svc:nth-child(even) .ph{order:2}
-.svc .ph img{width:100%;height:100%;min-height:340px;object-fit:cover}
-.svc .tx{padding:44px 46px}
-.svc h3{font-weight:800;font-size:30px;letter-spacing:-.02em;margin:0 0 12px}
-.svc p{color:#4d5b61;margin:0 0 20px}
-.svc ul{margin:0;padding:0;list-style:none;columns:2;column-gap:24px}
-.svc li{padding:7px 0 7px 22px;position:relative;break-inside:avoid;font-size:16px}
-.svc li::before{content:"";position:absolute;left:0;top:15px;width:10px;height:3px;background:var(--copper)}
+.svc .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{border-radius:14px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s}
+.sv:hover{transform:translateY(-6px);box-shadow:0 24px 50px -30px rgba(30,33,36,.45)}
+.sv .im{aspect-ratio:4/3.2;overflow:hidden;position:relative}
+.sv .im img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.sv:hover .im img{transform:scale(1.06)}
+.sv .im::after{content:"";position:absolute;inset:0;background:var(--red);transform-origin:left;transition:transform 1s cubic-bezier(.77,0,.18,1) .1s}
+.sv.in .im::after{transform:scaleX(0);transform-origin:right}
+.sv .t{padding:24px}
+.sv h3{font-size:26px;margin-bottom:8px}
+.sv p{margin:0;color:var(--gray);font-size:16px}
+
+/* Farbfächer */
+.fan{background:var(--paper)}
+.fan .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.room{position:relative;aspect-ratio:5/4;border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(30,33,36,.4)}
+.room svg{width:100%;height:100%;display:block}
+#rwall{transition:fill .9s cubic-bezier(.16,1,.3,1)}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.sw{all:unset;cursor:pointer;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 6px 16px -10px rgba(0,0,0,.4);transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+.sw:hover{transform:translateY(-4px) rotate(-2deg)}
+.sw i{display:block;height:64px}
+.sw span{display:block;padding:8px 10px;font-size:13px;font-weight:700}
+.sw[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+.cname{margin-top:22px;font-weight:700;font-size:17px;color:var(--gray)}
+.cname b{color:var(--ink)}
+
+/* Stimmen */
+.rev .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rq{border:1.5px solid var(--line);border-radius:14px;padding:26px}
+.rq i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#FCE9EA;margin-bottom:16px}
+.rq svg{width:24px;height:24px;stroke:var(--red);fill:none;stroke-width:2.2}
+.rq b{display:block;font-family:Br;font-weight:800;font-size:22px;margin-bottom:6px}
+.rq span{color:var(--gray);font-size:15px}
 
 /* Ablauf */
-.steps{background:var(--slate);color:#fff}
-.steps .lede{color:#aab5ba}
-.st{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:#3a4a52;border:2px solid #3a4a52}
-.st div{background:var(--slate);padding:32px 28px}
-.st b{display:block;font-size:56px;font-weight:900;line-height:1;color:var(--copper);margin-bottom:22px}
-.st h3{margin:0 0 8px;font-size:21px;font-weight:800}
-.st p{margin:0;color:#aab5ba;font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.step{position:relative;padding:30px;border-radius:14px;background:var(--paper);overflow:hidden}
+.step .n{font-family:Br;font-weight:800;font-size:64px;color:var(--red);line-height:1;margin-bottom:14px}
+.step h3{font-size:24px;margin-bottom:8px}
+.step p{margin:0;color:var(--gray);font-size:16px}
+.step::after{content:"";position:absolute;left:0;bottom:0;height:5px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.16,1,.3,1)}
+.step.in::after{transform:none}
 
-/* Gebiet + Anfrage */
-.req{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
-.towns{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 36px}
-.towns span{background:#fff;border:1px solid #d9dedf;border-radius:4px;padding:7px 13px;font-size:15px}
-.contact p{margin:0 0 6px}
-.contact b{font-weight:800}
-form{background:#fff;border-radius:6px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
-form .full{grid-column:1/-1}
-label{display:block;font-weight:600;font-size:14px;margin-bottom:7px}
-input,select,textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #cfd6d8;border-radius:4px;background:var(--paper);color:var(--slate)}
-textarea{min-height:110px;resize:vertical}
-.drop{border:1.5px dashed #b9c2c5;border-radius:4px;padding:18px;text-align:center;color:#5d6b71;font-size:15px}
-.ok{display:none;grid-column:1/-1;background:#F6E7DC;border-radius:4px;padding:14px 16px;font-size:15px}
-footer{background:#000;color:#9aa4a8;font-size:14px;padding:30px 0}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer a{color:#fff}
+/* Anfrage */
+.req{background:var(--ink);color:#fff}
+.req .lead{color:#b5bbc0}
+.req .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.contact{margin-top:30px;border-top:1px solid #3a3f44;padding-top:22px;color:#c8ccd0;font-size:16px}
+.contact a{display:block;color:#fff;font-family:Br;font-weight:800;font-size:32px;text-decoration:none;margin:4px 0}
+.wiz{background:#fff;color:var(--ink);border-radius:18px;padding:34px}
+.prog{display:flex;gap:6px;margin-bottom:24px}
+.prog i{flex:1;height:5px;background:var(--line);border-radius:5px;overflow:hidden;position:relative}
+.prog i::after{content:"";position:absolute;inset:0;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .5s}
+.prog i.on::after{transform:none}
+.pane{display:none;animation:in .5s cubic-bezier(.16,1,.3,1)}
+.pane.on{display:block}
+@keyframes in{from{opacity:0;transform:translateX(30px)}}
+.pane h3{font-size:30px;margin-bottom:18px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;border:2px solid var(--line);border-radius:12px;padding:16px;font-weight:700;font-size:16px;display:flex;align-items:center;gap:12px;transition:all .2s}
+.opt svg{width:28px;height:28px;flex:none;stroke:var(--red);fill:none;stroke-width:2}
+.opt:hover{border-color:#bfc3c7}
+.opt[aria-pressed=true]{border-color:var(--red);background:#FDF1F1}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:14px;font-weight:700;color:var(--gray);margin-bottom:6px}
+.field input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:2px solid var(--line);border-radius:10px}
+.field input:focus{outline:none;border-color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.err{color:var(--red);font-size:14px;min-height:20px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:20px}
+.back{all:unset;cursor:pointer;color:var(--gray);font-weight:700}
+.done{text-align:center}
+.done svg{width:88px;height:88px;margin:0 auto 14px;display:block}
+.done circle{stroke:var(--red);stroke-width:4;fill:none;stroke-dasharray:290;stroke-dashoffset:290}
+.done path{stroke:var(--red);stroke-width:6;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:70;stroke-dashoffset:70}
+.pane.on .done circle{animation:dr .8s forwards}.pane.on .done path{animation:dr .5s .7s forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+.done p{color:var(--gray)}
+.demo{font-size:13px;color:#8a8f94;margin-top:8px}
 
-/* --- Animationen --- */
-.js [data-r]{opacity:0;transform:translateY(42px);transition:opacity .9s ease,transform 1.2s cubic-bezier(.16,1,.3,1),clip-path 1.3s cubic-bezier(.77,0,.18,1)}
-.js [data-r].in{opacity:1;transform:none}
-.js [data-r=clip]{opacity:1;transform:none;clip-path:inset(100% 0 0 0)}
-.js [data-r=clip].in{clip-path:inset(0 0 0 0)}
-.js [data-r=left]{transform:translateX(-50px)}
-.js [data-r=zoom]{transform:scale(.92)}
-.js [data-r=zoom].in,.js [data-r=left].in{transform:none}
-.pxw{overflow:hidden}
-[data-px]{will-change:transform;transform:scale(1.12)}
-.ln{display:block;overflow:hidden;padding-bottom:.06em}
-.ln>span{display:block;transform:translateY(110%);transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
-.loaded .ln>span{transform:none}
-.ld{opacity:0;transform:translateY(26px);transition:opacity 1s ease,transform 1.2s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
-.loaded .ld{opacity:1;transform:none}
-.mq{overflow:hidden;white-space:nowrap}
-.mq>div{display:inline-flex;animation:mq 38s linear infinite}
-.mq:hover>div{animation-play-state:paused}
-@keyframes mq{to{transform:translateX(-50%)}}
-[data-sticky]{position:sticky;top:0;z-index:50;transition:background .4s,box-shadow .4s,backdrop-filter .4s}
-.rm *{animation:none!important;transition:none!important}
-.rm .ln>span,.rm .ld{transform:none;opacity:1}
+/* Fragen */
+.faq .grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:700;font-size:19px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-family:Br;font-size:34px;color:var(--red);transition:transform .3s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{margin:0 0 22px;color:var(--gray);max-width:640px}
 
-.hero{background:none!important;overflow:hidden;isolation:isolate}
-.hbg{position:absolute;inset:0;z-index:-1}
-.hbg img{width:100%;height:100%;object-fit:cover;transform:scale(1.18);transition:transform 6s cubic-bezier(.16,1,.3,1)}
-.loaded .hbg img{transform:scale(1.02)}
-.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,25,29,.92) 0%,rgba(18,25,29,.7) 45%,rgba(18,25,29,.15) 100%)}
-.hero h1 .ln:nth-child(2)>span{transition-delay:.12s}.hero h1 .ln:nth-child(3)>span{transition-delay:.24s}
-.storm{transform:translateY(100%);transition:transform 1s cubic-bezier(.16,1,.3,1) .9s}
-.loaded .storm{transform:none}
-.nums{background:#fff;border-bottom:1px solid #dfe3e4}
-.nums .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:44px;padding-bottom:44px}
-.nums b{display:block;font-weight:900;font-size:clamp(44px,5vw,72px);line-height:1;letter-spacing:-.04em;color:var(--slate)}
-.nums b i{font-style:normal;color:var(--copper)}
-.nums span{color:#5d6b71;font-size:16px}
-.nums b span{color:inherit;font-size:inherit}
-.svc .ph{overflow:hidden;position:relative}
-.svc .ph::after{content:"";position:absolute;inset:0;background:var(--copper);transform-origin:right;transition:transform 1.1s cubic-bezier(.77,0,.18,1) .1s}
-.svc.in .ph::after{transform:scaleX(0)}
-.svc .ph img{transition:transform 1.4s cubic-bezier(.16,1,.3,1)}
-.svc:hover .ph img{transform:scale(1.06)!important}
-.svc li{opacity:0;transform:translateX(-14px);transition:opacity .6s,transform .8s cubic-bezier(.16,1,.3,1)}
-.svc.in li{opacity:1;transform:none}
-.svc.in li:nth-child(2){transition-delay:.1s}.svc.in li:nth-child(3){transition-delay:.2s}.svc.in li:nth-child(4){transition-delay:.3s}
-.st div{transition:background .3s}
-.st div:hover{background:var(--slate2)}
-.st b{display:inline-block;transition:transform .5s cubic-bezier(.16,1,.3,1)}
-.st div:hover b{transform:translateY(-6px)}
-.btn{transition:background .25s,transform .25s}
-.btn:hover{transform:translateY(-2px)}
-@media (max-width:900px){.nums .wrap{grid-template-columns:1fr 1fr 1fr;gap:12px}.nums span{font-size:13px}.hbg::after{background:linear-gradient(180deg,rgba(18,25,29,.55),rgba(18,25,29,.9))}}
-@media (max-width:900px){
- nav .btn{padding:11px 14px;font-size:14px;white-space:nowrap}.logo{font-size:17px}
- nav a:not(.btn){display:none}
- .svc,.svc:nth-child(even){grid-template-columns:1fr}
- .svc:nth-child(even) .ph{order:0}
- .svc .ph img{min-height:240px;max-height:300px}
- .svc .tx{padding:30px 26px}
- .st{grid-template-columns:1fr 1fr}
- .req{grid-template-columns:1fr;gap:40px}
- form{grid-template-columns:1fr;padding:26px}
- section{padding:72px 0}
- .hero{background:linear-gradient(180deg,rgba(18,25,29,.55),rgba(18,25,29,.9)),url(p11.jpg) 70% center/cover}
+/* Kontakt */
+.find .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1.5px solid var(--line);border-radius:14px;padding:28px}
+.card h3{font-size:24px;margin-bottom:12px}
+.card p{margin:0;color:var(--gray)}
+.card p a{color:var(--ink);font-weight:700}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;font-size:16px;color:var(--gray)}
+.card .btn{margin-top:16px}
+
+.end{text-align:center;padding:100px 24px;background:var(--red);color:#fff}
+.end h2{margin-bottom:14px}
+.end p{color:#ffdfe0;max-width:560px;margin:0 auto 26px}
+.end .btn{background:#fff;color:var(--red)}
+.end small{display:block;margin-top:16px;color:#ffdfe0;font-size:14px}
+footer{background:var(--ink);color:#8a8f94;font-size:14px;padding:24px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:#c8ccd0;margin-left:16px}
+.mbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:55;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 -1px 0 var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px;transform:translateY(110%);transition:transform .4s}
+.mbar.show{transform:none}
+.mbar .btn{flex:1;padding:14px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform 1s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+ header nav,.hd-btn{display:none}.burger{display:block}
+ .hero .wrap{grid-template-columns:minmax(0,1fr);padding-top:100px}
+ .heropic{max-width:380px;justify-self:center;width:100%}
+ .roller{width:110px}.roller .cyl{width:52px;height:220px;top:calc(50% - 110px)}.roller .arm{left:52px}.roller .hdl{left:88px;height:110px}
+ .svc .grid,.rev .grid{grid-template-columns:1fr 1fr}
+ .fan .grid,.req .grid,.faq .grid{grid-template-columns:1fr;gap:40px}
+ .steps,.find .grid{grid-template-columns:1fr}
+ .mbar{display:flex}body{padding-bottom:76px}
+ section{padding:84px 0}
 }
-@media (max-width:520px){.st{grid-template-columns:1fr}.svc ul{columns:1}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:560px){.svc .grid,.rev .grid,.opts,.two{grid-template-columns:1fr}.swatches{grid-template-columns:repeat(4,1fr);gap:8px}.sw i{height:48px}.sw span{font-size:11px;padding:6px}.chipcol{left:-8px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.fade,.hero h1 .l span,.heropic{opacity:1!important;transform:none!important}.paint{clip-path:none!important}.roller{display:none}}
+.mapc{grid-column:1/-1;position:relative;border-radius:16px;overflow:hidden;min-height:360px}.mapimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.5) sepia(.08)}.mpin{position:absolute;left:50%;top:50%;width:44px;height:56px;margin:-56px 0 0 -22px;animation:mpin 2.4s ease-in-out infinite}.mpin svg{width:100%;height:100%;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}.mpin i{position:absolute;left:50%;bottom:-6px;width:60px;height:60px;margin:0 0 -24px -30px;border-radius:50%;border:3px solid #C8232C;animation:mring 2.4s ease-out infinite}@keyframes mpin{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes mring{from{transform:scale(.3);opacity:.9}to{transform:scale(1.6);opacity:0}}.mlab{position:absolute;left:20px;bottom:20px;background:#fff;color:#1E2124;font-weight:700;padding:12px 18px;border-radius:12px;box-shadow:0 10px 24px -12px rgba(0,0,0,.4)}.osm{position:absolute;right:8px;top:6px;font-size:11px;color:#333;background:rgba(255,255,255,.85);padding:2px 6px;border-radius:3px}</style>
+</head>
+<body>
+<div class="prev">Entwurf von <b>IZY Media</b> für Maler Naumann. Die Fotos sind Platzhalter und werden durch Ihre eigenen ersetzt. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
 
-.nm{display:inline-block;border:1.5px dashed currentColor;border-radius:8px;padding:.05em .35em;line-height:1.15;opacity:.92}
+<header id="hd"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Maler Naumann, zum Seitenanfang"><small>MALER</small><b>NAUMANN</b><span class="stripes"></span></a>
+  <nav aria-label="Hauptmenü"><a href="#leistungen">Leistungen</a><a href="#farben">Farben</a><a href="#ablauf">Ablauf</a><a href="#fragen">Fragen</a><a href="#kontakt">Kontakt</a></nav>
+  <a class="btn hd-btn" href="#anfrage">Angebot anfragen</a>
+  <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div></header>
+<div class="menu" id="menu" aria-hidden="true"><button class="x" id="mx" aria-label="Menü schließen">×</button><a href="#leistungen">Leistungen</a><a href="#farben">Farben</a><a href="#ablauf">Ablauf</a><a href="#anfrage">Anfrage</a><a href="#kontakt">Kontakt</a><a class="btn" style="margin-top:20px;font-family:Mr;font-size:18px" href="tel:+499522708208">Anrufen</a></div>
 
-.prev{background:#111;color:#eee;font:14px/1.4 system-ui,sans-serif;text-align:center;padding:10px 16px}
-.prev b{color:#fff}.prev a{color:#fff;font-weight:700;margin-left:8px;white-space:nowrap}
-.izy{background:#111;color:#fff;text-align:center;padding:70px 24px}
-.izy h2{color:#fff;margin:0 0 14px}
-.izy p{max-width:560px;margin:0 auto 26px;color:#cfcfcf;font-size:18px}
-.izy a.cta{display:inline-block;background:#fff;color:#111;font-weight:700;text-decoration:none;padding:15px 26px;border-radius:999px}
-.izy small{display:block;margin-top:16px;color:#9a9a9a;font-size:13px}
-.hero h1{max-width:none}</style></head><body><div class="prev">Entwurf von <b>IZY Media</b> für Maler Naumann: So könnte eure neue Website aussehen. Texte und Bilder sind Platzhalter. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
-<div class="hero"><div class="hbg"><img src="p11.jpg" alt="" width="1600" height="1067"></div><div class="wrap"><header>
-<a class="logo" href="#"><span>MALER NAUMANN<small>Malerbetrieb in Eltmann</small></span></a>
-<nav><a href="#leistungen">Leistungen</a><a href="#ablauf">Ablauf</a><a href="#anfrage">Kontakt</a><a class="btn" href="#anfrage">Anfrage senden</a></nav></header></div>
-<div class="wrap inner"><h1><span class="ln"><span>Farbe,</span></span><span class="ln"><span>die bleibt.</span></span></h1><p class="ld" style="--d:450ms">Malerarbeiten in Eltmann und Umgebung. Sauber, zuverlässig und zu einem fairen Preis.</p>
-<div class="row ld" style="--d:600ms"><a class="btn" href="#anfrage">Anfrage senden</a><a class="btn line" href="#leistungen">Unsere Leistungen</a></div></div></div>
-<div class="storm"><div class="wrap"><div><strong>Neue Farbe gewünscht?</strong> <span>Wir beraten euch gerne vor Ort.</span></div><a href="#anfrage">Jetzt anfragen</a></div></div>
-<section id="leistungen"><div class="wrap"><h2 data-r>Was wir machen</h2><p class="lede" data-r>Von der Wohnung bis zur Fassade. Wir bringen Farbe in euer Zuhause.</p><div class="svc" data-r><div class="ph"><img data-px="0.1" src="p7.jpg" alt="" width="1600" height="1067" loading="lazy"></div><div class="tx"><h3>Innenräume</h3><p>Wände und Decken streichen, sauber abgeklebt und ordentlich hinterlassen.</p><ul><li>Streichen</li><li>Tapezieren</li><li>Lackieren</li><li>Spachteln</li></ul></div></div><div class="svc" data-r><div class="ph"><img data-px="0.1" src="p3.jpg" alt="" width="1600" height="1067" loading="lazy"></div><div class="tx"><h3>Farbberatung</h3><p>Wir helfen euch, die passenden Farben für eure Räume zu finden.</p><ul><li>Farbkonzepte</li><li>Muster</li><li>Beratung</li><li>Materialien</li></ul></div></div><div class="svc" data-r><div class="ph"><img data-px="0.1" src="p9.jpg" alt="" width="1600" height="1067" loading="lazy"></div><div class="tx"><h3>Fassade</h3><p>Frische Farbe für außen, die Wind und Wetter lange standhält.</p><ul><li>Fassadenanstrich</li><li>Ausbesserung</li><li>Holzschutz</li><li>Reinigung</li></ul></div></div></div></section>
-<section class="steps" id="ablauf"><div class="wrap"><h2 data-r>So läuft es ab</h2><p class="lede" data-r>Unkompliziert, pünktlich und mit klarem Preis.</p>
-<div class="st" data-stagger="130"><div><b>1</b><h3>Anfrage</h3><p>Ihr schreibt uns oder ruft an. Ein Foto hilft schon viel.</p></div><div><b>2</b><h3>Termin vor Ort</h3><p>Wir schauen uns alles an und beraten euch.</p></div><div><b>3</b><h3>Angebot</h3><p>Ihr bekommt ein klares Angebot ohne versteckte Kosten.</p></div><div><b>4</b><h3>Ausführung</h3><p>Sauber, zuverlässig und so, wie besprochen.</p></div></div></div></section>
-<section id="anfrage"><div class="wrap req"><div><h2 data-r>Anfrage senden</h2><p class="lede" data-r style="margin-bottom:0">Wir sind in Eltmann und Umgebung für euch unterwegs:</p>
-<div class="towns" data-stagger="60"><span>Eltmann</span><span>Ebelsbach</span><span>Haßfurt</span><span>Zeil am Main</span><span>Sand am Main</span><span>Knetzgau</span><span>Bamberg</span></div>
-<div class="contact"><p><b>Maler Naumann</b></p><p>Lärchenweg 12, 97483 Eltmann</p><p style="margin-top:14px"><a href="tel:09522708208">09522 708208</a></p><p style="margin-top:14px">Mo bis Fr, 9 bis 17 Uhr</p></div></div>
-<form id="f" novalidate data-r><div class="full"><label for="art">Worum geht es?</label><select id="art"><option>Innenräume streichen</option><option>Tapezieren</option><option>Fassade</option><option>Farbberatung</option><option>Etwas anderes</option></select></div>
-<div><label for="n">Name</label><input id="n" autocomplete="name"></div><div><label for="o">Ort</label><input id="o" placeholder="z. B. Eltmann"></div>
-<div class="full"><label for="m">Beschreibung</label><textarea id="m" placeholder="Was habt ihr vor?"></textarea></div>
-<div class="full"><button class="btn" type="submit" style="width:100%">Anfrage senden</button></div><div class="ok" id="ok" role="status">Das ist ein Entwurf. Auf der fertigen Seite käme eure Anfrage direkt im Postfach an.</div></form></div></section>
-<section class="izy"><h2>Gefällt euch der Entwurf?</h2><p>Diese Vorschau haben wir von IZY Media aus Eltmann für Maler Naumann gebaut. Wir passen Texte, Bilder und Farben gemeinsam mit euch an. Das Kennenlernen ist kostenlos.</p><a class="cta" href="https://izy-media.de/#kontakt">Kostenlos beraten lassen</a><small>izymedia.kontakt@gmail.com · izy-media.de</small></section>
-<footer><div class="wrap"><span>Maler Naumann</span><span>Entwurf von <a href="https://izy-media.de">IZY Media</a>. Fotos: Unsplash.</span></div></footer>
-<script src="../../beispiele/anim.js"></script><script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});</script></body></html>
+<main id="top">
+<section class="hero" id="hero">
+  <div class="paint" id="paint"></div>
+  <div class="roller" id="roller" aria-hidden="true"><div class="cyl"></div><div class="arm"></div><div class="hdl"></div></div>
+  <div class="wrap">
+    <div>
+      <div class="kicker fade"><i></i>Malerfachbetrieb aus Eltmann</div>
+      <h1><span class="l"><span>Frische Farbe.</span></span><span class="l"><span>Saubere</span></span><span class="l"><span><em>Arbeit.</em></span></span></h1>
+      <p class="fade">Maler-, Tapezier- und Lackierarbeiten in Eltmann und Umgebung. Wir beraten Sie ehrlich und arbeiten zu fairen Preisen.</p>
+      <div class="row fade"><a class="btn" href="#anfrage">Kostenloses Angebot</a><a class="btn ghost" href="tel:+499522708208">09522 708208</a></div>
+    </div>
+    <div class="heropic"><img src="p3.jpg" alt="Farbfächer mit Pinsel und Farbrolle" fetchpriority="high">
+      <div class="chipcol"><span><i style="background:#E9D8C4"></i>Sandbeige</span><span><i style="background:#9DB7A5"></i>Salbeigrün</span><span><i style="background:#1F3A5F"></i>Nachtblau</span></div></div>
+  </div>
+</section>
+
+<section class="svc" id="leistungen">
+  <div class="wrap">
+    <div class="head"><h2 class="rv">Was wir machen</h2><p class="lead rv">Von der Wohnung bis zur Fassade. Gewissenhaft, präzise und sauber hinterlassen.</p></div>
+    <div class="grid">
+      <article class="sv rv"><div class="im"><img src="p11.jpg" alt="Maler streicht eine Innenwand" loading="lazy"></div><div class="t"><h3>Streichen</h3><p>Wände und Decken, sauber abgeklebt und ordentlich hinterlassen.</p></div></article>
+      <article class="sv rv"><div class="im"><img src="p7.jpg" alt="Maler streichen Wände in Rot und Blau" loading="lazy"></div><div class="t"><h3>Tapezieren</h3><p>Raufaser, Vlies oder Designtapete, glatt und passgenau.</p></div></article>
+      <article class="sv rv"><div class="im"><img src="p3.jpg" alt="Farbfächer und Pinsel" loading="lazy"></div><div class="t"><h3>Lackieren</h3><p>Türen, Fenster, Heizkörper und Geländer, wie neu.</p></div></article>
+      <article class="sv rv"><div class="im"><img src="p9.jpg" alt="Maler arbeitet an einer Fassade" loading="lazy"></div><div class="t"><h3>Fassade</h3><p>Fassadenanstriche, die schützen und lange gut aussehen.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="fan" id="farben">
+  <div class="wrap grid">
+    <div>
+      <h2 class="rv">Welche Farbe passt zu Ihnen?</h2>
+      <p class="lead rv" style="margin-top:18px">Tippen Sie auf eine Farbe und sehen Sie sofort, wie Ihr Zimmer wirkt. Die genaue Farbe suchen wir gemeinsam vor Ort aus.</p>
+      <div class="swatches rv" id="sws">
+        <button class="sw" aria-pressed="true" data-c="#E9D8C4" data-n="Sandbeige"><i style="background:#E9D8C4"></i><span>Sandbeige</span></button>
+        <button class="sw" aria-pressed="false" data-c="#9DB7A5" data-n="Salbeigrün"><i style="background:#9DB7A5"></i><span>Salbei</span></button>
+        <button class="sw" aria-pressed="false" data-c="#D98E73" data-n="Terrakotta"><i style="background:#D98E73"></i><span>Terrakotta</span></button>
+        <button class="sw" aria-pressed="false" data-c="#1F3A5F" data-n="Nachtblau"><i style="background:#1F3A5F"></i><span>Nachtblau</span></button>
+        <button class="sw" aria-pressed="false" data-c="#F2EFE8" data-n="Kalkweiß"><i style="background:#F2EFE8"></i><span>Kalkweiß</span></button>
+        <button class="sw" aria-pressed="false" data-c="#C9A44C" data-n="Senfgelb"><i style="background:#C9A44C"></i><span>Senfgelb</span></button>
+        <button class="sw" aria-pressed="false" data-c="#7D8A96" data-n="Taubengrau"><i style="background:#7D8A96"></i><span>Taubengrau</span></button>
+        <button class="sw" aria-pressed="false" data-c="#B76E79" data-n="Altrosa"><i style="background:#B76E79"></i><span>Altrosa</span></button>
+      </div>
+      <div class="cname rv">Ausgewählt: <b id="cn">Sandbeige</b></div>
+    </div>
+    <div class="room rv"><svg viewBox="0 0 500 400" aria-label="Wohnzimmer mit wählbarer Wandfarbe">
+      <rect id="rwall" width="500" height="300" fill="#E9D8C4"/>
+      <rect y="300" width="500" height="100" fill="#C9A77C"/><g stroke="#B8955F" stroke-width="2"><path d="M0 325h500M0 352h500M0 378h500"/></g>
+      <rect y="292" width="500" height="10" fill="#fff"/>
+      <rect x="300" y="40" width="130" height="160" rx="4" fill="#fff"/><rect x="308" y="48" width="114" height="144" fill="#CFE3EE"/><path d="M365 48v144M308 120h114" stroke="#fff" stroke-width="6"/>
+      <rect x="80" y="70" width="110" height="80" rx="3" fill="#fff"/><rect x="88" y="78" width="94" height="64" fill="#E8B04B"/><circle cx="118" cy="104" r="14" fill="#fff" opacity=".7"/><path d="M88 142l40-34 25 20 29-24v38z" fill="#5F8F6E"/>
+      <rect x="40" y="215" width="250" height="70" rx="14" fill="#3F4A55"/><rect x="40" y="195" width="250" height="40" rx="14" fill="#4E5A66"/><rect x="28" y="205" width="34" height="80" rx="10" fill="#3F4A55"/><rect x="268" y="205" width="34" height="80" rx="10" fill="#3F4A55"/>
+      <rect x="70" y="200" width="50" height="34" rx="8" fill="#C8232C"/><rect x="200" y="200" width="56" height="34" rx="8" fill="#E9D8C4"/>
+      <path d="M60 285v15M270 285v15" stroke="#2A3138" stroke-width="6"/>
+      <rect x="380" y="225" width="70" height="75" rx="6" fill="#B8955F"/><path d="M415 225c-30-40-20-80 0-100 20 20 30 60 0 100z" fill="#5F8F6E"/><path d="M415 225c-40-25-50-60-40-80 25 10 45 40 40 80z" fill="#4C7A5A"/>
+    </svg></div>
+  </div>
+</section>
+
+<section class="rev">
+  <div class="wrap">
+    <div class="head"><h2 class="rv">Das sagen unsere Kunden</h2><p class="lead rv">Was in den Google-Bewertungen am häufigsten gelobt wird.</p></div>
+    <div class="grid">
+      <div class="rq rv"><i><svg viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></i><b>Saubere Arbeit</b><span>Fachgerecht und ordentlich umgesetzt.</span></div>
+      <div class="rq rv"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><b>Zuverlässig</b><span>Termine werden eingehalten.</span></div>
+      <div class="rq rv"><i><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4zM8 12h8"/></svg></i><b>Faire Preise</b><span>Preis und Leistung stimmen.</span></div>
+      <div class="rq rv"><i><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5.3A8 8 0 1 1 21 12z"/></svg></i><b>Gut erreichbar</b><span>Schnelle Antworten, gute Absprache.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="ablauf" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><h2 class="rv">So einfach geht's</h2></div>
+    <div class="steps">
+      <div class="step rv"><div class="n">1</div><h3>Anfrage</h3><p>Rufen Sie an oder schicken Sie unten eine Anfrage, gern mit Foto.</p></div>
+      <div class="step rv"><div class="n">2</div><h3>Beratung vor Ort</h3><p>Wir schauen uns alles an, beraten zu Farben und machen ein faires Angebot.</p></div>
+      <div class="step rv"><div class="n">3</div><h3>Frische Farbe</h3><p>Wir streichen sauber und hinterlassen alles ordentlich.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="req" id="anfrage">
+  <div class="wrap grid">
+    <div>
+      <h2 class="rv">Angebot in einer Minute</h2>
+      <p class="lead rv" style="margin-top:18px">Sagen Sie uns kurz, was gemacht werden soll. Wir melden uns mit einem Termin.</p>
+      <div class="contact rv">Lieber anrufen?<a href="tel:+499522708208">09522 708208</a>Mobil: <a href="tel:+491792360788" style="display:inline;font-size:20px">0179 2360788</a></div>
+    </div>
+    <form class="wiz rv" id="wiz" novalidate onsubmit="return false">
+      <div class="prog"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="pane on"><h3>Was soll gemacht werden?</h3><div class="opts" id="o1">
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><rect x="4" y="5" width="16" height="9" rx="2"/><path d="M20 9h4v6H12v4M12 19v7"/></svg>Wände streichen</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><rect x="5" y="4" width="20" height="22" rx="1"/><path d="M5 11h20M5 18h20M12 4v22"/></svg>Tapezieren</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><rect x="8" y="3" width="14" height="24" rx="1"/><circle cx="19" cy="15" r="1.5"/></svg>Türen oder Fenster lackieren</button>
+        <button type="button" class="opt" aria-pressed="false"><svg viewBox="0 0 30 30"><path d="M3 14 15 4l12 10M6 12v14h18V12"/></svg>Fassade</button>
+      </div></div>
+      <div class="pane"><h3>Wie groß ist es ungefähr?</h3><div class="opts" id="o2">
+        <button type="button" class="opt" aria-pressed="false">Ein Zimmer</button>
+        <button type="button" class="opt" aria-pressed="false">Mehrere Zimmer</button>
+        <button type="button" class="opt" aria-pressed="false">Ganze Wohnung oder Haus</button>
+        <button type="button" class="opt" aria-pressed="false">Weiß ich noch nicht</button>
+      </div></div>
+      <div class="pane"><h3>Wie erreichen wir Sie?</h3>
+        <div class="field"><label for="nm">Name</label><input id="nm" autocomplete="name"></div>
+        <div class="two"><div class="field"><label for="tl">Telefon oder E-Mail</label><input id="tl"></div><div class="field"><label for="ort">Ort</label><input id="ort" placeholder="z. B. Eltmann"></div></div>
+        <div class="err" id="err" role="alert"></div>
+      </div>
+      <div class="pane"><div class="done"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46"/><path d="M30 52 44 66 71 37"/></svg><h3>Anfrage gesendet</h3><p id="sum"></p><div class="demo">Vorführung: In diesem Entwurf wird nichts verschickt.</div></div></div>
+      <div class="nav"><button class="back" id="back" type="button" style="visibility:hidden">Zurück</button><button class="btn" id="next" type="button">Weiter</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="faq" id="fragen">
+  <div class="wrap grid">
+    <div><h2 class="rv">Häufige Fragen</h2><p class="lead rv" style="margin-top:18px">Ihre Frage ist nicht dabei? Rufen Sie einfach an.</p></div>
+    <div class="rv">
+      <details><summary>Was kostet es, ein Zimmer zu streichen?</summary><p>Das hängt von der Fläche, dem Zustand der Wände und der Farbe ab. Nach einem kurzen Termin vor Ort bekommen Sie ein faires, verständliches Angebot.</p></details>
+      <details><summary>Muss ich die Möbel selbst rausräumen?</summary><p>Nein. Wir rücken die Möbel zusammen, decken alles ab und kleben sauber ab. Danach hinterlassen wir den Raum ordentlich.</p></details>
+      <details><summary>Wann kann man die Fassade streichen?</summary><p>Am besten bei trockenem Wetter und Temperaturen über etwa 5 Grad, meist von Frühjahr bis Herbst. Planen Sie rechtzeitig, wir beraten Sie gern.</p></details>
+      <details><summary>Kann ich die Kosten von der Steuer absetzen?</summary><p>In der Regel ja. Bei Handwerkerleistungen an Ihrer Wohnung oder Ihrem Haus können Sie 20 Prozent der Arbeitskosten absetzen, bis zu 1.200 Euro im Jahr. Fragen Sie im Zweifel Ihren Steuerberater.</p></details>
+      <details><summary>Helfen Sie bei der Farbauswahl?</summary><p>Ja, gern. Wir bringen Farbfächer mit und zeigen Ihnen, welche Farben zu Licht und Raum passen.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="kontakt" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><h2 class="rv">Kontakt</h2></div>
+    <div class="grid">
+      <div class="card rv"><h3>Adresse</h3><p>Maler Naumann<br>Lärchenweg 12<br>97483 Eltmann</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=L%C3%A4rchenweg+12+97483+Eltmann" target="_blank" rel="noopener">Route planen</a></div>
+      <div class="card rv"><h3>Bürozeiten</h3><div class="hrs"><span>Mo bis Do</span><span>8 bis 12 Uhr und 14 bis 16:30 Uhr</span><span>Freitag</span><span>8 bis 12 Uhr</span></div></div>
+      <div class="card rv"><h3>Telefon und E-Mail</h3><p><a href="tel:+499522708208">09522 708208</a><br>Mobil: <a href="tel:+491792360788">0179 2360788</a><br><a href="mailto:info@naumann-maler.de">info@naumann-maler.de</a></p></div><div class="mapc rv"><img class="mapimg" src="map.png" alt="Karte: Lärchenweg 12, Eltmann" loading="lazy"><div class="mpin" aria-hidden="true"><i></i><svg viewBox="0 0 44 56"><path d="M22 56C10 40 2 30 2 20a20 20 0 0 1 40 0c0 10-8 20-20 36z" fill="#C8232C"/><circle cx="22" cy="20" r="8" fill="#fff"/></svg></div><div class="mlab">Lärchenweg 12, Eltmann</div><small class="osm">© OpenStreetMap-Mitwirkende</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <h2>Gefällt Ihnen der Entwurf?</h2>
+  <p>Wir setzen Ihre eigenen Fotos ein und stimmen alles mit Ihnen ab. Kostenlos und unverbindlich.</p>
+  <a class="btn" href="https://izy-media.de/#kontakt">Kostenlos beraten lassen</a>
+  <small>IZY Media · izymedia.kontakt@gmail.com · izy-media.de</small>
+</section>
+</main>
+<footer><div class="wrap"><span>© Maler Naumann, Eltmann · Fotos: Platzhalter</span><span><a href="#">Impressum</a><a href="#">Datenschutz</a></span></div></footer>
+<div class="mbar" id="mbar"><a class="btn ghost" href="tel:+499522708208">Anrufen</a><a class="btn" href="#anfrage">Angebot anfragen</a></div>
+
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=function(s){return document.querySelector(s)},$$=function(s){return document.querySelectorAll(s)};
+$$('.hero h1 .l span').forEach(function(s,i){s.style.transitionDelay=(1.0+i*.12)+'s'});
+$$('.hero .fade').forEach(function(s,i){s.style.transitionDelay=(1.3+i*.12)+'s'});
+var menu=$('#menu'),bg=$('#burger');function mt(o){menu.classList.toggle('open',o);menu.setAttribute('aria-hidden',!o);bg.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''}
+bg.onclick=function(){mt(true)};$('#mx').onclick=function(){mt(false)};menu.querySelectorAll('a').forEach(function(a){a.onclick=function(){mt(false)}});
+/* Farbrolle streicht die Wand */
+var paint=$('#paint'),roller=$('#roller');
+function rollIn(){if(rm||!roller.animate){paint.style.clipPath='none';roller.style.display='none';document.body.classList.add('ready');return}
+ var W=innerWidth,dur=1300;var t0=performance.now();
+ function f(t){var p=Math.min(1,(t-t0)/dur),e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2,x=e*(W+40);
+  paint.style.clipPath='inset(0 '+Math.max(0,W-x)+'px 0 0)';roller.style.transform='translateX('+(x-60)+'px) translateY('+Math.sin(p*Math.PI*6)*14+'px)';
+  if(p<1)requestAnimationFrame(f);else{roller.animate([{opacity:1},{opacity:0}],{duration:300,fill:'forwards'});paint.style.clipPath='none'}}
+ requestAnimationFrame(f);setTimeout(function(){document.body.classList.add('ready')},250)}
+requestAnimationFrame(function(){requestAnimationFrame(rollIn)});
+/* Farbfächer */
+var rw=$('#rwall');$$('.sw').forEach(function(b){b.onclick=function(){$$('.sw').forEach(function(x){x.setAttribute('aria-pressed',x===b)});rw.setAttribute('fill',b.dataset.c);$('#cn').textContent=b.dataset.n;
+ paint.style.background=b.dataset.c;roller.querySelector('.cyl').style.background=b.dataset.c}});
+/* Einblenden */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
+$$('.rv').forEach(function(el){io.observe(el)});
+['.svc .grid','.rev .grid','.steps','.find .grid'].forEach(function(s){$$(s+' > .rv').forEach(function(c,i){c.style.transitionDelay=(i*.1)+'s'})});
+/* Kopf + Handyleiste */
+var hd=$('#hd'),pv=$('.prev'),mbar=$('#mbar'),req=$('#anfrage');
+function tick(){var y=scrollY,ph=pv.offsetHeight;hd.style.top=Math.max(0,ph-y)+'px';hd.classList.toggle('stuck',y>ph+10);var r=req.getBoundingClientRect();mbar.classList.toggle('show',y>innerHeight*.6&&!(r.top<innerHeight&&r.bottom>0))}
+addEventListener('scroll',function(){requestAnimationFrame(tick)},{passive:true});tick();
+/* Anfrage */
+var step=0,sel={a:null,b:null},panes=$$('.pane'),bars=$$('.prog i'),next=$('#next'),back=$('#back'),err=$('#err');
+function pick(id,key,adv){$$('#'+id+' .opt').forEach(function(o){o.onclick=function(){sel[key]=o.textContent.trim();$$('#'+id+' .opt').forEach(function(c){c.setAttribute('aria-pressed',c===o)});setTimeout(function(){go(adv)},220)}})}
+pick('o1','a',1);pick('o2','b',2);
+function shake(){var w=$('#wiz');if(!rm&&w.animate)w.animate([{transform:'translateX(0)'},{transform:'translateX(-7px)'},{transform:'translateX(7px)'},{transform:'translateX(0)'}],{duration:280})}
+function go(s){if(s===1&&!sel.a)return shake();if(s===2&&!sel.b)return shake();
+ if(s===3){if(!$('#nm').value.trim()){err.textContent='Bitte geben Sie Ihren Namen ein.';$('#nm').focus();return shake()}if($('#tl').value.trim().length<5){err.textContent='Bitte geben Sie eine Telefonnummer oder E-Mail-Adresse ein.';$('#tl').focus();return shake()}err.textContent=''}
+ step=s;panes.forEach(function(p,i){p.classList.toggle('on',i===s)});bars.forEach(function(b,i){b.classList.toggle('on',i<=s)});
+ back.style.visibility=(s===0||s===3)?'hidden':'visible';next.style.display=s===3?'none':'';next.textContent=s===2?'Anfrage senden':'Weiter';
+ if(s===3)$('#sum').textContent=sel.a+', '+sel.b.toLowerCase()+'. Wir melden uns in Kürze bei Ihnen.'}
+next.onclick=function(){go(step+1)};back.onclick=function(){go(step-1)};
+})();
+</script>
+</body>
+</html>
