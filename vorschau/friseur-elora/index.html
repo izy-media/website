@@ -278,7 +278,7 @@ footer a{color:#C9BBAC;margin-left:16px}
 .msnap{display:none}
 @media (max-width:560px){.opts{grid-template-columns:1fr}.slots{grid-template-columns:repeat(3,1fr)}.tab{padding:10px 18px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.fade,.hero h1 .w>span,.stars svg,.stamp{opacity:1!important;transform:none!important}.arch{clip-path:none!important}.archline path,.ul path{stroke-dashoffset:0!important}}
-</style>
+.mapc{grid-column:1/-1;position:relative;border-radius:16px;overflow:hidden;min-height:360px}.mapimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.5) sepia(.08)}.mpin{position:absolute;left:50%;top:50%;width:44px;height:56px;margin:-56px 0 0 -22px;animation:mpin 2.4s ease-in-out infinite}.mpin svg{width:100%;height:100%;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}.mpin i{position:absolute;left:50%;bottom:-6px;width:60px;height:60px;margin:0 0 -24px -30px;border-radius:50%;border:3px solid #B8893A;animation:mring 2.4s ease-out infinite}@keyframes mpin{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}@keyframes mring{from{transform:scale(.3);opacity:.9}to{transform:scale(1.6);opacity:0}}.mlab{position:absolute;left:20px;bottom:20px;background:#fff;color:#2A1F19;font-weight:700;padding:12px 18px;border-radius:12px;box-shadow:0 10px 24px -12px rgba(0,0,0,.4)}.osm{position:absolute;right:8px;top:6px;font-size:11px;color:#333;background:rgba(255,255,255,.85);padding:2px 6px;border-radius:3px}</style>
 </head>
 <body>
 <div class="prev">Entwurf von <b>IZY Media</b> für Friseur Elora. Die Fotos sind Platzhalter und werden durch eure eigenen ersetzt. <a href="https://izy-media.de/#kontakt">Kontakt aufnehmen</a></div>
@@ -448,7 +448,7 @@ footer a{color:#C9BBAC;margin-left:16px}
     <div class="grid">
       <div class="card rv"><h3>Öffnungszeiten</h3><div class="hrs" id="hrs"></div></div>
       <div class="card rv"><h3>Adresse</h3><p>Friseur Elora<br>Georg-Schäfer-Straße 4<br>97500 Ebelsbach</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Georg-Sch%C3%A4fer-Stra%C3%9Fe+4+97500+Ebelsbach" target="_blank" rel="noopener"><span>Route planen</span></a></div>
-      <div class="card rv"><h3>Telefon</h3><p>Salon<br><a href="tel:+4995222299962"><b>09522 2299962</b></a><br><br>Termine auch unter<br><a href="tel:+491775012267"><b>0177 5012267</b></a></p></div>
+      <div class="card rv"><h3>Telefon</h3><p>Salon<br><a href="tel:+4995222299962"><b>09522 2299962</b></a><br><br>Termine auch unter<br><a href="tel:+491775012267"><b>0177 5012267</b></a></p></div><div class="mapc rv"><img class="mapimg" src="map.png" alt="Karte: Georg-Schäfer-Straße 4, Ebelsbach" loading="lazy"><div class="mpin" aria-hidden="true"><i></i><svg viewBox="0 0 44 56"><path d="M22 56C10 40 2 30 2 20a20 20 0 0 1 40 0c0 10-8 20-20 36z" fill="#B8893A"/><circle cx="22" cy="20" r="8" fill="#fff"/></svg></div><div class="mlab">Georg-Schäfer-Straße 4, Ebelsbach</div><small class="osm">© OpenStreetMap-Mitwirkende</small></div>
     </div>
   </div>
 </section>
