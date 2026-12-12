@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ferien im Steigerwald – Ferienwohnung in Koppenwind</title>
+<meta name="description" content="Gemütliche 80 m² Ferienwohnung für 2–4 Personen in Koppenwind im Naturpark Steigerwald. Großer Balkon, ruhige Lage, 5 km zum Baumwipfelpfad Ebrach.">
+<meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:Fraunces;src:url(../../beispiele/fonts/fraunces-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Fraunces;src:url(../../beispiele/fonts/fraunces-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Fraunces;src:url(../../beispiele/fonts/fraunces-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Karla;src:url(../../beispiele/fonts/karla-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Karla;src:url(../../beispiele/fonts/karla-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Karla;src:url(../../beispiele/fonts/karla-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--wald:#22301D;--moos:#5B6B37;--kupfer:#A85F27;--papier:#F4EEE2;--papier2:#EAE2D1;--rinde:#3A2E24;--ink:#26231E;--muted:#6C6457;--line:rgba(38,35,30,.14)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papier);color:var(--ink);font:400 18px/1.65 Karla,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(36px,5vw,60px)}
+h3{font-size:26px}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{width:min(1180px,100% - 48px);margin:0 auto}
+:focus-visible{outline:3px solid var(--kupfer);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--kupfer);color:#fff;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:999px;border:0;font:700 17px Karla,sans-serif;cursor:pointer;transition:background .2s}
+.btn:hover{background:#8F4F1F}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+
+/* Entwurf-Leiste */
+.prev{background:var(--wald);color:#E9E3D3;font-size:14px;text-align:center;padding:9px 44px;position:relative}
+.prev a{color:#fff}
+.prev button{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:0;color:#fff;font-size:20px;cursor:pointer}
+
+/* Kopf */
+header{position:absolute;left:0;right:0;z-index:10;color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:38px;height:38px}
+.logo b{font:400 22px/1 Fraunces,serif;display:block}
+.logo small{font-size:13px;opacity:.85}
+nav{display:flex;gap:26px;align-items:center;font-weight:500}
+nav a{text-decoration:none;opacity:.92}
+nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+nav .btn{padding:11px 20px;font-size:15px}
+.burger{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+@media (max-width:900px){
+ nav{display:none;position:fixed;inset:0;background:var(--wald);flex-direction:column;justify-content:center;font-size:24px;z-index:20}
+ nav.open{display:flex}
+ .burger{display:block;position:relative;z-index:21}
+}
+
+/* Hero */
+.hero{position:relative;min-height:min(100vh,940px);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,28,16,.55) 0%,rgba(20,28,16,.05) 35%,rgba(20,28,16,.15) 55%,rgba(20,28,16,.82) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:160px 0 64px}
+.hero .ort{font-size:16px;font-weight:500;letter-spacing:.02em;opacity:.95;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.hero h1{font-size:clamp(48px,8.4vw,112px);max-width:11ch}
+.hero h1 em{font-style:italic;color:#F2C79A}
+.hero .lead{font-size:clamp(18px,2vw,22px);max-width:40ch;margin:22px 0 30px;opacity:.95}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.facts{position:relative;z-index:2;background:var(--wald);color:#EFE8D8}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.facts div{padding:26px 22px;border-left:1px solid rgba(255,255,255,.12)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:400 30px/1.1 Fraunces,serif;color:#fff}
+.facts span{font-size:15px;opacity:.8}
+@media (max-width:760px){.hero::after{background:linear-gradient(180deg,rgba(20,28,16,.6) 0%,rgba(20,28,16,.25) 30%,rgba(20,28,16,.7) 55%,rgba(20,28,16,.9) 100%)}.facts .wrap{grid-template-columns:1fr 1fr}.facts div{border-left:0;padding:18px 0}.facts div:nth-child(odd){padding-right:14px}}
+
+section{padding:110px 0}
+.kicker{font-size:15px;font-weight:700;color:var(--kupfer);margin:0 0 12px}
+
+/* Wohnung */
+.intro{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:end;margin-bottom:56px}
+.intro p{font-size:19px;color:var(--muted)}
+@media (max-width:900px){.intro{grid-template-columns:1fr;gap:20px}}
+.galerie{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:170px;gap:12px}
+.galerie button{padding:0;border:0;border-radius:14px;overflow:hidden;cursor:zoom-in;position:relative;background:#ddd}
+.galerie img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.galerie button:hover img{transform:scale(1.04)}
+.galerie span{position:absolute;left:12px;bottom:10px;background:rgba(244,238,226,.94);color:var(--ink);font-size:14px;font-weight:500;padding:4px 10px;border-radius:999px}
+.g1{grid-column:span 3;grid-row:span 2}.g2{grid-column:span 3;grid-row:span 2}.g3{grid-column:span 2}.g4{grid-column:span 2}.g5{grid-column:span 2}
+@media (max-width:760px){.galerie{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.g1{grid-column:span 2}.g2,.g3,.g4,.g5{grid-column:span 1;grid-row:span 1}}
+.ausst{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:72px;padding-top:44px;border-top:1px solid var(--line)}
+.ausst h3{font-size:22px;margin-bottom:14px}
+.ausst ul{list-style:none;margin:0;padding:0}
+.ausst li{padding:9px 0 9px 30px;position:relative;border-bottom:1px dashed var(--line)}
+.ausst li::before{content:"";position:absolute;left:2px;top:16px;width:14px;height:14px;background:var(--moos);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C7 7 5 11 5 14a7 7 0 0014 0c0-3-2-7-7-12z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C7 7 5 11 5 14a7 7 0 0014 0c0-3-2-7-7-12z'/%3E%3C/svg%3E") center/contain no-repeat}
+@media (max-width:900px){.ausst{grid-template-columns:1fr;gap:28px}}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;background:rgba(18,22,14,.94);display:none;align-items:center;justify-content:center;z-index:50;padding:30px}
+.lb.on{display:flex}
+.lb img{max-height:86vh;border-radius:10px}
+.lb button{position:absolute;background:rgba(255,255,255,.12);border:0;color:#fff;width:50px;height:50px;border-radius:50%;font-size:24px;cursor:pointer}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%}.lb .nx{right:20px;top:50%}
+
+/* Ein Tag im Steigerwald */
+.tag{padding:0;position:relative;color:#fff;background:var(--sky,#C9A877);transition:background 1s}
+.tag .head{padding:110px 0 30px}
+.tag .head p{opacity:.9}
+.tag-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.tag-bild{position:sticky;top:0;height:100vh;display:flex;align-items:center}
+.tag-bild .frame{position:relative;width:100%;aspect-ratio:4/5;max-height:80vh;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.3)}
+.tag-bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .9s,transform 1.6s}
+.tag-bild img.on{opacity:1;transform:none}
+.uhr{position:absolute;left:18px;top:16px;z-index:2;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);padding:6px 14px;border-radius:999px;font-weight:700;font-variant-numeric:tabular-nums}
+.schritt{min-height:90vh;display:flex;flex-direction:column;justify-content:center;padding:40px 0}
+.schritt .zeit{font:italic 400 22px Fraunces,serif;opacity:.85}
+.schritt h3{font-size:clamp(32px,3.6vw,46px);margin:6px 0 16px}
+.schritt p{font-size:19px;opacity:.92}
+.schritt .tipp{display:inline-block;margin-top:6px;font-size:15px;font-weight:700;background:rgba(255,255,255,.16);padding:6px 14px;border-radius:999px}
+@media (max-width:900px){.tag-grid{grid-template-columns:1fr}.tag-bild{position:sticky;top:0;height:46vh;z-index:1;padding:12px 0}.tag-bild .frame{aspect-ratio:auto;height:100%}.schritt{min-height:70vh;position:relative;z-index:2}.schritt>div{background:rgba(0,0,0,.28);backdrop-filter:blur(8px);padding:22px;border-radius:16px}}
+
+/* Ausflüge */
+.ziele{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-top:1px solid var(--line)}
+.ziel{padding:26px 26px 26px 0;border-bottom:1px solid var(--line)}
+.ziel b{font:400 24px Fraunces,serif;display:block;margin-bottom:4px}
+.ziel span{color:var(--muted);font-size:16px}
+@media (max-width:900px){.ziele{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.ziele{grid-template-columns:1fr}}
+
+/* Preise */
+.preise{background:var(--papier2)}
+.preis-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.tabelle{background:var(--papier);border-radius:20px;padding:10px 30px}
+.tabelle div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tabelle div:last-child{border:0}
+.tabelle b{font:400 22px Fraunces,serif;white-space:nowrap}
+.inkl{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+.inkl span{background:var(--papier);border:1px solid var(--line);padding:7px 14px;border-radius:999px;font-size:15px}
+@media (max-width:900px){.preis-grid{grid-template-columns:1fr;gap:30px}}
+
+/* Buchen */
+.buchen{background:var(--wald);color:#EFE8D8}
+.buchen h2{color:#fff}
+.buchen-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;margin-top:44px;align-items:start}
+@media (max-width:980px){.buchen-grid{grid-template-columns:1fr}}
+.kal{background:#2C3B26;border-radius:22px;padding:24px}
+.kal-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.kal-top button{background:rgba(255,255,255,.1);border:0;color:#fff;width:42px;height:42px;border-radius:50%;font-size:20px;cursor:pointer}
+.kal-top button:disabled{opacity:.3;cursor:default}
+.monate{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media (max-width:620px){.monate{grid-template-columns:1fr}.monate .m2{display:none}}
+.monat h4{font:400 22px Fraunces,serif;margin:0 0 10px;color:#fff}
+.tage{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+.tage .wd{font-size:12px;opacity:.6;padding-bottom:4px}
+.tage button{aspect-ratio:1;border:0;border-radius:8px;background:rgba(255,255,255,.06);color:#fff;font:500 15px Karla,sans-serif;cursor:pointer;padding:0}
+.tage button:hover:not(:disabled){background:rgba(255,255,255,.2)}
+.tage button:disabled{cursor:default}
+.tage .alt{opacity:.25;background:none}
+.tage .bel{background:repeating-linear-gradient(135deg,rgba(168,95,39,.55) 0 4px,rgba(168,95,39,.3) 4px 8px);color:rgba(255,255,255,.55);text-decoration:line-through}
+.tage .sel{background:var(--kupfer)!important;color:#fff}
+.tage .zw{background:rgba(168,95,39,.35)!important}
+.legende{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-top:16px;opacity:.85}
+.legende i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+.form{background:var(--papier);color:var(--ink);border-radius:22px;padding:30px}
+.form h3{font-size:26px;margin-bottom:6px}
+.auswahl{background:var(--papier2);border-radius:14px;padding:14px 16px;margin:14px 0 18px;font-size:16px}
+.auswahl b{font-weight:700}
+.auswahl .summe{font:400 24px Fraunces,serif;display:block;margin-top:4px}
+.form label{display:block;font-size:14px;font-weight:700;margin:12px 0 5px}
+.form input,.form select,.form textarea{width:100%;font:400 17px Karla,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.form .reihe{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btn{width:100%;justify-content:center;margin-top:18px}
+.form small{display:block;color:var(--muted);font-size:13.5px;margin-top:10px}
+.hinweis{color:#FFD9B5;font-size:15px;margin-top:10px;min-height:1em}
+
+/* Bewertungen */
+.stimmen{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.stimme{background:#fff;border-radius:18px;padding:28px;border:1.5px dashed rgba(168,95,39,.4)}
+.stimme .q{font:italic 400 21px/1.45 Fraunces,serif;color:var(--muted)}
+.stimme .wer{margin-top:16px;font-size:15px;font-weight:700;color:var(--kupfer)}
+.sterne{color:var(--kupfer);letter-spacing:2px;margin-bottom:10px}
+@media (max-width:900px){.stimmen{grid-template-columns:1fr}}
+
+/* Anfahrt */
+.anfahrt-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center}
+.karte{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:2/1;background:#e8e4da}
+.karte img{width:100%;height:100%;object-fit:cover;filter:saturate(.55) sepia(.15)}
+.pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%)}
+.pin svg{width:46px;height:58px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3));animation:hop 2.4s ease-in-out infinite}
+@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.osm{position:absolute;right:8px;bottom:6px;font-size:11px;background:rgba(255,255,255,.88);padding:2px 7px;border-radius:4px}
+.adr{font-size:19px}
+.adr b{font:400 26px Fraunces,serif;display:block;margin-bottom:6px}
+.kontakt-liste{list-style:none;padding:0;margin:20px 0 0}
+.kontakt-liste li{padding:10px 0;border-bottom:1px solid var(--line)}
+.kontakt-liste a{text-decoration:none;font-weight:700}
+@media (max-width:900px){.anfahrt-grid{grid-template-columns:1fr;gap:28px}.karte{aspect-ratio:3/2}}
+
+/* Abschluss */
+.abschluss{position:relative;color:#fff;text-align:center;padding:150px 0;overflow:hidden}
+.abschluss img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.abschluss::after{content:"";position:absolute;inset:0;background:rgba(14,20,12,.5)}
+.abschluss .wrap{position:relative;z-index:2}
+.abschluss h2{font-size:clamp(40px,6vw,76px);max-width:14ch;margin:0 auto 26px}
+
+footer{background:#1A2416;color:#BDB6A5;font-size:15px;padding:40px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer a{color:#E8E1D0}
+.izy{display:inline-flex;align-items:center;gap:10px;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:8px 14px 8px 8px;border-radius:999px;color:#fff!important;transition:background .2s}
+.izy:hover{background:rgba(255,255,255,.12)}
+.izy i{width:26px;height:26px;border-radius:50%;background:conic-gradient(from 210deg,#2F7BFF,#9B4DFF,#FF6A3D,#2F7BFF);display:grid;place-items:center;font:700 9px Karla,sans-serif;font-style:normal}
+.izy i::after{content:"IZY";background:#111;border-radius:50%;width:20px;height:20px;display:grid;place-items:center}
+.credits{width:100%;font-size:12.5px;opacity:.7}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="prev" id="prev">Entwurf von <b>IZY Media</b> für „Ferien im Steigerwald“. Texte und Fotos stammen von eurer bisherigen Seite und werden noch gemeinsam abgestimmt. <button aria-label="Hinweis schließen" onclick="this.parentNode.remove()">×</button></div>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#start" aria-label="Ferien im Steigerwald, zum Anfang">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 7c-5 6-8 10-8 15a8 8 0 0016 0c0-5-3-9-8-15z" fill="currentColor" opacity=".9"/><path d="M20 15v19" stroke="#22301D" stroke-width="1.6"/></svg>
+   <span><b>Ferien im Steigerwald</b><small>Ferienwohnung in Koppenwind</small></span>
+  </a>
+  <button class="burger" aria-label="Menü öffnen" aria-expanded="false"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <nav id="nav">
+   <a href="#wohnung">Die Wohnung</a>
+   <a href="#tag">Umgebung</a>
+   <a href="#preise">Preise</a>
+   <a href="#anfahrt">Anfahrt</a>
+   <a class="btn" href="#buchen">Verfügbarkeit prüfen</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="start" style="padding:0">
+ <img src="haus.jpg" alt="Das Ferienhaus in Koppenwind mit großem Balkon und blühendem Garten" fetchpriority="high">
+ <div class="wrap">
+  <p class="ort"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12zm0-9.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg>Koppenwind · Naturpark Steigerwald</p>
+  <h1>Ruhe zwischen <em>Wiesen</em> und Wald.</h1>
+  <p class="lead">Unsere gemütliche Ferienwohnung liegt im Wiesengrund von Koppenwind. Kein Durchgangsverkehr, nur Vogelgezwitscher, Buchenwälder und ein Balkon mit Blick ins Grüne.</p>
+  <div class="cta"><a class="btn" href="#buchen">Verfügbarkeit prüfen</a><a class="btn ghost" href="#wohnung">Wohnung ansehen</a></div>
+ </div>
+</section>
+<div class="facts" aria-label="Die Wohnung in Zahlen">
+ <div class="wrap">
+  <div><b>80 m²</b><span>Dachgeschoss-Wohnung</span></div>
+  <div><b>2–4 Gäste</b><span>2 Schlafzimmer</span></div>
+  <div><b>20 m²</b><span>Balkon mit Grillwiese</span></div>
+  <div><b>ab 65 €</b><span>pro Nacht, inkl. Endreinigung</span></div>
+ </div>
+</div>
+
+<section id="wohnung">
+ <div class="wrap">
+  <div class="intro">
+   <div><p class="kicker">Die Wohnung</p><h2>Ein Zuhause auf Zeit, hell und gemütlich.</h2></div>
+   <p>80 Quadratmeter unterm Dach, mit offener Wohnküche, zwei Schlafzimmern und einem großen Balkon. Bettwäsche und Handtücher liegen bereit, die Endreinigung ist im Preis enthalten. Ihr müsst nur ankommen.</p>
+  </div>
+  <div class="galerie">
+   <button class="g1" data-i="0"><img src="wohnen.jpg" alt="Wohnzimmer mit Sofa, Ohrensessel und Flachbildschirm" loading="lazy"><span>Wohnzimmer</span></button>
+   <button class="g2" data-i="1"><img src="schlafen.jpg" alt="Schlafzimmer mit Doppelbett aus Holz" loading="lazy"><span>Schlafzimmer</span></button>
+   <button class="g3" data-i="2"><img src="kueche.jpg" alt="Komplett ausgestattete Küche mit Backofen und Kühlschrank" loading="lazy"><span>Küche</span></button>
+   <button class="g4" data-i="3"><img src="zimmer2.jpg" alt="Zweites Schlafzimmer mit Einzelbett und Fenster ins Grüne" loading="lazy"><span>2. Schlafzimmer</span></button>
+   <button class="g5" data-i="4"><img src="bad.jpg" alt="Badezimmer mit Waschbecken und Spiegel" loading="lazy"><span>Bad</span></button>
+  </div>
+  <div class="ausst">
+   <div><h3>Wohnen &amp; Kochen</h3><ul><li>Komplett ausgestattete Küche mit Geschirrspüler</li><li>Offene Wohnküche</li><li>Wohnzimmer mit Flachbildschirm</li><li>Kostenloses WLAN</li></ul></div>
+   <div><h3>Schlafen</h3><ul><li>Schlafzimmer mit Doppelbett</li><li>Schlafzimmer mit zwei Einzelbetten</li><li>Bettwäsche &amp; Handtücher inklusive</li><li>Klimagerät / Ventilator</li></ul></div>
+   <div><h3>Draußen</h3><ul><li>Großer Balkon, ca. 20 m²</li><li>Liegewiese mit Grillmöglichkeit</li><li>Fahrradunterstellplatz</li><li>Ruhige Lage ohne Durchgangsverkehr</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="tag" id="tag">
+ <div class="wrap">
+  <div class="head"><p class="kicker" style="color:#FFE2C2">Die Umgebung</p><h2>Ein Tag im Steigerwald.</h2><p style="margin-top:14px">Scrollt durch einen ganz normalen Urlaubstag bei uns.</p></div>
+  <div class="tag-grid">
+   <div class="tag-bild" aria-hidden="true"><div class="frame">
+    <span class="uhr" id="uhr">8:00</span>
+    <img class="on" src="haus.jpg" alt="">
+    <img src="wald.jpg" alt="">
+    <img src="wipfel.jpg" alt="">
+    <img src="bamberg.jpg" alt="">
+    <img src="sterne.jpg" alt="">
+   </div></div>
+   <div>
+    <div class="schritt" data-s="0" data-uhr="8:00" data-sky="#B98E5A"><div><span class="zeit">Morgens</span><h3>Frühstück auf dem Balkon.</h3><p>Kaffee, frische Brötchen vom Bäcker und ein Blick über den Garten. Einkaufen könnt ihr im nahen Untersteinbach, nur 2 km entfernt.</p></div></div>
+    <div class="schritt" data-s="1" data-uhr="10:30" data-sky="#46603A"><div><span class="zeit">Vormittags</span><h3>Durch die Buchenwälder.</h3><p>Direkt vor der Haustür beginnen Wiesen und Wälder. Der Steigerwald ist ideal zum Wandern und Radfahren, auf ruhigen Wegen, oft ganz für euch allein.</p><span class="tipp">Wanderschuhe einpacken</span></div></div>
+    <div class="schritt" data-s="2" data-uhr="13:00" data-sky="#3C5A4B"><div><span class="zeit">Mittags</span><h3>Hoch hinaus in Ebrach.</h3><p>Nur rund 5 km entfernt wartet der Baumwipfelpfad Steigerwald mit Blick über die Baumkronen. Danach lohnt die Klosterkirche Ebrach und im Sommer das Naturbad.</p><span class="tipp">ca. 5 km entfernt</span></div></div>
+    <div class="schritt" data-s="3" data-uhr="16:00" data-sky="#7A5A3A"><div><span class="zeit">Nachmittags</span><h3>Weltkulturerbe Bamberg.</h3><p>Altes Rathaus, Klein-Venedig und fränkisches Rauchbier: Bamberg ist ein wunderbarer Ausflug für einen Nachmittag.</p><span class="tipp">ca. 30 Minuten mit dem Auto</span></div></div>
+    <div class="schritt" data-s="4" data-uhr="22:00" data-sky="#182233"><div><span class="zeit">Abends</span><h3>Sterne statt Straßenlärm.</h3><p>Grillen auf der Liegewiese, und wenn es dunkel wird, zeigt sich über Koppenwind ein Sternenhimmel, wie man ihn in der Stadt kaum noch sieht.</p></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="ausfluege">
+ <div class="wrap">
+  <p class="kicker">Ausflugsziele</p>
+  <h2>Alles Schöne liegt ganz nah.</h2>
+  <div class="ziele">
+   <div class="ziel"><b>Ebrach</b><span>Klosterkirche, Naturbad und Baumwipfelpfad</span></div>
+   <div class="ziel"><b>Handthal</b><span>Burgruine und viele Einkehrmöglichkeiten</span></div>
+   <div class="ziel"><b>Zabelstein</b><span>Mittelalterliche Burgruine mit Aussichtsturm</span></div>
+   <div class="ziel"><b>Geiselwind</b><span>Freizeitland für Familien</span></div>
+   <div class="ziel"><b>Gerolzhofen</b><span>Historische Altstadt und Freizeitbad Geomaris mit Sauna</span></div>
+   <div class="ziel"><b>Bamberg</b><span>Weltkulturerbe-Stadt</span></div>
+   <div class="ziel"><b>Würzburg</b><span>Residenz und Festung Marienberg</span></div>
+   <div class="ziel"><b>Maintal</b><span>Main-Radweg und Weinberge</span></div>
+   <div class="ziel"><b>Haßberge</b><span>Zeil, Haßfurt mit Ritterkapelle, Königsberg</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="preise" id="preise">
+ <div class="wrap preis-grid">
+  <div>
+   <p class="kicker">Preise</p>
+   <h2>Klar und fair, ohne Nebenkosten.</h2>
+   <p style="margin-top:18px;color:var(--muted)">Endreinigung, Bettwäsche und Handtücher sind immer inklusive. Bei Buchung zahlt ihr 20 % an, den Rest bar am Anreisetag.</p>
+   <div class="inkl"><span>Endreinigung inklusive</span><span>Bettwäsche &amp; Handtücher</span><span>WLAN</span><span>Kind bis 7 Jahre frei</span></div>
+  </div>
+  <div class="tabelle">
+   <div><span>2 Personen, pro Nacht</span><b>65 €</b></div>
+   <div><span>3. und 4. Person, pro Nacht</span><b>je 12 €</b></div>
+   <div><span>Wochenpauschale für 2 Personen (7 Nächte)</span><b>420 €</b></div>
+   <div><span>Ein Kind bis 7 Jahre</span><b>frei</b></div>
+   <div><span>Aufpreis bei nur 3 Übernachtungen</span><b>40 €</b></div>
+  </div>
+ </div>
+</section>
+
+<section class="buchen" id="buchen">
+ <div class="wrap">
+  <p class="kicker" style="color:#F2C79A">Verfügbarkeit &amp; Anfrage</p>
+  <h2>Wann möchtet ihr kommen?</h2>
+  <p style="margin-top:14px;opacity:.85">Wählt im Kalender euren Anreise- und Abreisetag. Wir melden uns persönlich mit einer Bestätigung.</p>
+  <div class="buchen-grid">
+   <div class="kal">
+    <div class="kal-top"><button id="vor" aria-label="Vorheriger Monat">‹</button><span style="font-size:15px;opacity:.8" id="kalhint">Anreise wählen</span><button id="nach" aria-label="Nächster Monat">›</button></div>
+    <div class="monate" id="monate"></div>
+    <div class="legende"><span><i style="background:rgba(255,255,255,.12)"></i>frei</span><span><i style="background:repeating-linear-gradient(135deg,rgba(168,95,39,.7) 0 3px,rgba(168,95,39,.35) 3px 6px)"></i>belegt</span><span><i style="background:#A85F27"></i>eure Auswahl</span></div>
+   </div>
+   <form class="form" id="form">
+    <h3>Unverbindlich anfragen</h3>
+    <div class="auswahl" id="auswahl">Noch kein Zeitraum gewählt. Tippt im Kalender auf euren Anreisetag.</div>
+    <div class="reihe">
+     <div><label for="erw">Erwachsene</label><select id="erw"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+     <div><label for="kind">Kinder bis 7 Jahre</label><select id="kind"><option>0</option><option>1</option><option>2</option></select></div>
+    </div>
+    <label for="name">Name</label><input id="name" required autocomplete="name">
+    <label for="mail">E-Mail</label><input id="mail" type="email" required autocomplete="email">
+    <label for="tel">Telefon (optional)</label><input id="tel" type="tel" autocomplete="tel">
+    <label for="msg">Nachricht (optional)</label><textarea id="msg" rows="3" placeholder="z. B. Anreisezeit, Fragen, Fahrräder …"></textarea>
+    <button class="btn" type="submit">Anfrage senden</button>
+    <p class="hinweis" id="hinweis" role="status"></p>
+    <small>Der Preis ist eine unverbindliche Schätzung. Die Buchung gilt erst nach unserer Bestätigung.</small>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section id="stimmen">
+ <div class="wrap">
+  <p class="kicker">Gästebewertungen</p>
+  <h2>Was unsere Gäste sagen.</h2>
+  <div class="stimmen">
+   <div class="stimme"><div class="sterne">★★★★★</div><p class="q">Hier kommt eine echte Bewertung eurer Gäste hin, zum Beispiel aus Google oder aus dem Gästebuch.</p><p class="wer">Platzhalter für den Entwurf</p></div>
+   <div class="stimme"><div class="sterne">★★★★★</div><p class="q">Schickt uns einfach 3 Lieblingsbewertungen, wir setzen sie hier mit Namen und Datum ein.</p><p class="wer">Platzhalter für den Entwurf</p></div>
+   <div class="stimme"><div class="sterne">★★★★★</div><p class="q">Echte Stimmen von Gästen überzeugen neue Gäste am meisten.</p><p class="wer">Platzhalter für den Entwurf</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="anfahrt" style="padding-top:0">
+ <div class="wrap anfahrt-grid">
+  <div class="karte">
+   <img src="map.png" alt="Karte: Koppenwind in der Gemeinde Rauhenebrach im Steigerwald" loading="lazy">
+   <div class="pin"><svg viewBox="0 0 46 58" aria-hidden="true"><path d="M23 56S3 35 3 22a20 20 0 0140 0c0 13-20 34-20 34z" fill="#A85F27"/><circle cx="23" cy="22" r="8" fill="#F4EEE2"/></svg></div>
+   <span class="osm">© OpenStreetMap-Mitwirkende</span>
+  </div>
+  <div>
+   <p class="kicker">Anfahrt &amp; Kontakt</p>
+   <p class="adr"><b>Gerda Bierbrauer</b>Klosterweg 10<br>96181 Rauhenebrach-Koppenwind</p>
+   <ul class="kontakt-liste">
+    <li>Telefon: <a href="tel:+499554923666">09554 / 923666</a></li>
+    <li>Handy: <a href="tel:+4915202616784">01520 / 2616784</a></li>
+    <li>E-Mail: <a href="mailto:g.lindner.1@gmx.de">g.lindner.1@gmx.de</a></li>
+   </ul>
+   <p style="margin-top:20px"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Klosterweg+10,+96181+Rauhenebrach" target="_blank" rel="noopener">Route planen</a></p>
+  </div>
+ </div>
+</section>
+
+<section class="abschluss">
+ <img src="wald.jpg" alt="" loading="lazy">
+ <div class="wrap">
+  <h2>Der Steigerwald wartet auf euch.</h2>
+  <a class="btn" href="#buchen">Jetzt Verfügbarkeit prüfen</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© Ferien im Steigerwald, Koppenwind · <a href="#">Impressum</a> · <a href="#">Datenschutz</a></span>
+  <a class="izy" href="https://izy-media.de" target="_blank" rel="noopener"><i aria-hidden="true"></i><span>Website von <b>IZY Media</b></span></a>
+  <span class="credits">Fotos der Wohnung: Ferien im Steigerwald · Landschaftsfotos: Unsplash · Karte © OpenStreetMap-Mitwirkende</span>
+ </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotogalerie"><button class="x" aria-label="Schließen">×</button><button class="pv" aria-label="Vorheriges Foto">‹</button><img alt=""><button class="nx" aria-label="Nächstes Foto">›</button></div>
+
+<script>
+// Menü
+const bg=document.querySelector('.burger'),nv=document.getElementById('nav');
+bg.onclick=()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+nv.querySelectorAll('a').forEach(a=>a.onclick=()=>{nv.classList.remove('open');bg.setAttribute('aria-expanded',false)});
+
+// Galerie
+const gal=[...document.querySelectorAll('.galerie img')].map(i=>[i.src,i.alt]).concat([[ 'schrank.jpg','Schlafzimmer mit großem Kleiderschrank'],['haus.jpg','Das Haus mit Balkon und Garten'],['bluemchen.jpg','Gänseblümchen im Garten']]);
+const lb=document.getElementById('lb'),li=lb.querySelector('img');let gi=0;
+const show=i=>{gi=(i+gal.length)%gal.length;li.src=gal[gi][0];li.alt=gal[gi][1]};
+document.querySelectorAll('.galerie button').forEach(b=>b.onclick=()=>{show(+b.dataset.i);lb.classList.add('on');lb.querySelector('.x').focus()});
+lb.querySelector('.x').onclick=()=>lb.classList.remove('on');
+lb.querySelector('.pv').onclick=()=>show(gi-1);lb.querySelector('.nx').onclick=()=>show(gi+1);
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight')show(gi+1);if(e.key==='ArrowLeft')show(gi-1)});
+
+// Ein Tag im Steigerwald
+const tag=document.getElementById('tag'),imgs=tag.querySelectorAll('.frame img'),uhr=document.getElementById('uhr');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const s=+e.target.dataset.s;imgs.forEach((im,k)=>im.classList.toggle('on',k===s));uhr.textContent=e.target.dataset.uhr;tag.style.setProperty('--sky',e.target.dataset.sky)}),{rootMargin:'-45% 0px -45% 0px'});
+tag.querySelectorAll('.schritt').forEach(s=>io.observe(s));
+
+// Belegungskalender — hier die belegten Zeiträume eintragen (Anreise bis Abreise, Abreisetag ist wieder frei)
+const BELEGT=[
+ ['2026-12-23','2026-12-28'],
+ ['2027-01-14','2027-01-18'],
+ ['2027-02-06','2027-02-13']
+];
+const MONATE=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+const d0=new Date();d0.setHours(0,0,0,0);
+const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const istBelegt=d=>{const k=key(d);return BELEGT.some(([a,b])=>k>=a&&k<b)};
+let off=0,an=null,ab=null;
+function monat(y,m,cls){const first=new Date(y,m,1),start=(first.getDay()+6)%7,n=new Date(y,m+1,0).getDate();
+ let h=`<div class="monat ${cls}"><h4>${MONATE[m]} ${y}</h4><div class="tage">`+['Mo','Di','Mi','Do','Fr','Sa','So'].map(w=>`<span class="wd">${w}</span>`).join('');
+ for(let i=0;i<start;i++)h+='<span></span>';
+ for(let t=1;t<=n;t++){const d=new Date(y,m,t),k=key(d);let c='',dis=false;
+  if(d<d0){c='alt';dis=true}else if(istBelegt(d)){c='bel';dis=true}
+  if(an&&k===key(an)||ab&&k===key(ab))c+=' sel';else if(an&&ab&&d>an&&d<ab)c+=' zw';
+  h+=`<button type="button" class="${c}" data-k="${k}" ${dis?'disabled':''} aria-label="${t}. ${MONATE[m]}${c.includes('bel')?', belegt':''}">${t}</button>`}
+ return h+'</div></div>'}
+function render(){const b=new Date(d0.getFullYear(),d0.getMonth()+off,1),c=new Date(b.getFullYear(),b.getMonth()+1,1);
+ document.getElementById('monate').innerHTML=monat(b.getFullYear(),b.getMonth(),'m1')+monat(c.getFullYear(),c.getMonth(),'m2');
+ document.getElementById('vor').disabled=off<=0;
+ document.querySelectorAll('#monate button[data-k]').forEach(x=>x.onclick=()=>waehle(x.dataset.k));
+ document.getElementById('kalhint').textContent=!an?'Anreise wählen':!ab?'Abreise wählen':'Zeitraum gewählt';info()}
+function waehle(k){const d=new Date(k+'T00:00');
+ if(!an||ab||d<=an){an=d;ab=null}else{let x=new Date(an),ok=true;while(x<d){if(istBelegt(x)){ok=false;break}x.setDate(x.getDate()+1)}
+  if(!ok){an=d;ab=null;document.getElementById('hinweis').textContent='In diesem Zeitraum ist die Wohnung leider schon belegt.'}else{ab=d;document.getElementById('hinweis').textContent=''}}
+ render()}
+document.getElementById('vor').onclick=()=>{off--;render()};document.getElementById('nach').onclick=()=>{off++;render()};
+const fmt=d=>d.toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'long'});
+function preis(n,erw){if(n===7&&erw<=2)return 420;let p=n*(65+Math.max(0,erw-2)*12);if(n===3)p+=40;return p}
+function info(){const a=document.getElementById('auswahl');if(!an){a.innerHTML='Noch kein Zeitraum gewählt. Tippt im Kalender auf euren Anreisetag.';return}
+ if(!ab){a.innerHTML=`<b>Anreise:</b> ${fmt(an)}<br>Jetzt noch den Abreisetag wählen.`;return}
+ const n=Math.round((ab-an)/864e5),erw=+document.getElementById('erw').value;
+ a.innerHTML=`<b>${fmt(an)} – ${fmt(ab)}</b> · ${n} ${n===1?'Nacht':'Nächte'}<span class="summe">ca. ${preis(n,erw).toLocaleString('de-DE')} €</span>`}
+document.getElementById('erw').onchange=info;
+document.getElementById('form').onsubmit=e=>{e.preventDefault();const h=document.getElementById('hinweis');
+ if(!an||!ab){h.textContent='Bitte wählt zuerst Anreise und Abreise im Kalender.';return}
+ const v=id=>document.getElementById(id).value,n=Math.round((ab-an)/864e5);
+ const body=`Hallo Frau Bierbrauer,\n\nich möchte gern die Ferienwohnung anfragen:\n\nAnreise: ${fmt(an)}\nAbreise: ${fmt(ab)} (${n} Nächte)\nErwachsene: ${v('erw')}\nKinder bis 7 Jahre: ${v('kind')}\n\nName: ${v('name')}\nE-Mail: ${v('mail')}\nTelefon: ${v('tel')}\n\n${v('msg')}\n\nViele Grüße`;
+ location.href='mailto:g.lindner.1@gmx.de?subject='+encodeURIComponent('Anfrage Ferienwohnung '+fmt(an)+' – '+fmt(ab))+'&body='+encodeURIComponent(body);
+ h.textContent='Euer E-Mail-Programm öffnet sich mit der fertigen Anfrage. Einfach absenden.'};
+render();
+</script>
+</body>
+</html>
