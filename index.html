@@ -1590,5 +1590,91 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
   addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u);}},{passive:true});u();
 })();
 </script>
+<!-- FARBE + WINTER (Dez 2026) -->
+<style id="farbe">
+:root{--c1:#2F7BFF;--c2:#9B4DFF;--c3:#FF6A3D;--cg:linear-gradient(100deg,#2F7BFF,#9B4DFF 52%,#FF6A3D)}
+/* Überschriften-Labels farbig */
+.eyebrow{background:var(--cg);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important;font-weight:700}
+/* Zweite Zeile der großen Überschriften in Markenfarben */
+.h2g,.h2g *,.contact h2 *{background:var(--cg);background-size:var(--gw,100%) 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;padding-bottom:.06em}
+/* Hero: Text bleibt weiß, Betrieb in Markenfarbe */
+.hero h1 .grad,.hero h1 .grad *,.hero .split .w>span .grad{background:linear-gradient(100deg,#8EC5FF,#C9A2FF 45%,#FFB38F 80%,#8EC5FF)!important;background-size:220% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;animation:shine 8s linear infinite!important;filter:none!important}
+/* Buttons */
+.btn-primary:not(.hero .btn-primary){background:var(--cg)!important;color:#fff!important;border:0!important;box-shadow:0 12px 34px rgba(155,77,255,.28)!important}
+.contact .btn-primary,.checkbox .btn-primary{background:var(--cg)!important;color:#fff!important}
+/* Zahlen */
+.stats b,.stats b .cnt{background:var(--cg);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important}
+/* Farbige Abschnitts-Hintergründe */
+#leistungen{background:radial-gradient(700px 420px at 10% 0%,rgba(47,123,255,.10),transparent 70%),radial-gradient(600px 400px at 95% 70%,rgba(155,77,255,.08),transparent 70%)!important}
+#entwuerfe{background:radial-gradient(800px 460px at 90% 10%,rgba(255,106,61,.10),transparent 70%),radial-gradient(700px 420px at 0% 90%,rgba(47,123,255,.08),transparent 70%)!important}
+#google{background:radial-gradient(760px 420px at 50% 20%,rgba(52,168,83,.10),transparent 70%)!important}
+#ki{background:radial-gradient(760px 460px at 85% 40%,rgba(155,77,255,.13),transparent 70%),radial-gradient(600px 380px at 0% 80%,rgba(47,123,255,.08),transparent 70%)!important}
+#ablauf{background:radial-gradient(760px 440px at 15% 30%,rgba(255,106,61,.10),transparent 70%),radial-gradient(700px 420px at 90% 80%,rgba(155,77,255,.08),transparent 70%)!important}
+#team{background:radial-gradient(700px 420px at 50% 0%,rgba(47,123,255,.10),transparent 70%)!important}
+/* Karten mit farbiger Kante */
+.services .xcard{border-top:3px solid transparent!important;background-image:linear-gradient(#fff,#fff),var(--cg)!important;background-origin:border-box!important;background-clip:padding-box,border-box!important}
+.services .xcard:nth-child(1) .icon{background:rgba(47,123,255,.16)!important}
+.services .xcard:nth-child(2) .icon{background:rgba(155,77,255,.16)!important}
+.services .xcard:nth-child(3) .icon{background:rgba(52,168,83,.16)!important}
+.services .xcard .icon svg{transform:scale(1.15)}
+/* Team-Avatare */
+#team .xcard .av,#team .xcard [class*=avatar],#team .xcard .ini{background:var(--cg)!important;color:#fff!important}
+/* Online-Check als farbige Karte */
+.checkbox{background:linear-gradient(135deg,#1C3FAA 0%,#6A2FD6 55%,#E2552E 100%)!important;border:0!important;box-shadow:0 30px 80px rgba(106,47,214,.30)!important}
+.checkbox,.checkbox h2,.checkbox p{color:#fff!important}
+.checkbox .badge{background:rgba(255,255,255,.18)!important;color:#fff!important}
+#check .checkbox .btn-primary{background:#fff!important;color:#2a1b6e!important;box-shadow:0 10px 30px rgba(0,0,0,.18)!important}
+#check .checkbox .h2g,#check .checkbox .h2g *{background:none!important;-webkit-text-fill-color:#fff!important;color:#fff!important}
+/* Bereit? */
+.contact h2{background:var(--cg);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent!important}
+.contact{background:radial-gradient(900px 500px at 50% 100%,rgba(155,77,255,.14),transparent 70%),radial-gradient(700px 400px at 10% 40%,rgba(47,123,255,.10),transparent 70%)!important}
+/* Branchen-Chips bunt */
+.chips button:nth-child(6n+1),[class*=branch] button:nth-child(6n+1){background:#2F7BFF!important}
+.chips button:nth-child(6n+2),[class*=branch] button:nth-child(6n+2){background:#9B4DFF!important}
+.chips button:nth-child(6n+3),[class*=branch] button:nth-child(6n+3){background:#FF6A3D!important}
+.chips button:nth-child(6n+4),[class*=branch] button:nth-child(6n+4){background:#18A957!important}
+.chips button:nth-child(6n+5),[class*=branch] button:nth-child(6n+5){background:#E5367A!important}
+.chips button:nth-child(6n+6),[class*=branch] button:nth-child(6n+6){background:#0FA3B1!important}
+
+/* ===== WINTER ===== */
+.xmas .hero{background:linear-gradient(180deg,rgba(20,36,70,.55) 0%,rgba(18,30,58,.30) 45%,rgba(10,16,34,.72) 100%),url(img/eltmann-maintal.jpg) center 60%/cover no-repeat!important}
+.xmas .hero::marker{}
+.snowfx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.xmas .hero .wrap{z-index:3}
+.snowcap{position:absolute;left:0;right:0;bottom:-1px;height:70px;pointer-events:none;z-index:2}
+.xmas-pill{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:7px 14px;border-radius:999px;font-size:13.5px;font-weight:600;color:#fff;background:linear-gradient(90deg,rgba(200,30,50,.85),rgba(170,120,20,.85));box-shadow:0 6px 22px rgba(200,30,50,.35)}
+.xmas .band figure{position:relative}
+.xmas .band img{filter:saturate(.75) brightness(1.04) hue-rotate(-8deg)}
+.xmas .band figure::after{content:"";position:absolute;left:0;right:0;top:0;height:min(var(--bh,600px),100%);border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,rgba(210,225,255,.30),rgba(255,255,255,.05) 50%,rgba(255,255,255,.35))}
+.lights{position:absolute;left:0;right:0;top:0;height:34px;pointer-events:none;z-index:4}
+@media (prefers-reduced-motion:reduce){.snowfx{display:none}}
+</style>
+<script>
+(()=>{document.querySelectorAll('.sec h2').forEach(h=>{const b=h.querySelector('br');if(!b||h.querySelector('.h2g'))return;const sp=document.createElement('span');sp.className='h2g';while(b.nextSibling)sp.appendChild(b.nextSibling);h.appendChild(sp);});})();
+(()=>{const d=new Date(),m=d.getMonth(),t=d.getDate();const on=(m===11)||(m===0&&t<=6);if(!on)return;document.documentElement.classList.add('xmas');
+const ns='http://www.w3.org/2000/svg';
+function snow(host,n,big){host.style.position=host.style.position||'relative';const c=document.createElement('canvas');c.className='snowfx';c.setAttribute('aria-hidden','true');host.appendChild(c);const x=c.getContext('2d');let W,H,fl=[];const dpr=Math.min(2,devicePixelRatio||1);
+function rs(){W=host.clientWidth;H=host.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);}rs();addEventListener('resize',rs);
+const k=Math.round(n*Math.min(1,W/1200)+n*.35);for(let i=0;i<k;i++)fl.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*(big?2.6:2)+.6,s:Math.random()*.6+.35,o:Math.random()*6.28,a:Math.random()*.5+.45});
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(host);
+(function f(){requestAnimationFrame(f);if(!vis||document.hidden)return;x.clearRect(0,0,W,H);for(const p of fl){p.y+=p.s*(p.r*.55);p.o+=.012;p.x+=Math.sin(p.o)*.45;if(p.y>H+4){p.y=-4;p.x=Math.random()*W}if(p.x>W)p.x=0;if(p.x<0)p.x=W;x.beginPath();x.fillStyle='rgba(255,255,255,'+p.a+')';x.arc(p.x,p.y,p.r,0,6.283);x.fill();}})();}
+const hero=document.querySelector('.hero');
+if(hero){snow(hero,160,true);
+ // Schneedecke unten
+ const s=document.createElementNS(ns,'svg');s.setAttribute('class','snowcap');s.setAttribute('viewBox','0 0 1440 70');s.setAttribute('preserveAspectRatio','none');s.setAttribute('aria-hidden','true');
+ s.innerHTML='<path d="M0 46 C120 26 220 52 340 40 S560 18 700 36 900 56 1040 38 1260 22 1440 40 V70 H0Z" fill="#fff" opacity=".92"/><path d="M0 56 C160 44 300 64 460 54 S760 40 920 54 1200 62 1440 50 V70 H0Z" fill="#F5F4F1"/>';hero.appendChild(s);
+ // Lichterkette oben
+ const L=document.createElementNS(ns,'svg');L.setAttribute('class','lights');L.setAttribute('viewBox','0 0 1440 34');L.setAttribute('preserveAspectRatio','none');L.setAttribute('aria-hidden','true');
+ let h='<path d="M0 4 Q90 26 180 6 T360 6 T540 6 T720 6 T900 6 T1080 6 T1260 6 T1440 6" stroke="rgba(255,255,255,.35)" stroke-width="1.5" fill="none"/>';const cols=['#FF4D5E','#FFD24D','#4DFF9A','#4DB8FF','#C77DFF'];
+ for(let i=0;i<32;i++){const X=22+i*45,ph=(X%180)/180,Y=6+20*Math.sin(Math.PI*ph);h+='<circle class="bulb" cx="'+X+'" cy="'+(Y+4).toFixed(1)+'" r="4.2" fill="'+cols[i%5]+'" style="animation-delay:'+(i%5)*.35+'s"/>';}
+ L.innerHTML=h+'<style>.bulb{filter:drop-shadow(0 0 5px currentColor);animation:tw 1.8s ease-in-out infinite alternate}@keyframes tw{from{opacity:1}to{opacity:.35}}@media (prefers-reduced-motion:reduce){.bulb{animation:none}}</style>';hero.appendChild(L);
+ // Gruß
+ const w=hero.querySelector('.wrap'),pill=w&&w.querySelector('.pill');if(pill){const g=document.createElement('div');g.className='xmas-pill';g.textContent='❄ Frohe Weihnachten aus Eltmann';const br=document.createElement('br');pill.before(g,br);}
+}
+const band=document.querySelector('.band figure');if(band)snow(band,70,false);
+})();
+</script>
+<!-- /FARBE + WINTER -->
+
 </body>
 </html>
