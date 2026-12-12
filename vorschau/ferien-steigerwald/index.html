@@ -59,7 +59,7 @@ nav a{text-decoration:none;opacity:.9}
 nav a:hover{opacity:1}
 nav .btn{padding:12px 22px;font-size:14.5px;opacity:1}
 .burger{display:none;background:none;border:0;color:inherit;width:44px;height:44px;cursor:pointer}
-@media (max-width:940px){nav{display:none;position:fixed;inset:0;background:#fff;color:var(--ink);flex-direction:column;justify-content:center;font-size:24px;gap:24px}nav.open{display:flex}.burger{display:block;position:relative;z-index:35}.topbar .wrap span:last-child{display:none}}
+@media (max-width:940px){nav{display:none;position:fixed;inset:0;background:#fff;color:var(--ink);flex-direction:column;justify-content:center;font-size:24px;gap:24px}nav.open{display:flex}.burger{display:block;position:relative;z-index:35}.topbar .wrap>span{display:none}.topbar .wrap{justify-content:flex-end}}
 
 /* Hero */
 .hero{position:relative;height:100vh;min-height:680px;color:#fff;overflow:hidden}
@@ -229,6 +229,8 @@ footer a{color:#fff}
 .izy-hero:hover{background:rgba(0,0,0,.45)}
 .izy-hero i{width:20px;height:20px;border-radius:50%;background:conic-gradient(from 210deg,#2F7BFF,#9B4DFF,#FF6A3D,#2F7BFF);display:grid;place-items:center}
 .izy-hero i::after{content:"";width:14px;height:14px;border-radius:50%;background:#111}
+
+.izy-top{display:inline-flex;align-items:center;gap:7px;text-decoration:none}.izy-top i{width:16px;height:16px;border-radius:50%;background:conic-gradient(from 210deg,#2F7BFF,#9B4DFF,#FF6A3D,#2F7BFF);display:grid;place-items:center}.izy-top i::after{content:"";width:10px;height:10px;border-radius:50%;background:#111}
 @media (max-width:820px){.izy-hero{display:none}}
 .izy-band{background:#0F1712;color:#C9D6CC;padding:22px 0;font-size:14.5px}
 .izy-band .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
@@ -244,7 +246,7 @@ footer a{color:#fff}
 <body>
 <div class="prev">Entwurf von <b>IZY Media</b> für „Ferien im Steigerwald“ · Fotos werden noch durch neue ersetzt <button aria-label="Hinweis schließen" onclick="this.parentNode.remove()">×</button></div>
 
-<div class="topbar"><div class="wrap"><span><a href="tel:+499554923666">09554 923666</a> · <a href="mailto:g.lindner.1@gmx.de">g.lindner.1@gmx.de</a></span><span>Klosterweg 10 · Koppenwind</span></div></div>
+<div class="topbar"><div class="wrap"><span><a href="tel:+499554923666">09554 923666</a> · <a href="mailto:g.lindner.1@gmx.de">g.lindner.1@gmx.de</a></span><a class="izy-top" href="https://izy-media.de" target="_blank" rel="noopener"><i aria-hidden="true"></i>Website by <b>IZY Media</b></a></div></div>
 <header id="kopf">
  <div class="wrap">
   <a class="marke" href="#start"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M16 6c-4 5-6 8-6 11.5a6 6 0 0012 0C22 14 20 11 16 6z" fill="currentColor"/></svg>Ferien im Steigerwald</a>
