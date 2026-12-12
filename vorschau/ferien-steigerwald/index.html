@@ -71,7 +71,7 @@ nav .btn{padding:11px 20px;font-size:15px}
 .facts span{font-size:15px;opacity:.8}
 @media (max-width:760px){.hero::after{background:linear-gradient(180deg,rgba(20,28,16,.6) 0%,rgba(20,28,16,.25) 30%,rgba(20,28,16,.7) 55%,rgba(20,28,16,.9) 100%)}.facts .wrap{grid-template-columns:1fr 1fr}.facts div{border-left:0;padding:18px 0}.facts div:nth-child(odd){padding-right:14px}}
 
-section{padding:110px 0}
+section{padding:110px 0;scroll-margin-top:60px}
 .kicker{font-size:15px;font-weight:700;color:var(--kupfer);margin:0 0 12px}
 
 /* Wohnung */
@@ -109,7 +109,7 @@ section{padding:110px 0}
 .tag-bild img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .9s,transform 1.6s}
 .tag-bild img.on{opacity:1;transform:none}
 .uhr{position:absolute;left:18px;top:16px;z-index:2;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);padding:6px 14px;border-radius:999px;font-weight:700;font-variant-numeric:tabular-nums}
-.schritt{min-height:90vh;display:flex;flex-direction:column;justify-content:center;padding:40px 0}
+.schritt{min-height:72vh;display:flex;flex-direction:column;justify-content:center;padding:40px 0}
 .schritt .zeit{font:italic 400 22px Fraunces,serif;opacity:.85}
 .schritt h3{font-size:clamp(32px,3.6vw,46px);margin:6px 0 16px}
 .schritt p{font-size:19px;opacity:.92}
@@ -231,6 +231,48 @@ footer a{color:#E8E1D0}
 .izy i::after{content:"IZY";background:#111;border-radius:50%;width:20px;height:20px;display:grid;place-items:center}
 .credits{width:100%;font-size:12.5px;opacity:.7}
 
+
+
+/* ===== Übersicht & Animation ===== */
+header{position:fixed;transition:background .35s,box-shadow .35s,padding .35s}
+header.fest{background:rgba(34,48,29,.94);backdrop-filter:blur(10px);box-shadow:0 8px 30px rgba(0,0,0,.18)}
+header.fest .wrap{padding:12px 0}
+.prev{position:relative;z-index:11}
+.hero img{animation:kenburns 14s ease-out both}
+@keyframes kenburns{from{transform:scale(1.14)}to{transform:scale(1)}}
+.blaetter{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.split .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(3deg);animation:wort .9s cubic-bezier(.2,.7,.2,1) forwards}
+.split .w:nth-child(1){animation-delay:.2s}.split .w:nth-child(2){animation-delay:.32s}.split .w:nth-child(3){animation-delay:.44s}.split .w:nth-child(4){animation-delay:.56s}.split .w:nth-child(5){animation-delay:.68s}
+@keyframes wort{to{opacity:1;transform:none}}
+.hin{opacity:0;animation:hin .9s ease forwards;animation-delay:var(--d,0ms)}
+@keyframes hin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.rv.in{opacity:1;transform:none}
+.karte-a.rv.in:hover{transform:translateY(-6px)}
+.karte-a{transition:transform .4s,box-shadow .4s}
+.karte-a:hover{box-shadow:0 24px 50px rgba(0,0,0,.25)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.chips span{background:#fff;border:1px solid var(--line);padding:10px 16px 10px 38px;border-radius:999px;font-weight:500;position:relative}
+.chips span::before{content:"";position:absolute;left:14px;top:50%;width:14px;height:14px;margin-top:-7px;background:var(--moos);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C7 7 5 11 5 14a7 7 0 0014 0c0-3-2-7-7-12z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2C7 7 5 11 5 14a7 7 0 0014 0c0-3-2-7-7-12z'/%3E%3C/svg%3E") center/contain no-repeat}
+.slider{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:6px;scrollbar-width:none}
+.slider::-webkit-scrollbar{display:none}
+.slide{flex:0 0 min(78%,640px);aspect-ratio:3/2;scroll-snap-align:start;border:0;padding:0;border-radius:20px;overflow:hidden;position:relative;cursor:zoom-in;background:#ddd}
+.slide img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.slide:hover img{transform:scale(1.05)}
+.slide span{position:absolute;left:16px;bottom:14px;background:rgba(244,238,226,.94);color:var(--ink);font-weight:700;font-size:15px;padding:6px 14px;border-radius:999px}
+.slnav{display:flex;align-items:center;gap:16px;margin-top:18px}
+.slnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-size:22px;cursor:pointer;color:var(--ink)}
+.slnav button:hover{background:var(--wald);color:#fff}
+.dots{display:flex;gap:8px}
+.dots i{width:8px;height:8px;border-radius:99px;background:rgba(38,35,30,.2);transition:width .4s,background .4s}
+.dots i.on{width:28px;background:var(--kupfer)}
+.preisband{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:34px;border-top:1px solid rgba(255,255,255,.15);border-bottom:1px solid rgba(255,255,255,.15)}
+.preisband div{padding:22px 18px 22px 0}
+.preisband b{display:block;font:400 34px Fraunces,serif;color:#F2C79A}
+.preisband span{font-size:15px;opacity:.8}
+@media (max-width:760px){.preisband{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){.rv,.hin,.split .w{opacity:1!important;transform:none!important;animation:none!important}.blaetter{display:none}}
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -247,7 +289,7 @@ footer a{color:#E8E1D0}
   <nav id="nav">
    <a href="#wohnung">Die Wohnung</a>
    <a href="#tag">Umgebung</a>
-   <a href="#preise">Preise</a>
+   <a href="#buchen">Preise</a>
    <a href="#anfahrt">Anfahrt</a>
    <a class="btn" href="#buchen">Verfügbarkeit prüfen</a>
   </nav>
@@ -256,40 +298,33 @@ footer a{color:#E8E1D0}
 
 <main>
 <section class="hero" id="start" style="padding:0">
+ <canvas class="blaetter" aria-hidden="true"></canvas>
  <img src="haus.jpg" alt="Das Ferienhaus in Koppenwind mit großem Balkon und blühendem Garten" fetchpriority="high">
  <div class="wrap">
-  <p class="ort"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12zm0-9.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg>Koppenwind · Naturpark Steigerwald</p>
-  <h1>Ruhe zwischen <em>Wiesen</em> und Wald.</h1>
-  <p class="lead">Unsere gemütliche Ferienwohnung liegt im Wiesengrund von Koppenwind. Kein Durchgangsverkehr, nur Vogelgezwitscher, Buchenwälder und ein Balkon mit Blick ins Grüne.</p>
-  <div class="cta"><a class="btn" href="#buchen">Verfügbarkeit prüfen</a><a class="btn ghost" href="#wohnung">Wohnung ansehen</a></div>
+  <p class="ort hin" style="--d:100ms"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 22s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12zm0-9.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/></svg>Koppenwind · Naturpark Steigerwald</p>
+  <h1 class="split"><span class="w">Ruhe</span> <span class="w">zwischen</span> <em class="w">Wiesen</em> <span class="w">und</span> <span class="w">Wald.</span></h1>
+  <p class="lead hin" style="--d:900ms">Unsere gemütliche Ferienwohnung liegt im Wiesengrund von Koppenwind. Kein Durchgangsverkehr, nur Vogelgezwitscher, Buchenwälder und ein Balkon mit Blick ins Grüne.</p>
+  <div class="cta hin" style="--d:1150ms"><a class="btn" href="#buchen">Verfügbarkeit prüfen</a><a class="btn ghost" href="#wohnung">Wohnung ansehen</a></div>
  </div>
 </section>
 <div class="facts" aria-label="Die Wohnung in Zahlen">
  <div class="wrap">
-  <div><b>80 m²</b><span>Dachgeschoss-Wohnung</span></div>
+  <div><b><span class="cnt" data-to="80">0</span> m²</b><span>Dachgeschoss-Wohnung</span></div>
   <div><b>2–4 Gäste</b><span>2 Schlafzimmer</span></div>
-  <div><b>20 m²</b><span>Balkon mit Grillwiese</span></div>
-  <div><b>ab 65 €</b><span>pro Nacht, inkl. Endreinigung</span></div>
+  <div><b><span class="cnt" data-to="20">0</span> m²</b><span>Balkon mit Grillwiese</span></div>
+  <div><b>ab <span class="cnt" data-to="65">0</span> €</b><span>pro Nacht, inkl. Endreinigung</span></div>
  </div>
 </div>
 
 <section id="wohnung">
  <div class="wrap">
   <div class="intro">
-   <div><p class="kicker">Die Wohnung</p><h2>Ein Zuhause auf Zeit, hell und gemütlich.</h2></div>
+   <div><p class="kicker">Die Wohnung</p><h2 class="rv">Ein Zuhause auf Zeit, hell und gemütlich.</h2></div>
    <p>80 Quadratmeter unterm Dach, mit offener Wohnküche, zwei Schlafzimmern und einem großen Balkon. Bettwäsche und Handtücher liegen bereit, die Endreinigung ist im Preis enthalten. Ihr müsst nur ankommen.</p>
   </div>
-  <div class="galerie">
-   <button class="g1" data-i="0"><img src="wohnen.jpg" alt="Wohnzimmer mit Sofa, Ohrensessel und Flachbildschirm" loading="lazy"><span>Wohnzimmer</span></button>
-   <button class="g2" data-i="1"><img src="schlafen.jpg" alt="Schlafzimmer mit Doppelbett aus Holz" loading="lazy"><span>Schlafzimmer</span></button>
-   <button class="g3" data-i="2"><img src="kueche.jpg" alt="Komplett ausgestattete Küche mit Backofen und Kühlschrank" loading="lazy"><span>Küche</span></button>
-   <button class="g4" data-i="3"><img src="zimmer2.jpg" alt="Zweites Schlafzimmer mit Einzelbett und Fenster ins Grüne" loading="lazy"><span>2. Schlafzimmer</span></button>
-   <button class="g5" data-i="4"><img src="bad.jpg" alt="Badezimmer mit Waschbecken und Spiegel" loading="lazy"><span>Bad</span></button>
-  </div>
-  <div class="ausst">
-   <div><h3>Wohnen &amp; Kochen</h3><ul><li>Komplett ausgestattete Küche mit Geschirrspüler</li><li>Offene Wohnküche</li><li>Wohnzimmer mit Flachbildschirm</li><li>Kostenloses WLAN</li></ul></div>
-   <div><h3>Schlafen</h3><ul><li>Schlafzimmer mit Doppelbett</li><li>Schlafzimmer mit zwei Einzelbetten</li><li>Bettwäsche &amp; Handtücher inklusive</li><li>Klimagerät / Ventilator</li></ul></div>
-   <div><h3>Draußen</h3><ul><li>Großer Balkon, ca. 20 m²</li><li>Liegewiese mit Grillmöglichkeit</li><li>Fahrradunterstellplatz</li><li>Ruhige Lage ohne Durchgangsverkehr</li></ul></div>
+  <div class="slider" id="slider"><button class="slide" data-i="0"><img src="wohnen.jpg" alt="Wohnzimmer mit Sofa, Ohrensessel und Flachbildschirm" loading="lazy"><span>Wohnzimmer</span></button><button class="slide" data-i="1"><img src="schlafen.jpg" alt="Schlafzimmer mit Doppelbett aus Holz" loading="lazy"><span>Schlafzimmer</span></button><button class="slide" data-i="2"><img src="kueche.jpg" alt="Komplett ausgestattete Küche" loading="lazy"><span>Küche</span></button><button class="slide" data-i="3"><img src="zimmer2.jpg" alt="Zweites Schlafzimmer mit Fenster ins Grüne" loading="lazy"><span>2. Schlafzimmer</span></button><button class="slide" data-i="4"><img src="bad.jpg" alt="Badezimmer" loading="lazy"><span>Bad</span></button><button class="slide" data-i="5"><img src="schrank.jpg" alt="Schlafzimmer mit großem Kleiderschrank" loading="lazy"><span>Schlafzimmer</span></button><button class="slide" data-i="6"><img src="bluemchen.jpg" alt="Gänseblümchen im Garten" loading="lazy"><span>Garten</span></button></div>
+  <div class="slnav"><button id="slp" aria-label="Zurück">‹</button><div class="dots" id="dots"></div><button id="sln" aria-label="Weiter">›</button></div>
+  <div class="chips"><span class="rv" style="--d:0ms">Küche mit Geschirrspüler</span><span class="rv" style="--d:60ms">2 Schlafzimmer</span><span class="rv" style="--d:120ms">Großer Balkon</span><span class="rv" style="--d:180ms">Grillwiese</span><span class="rv" style="--d:240ms">WLAN</span><span class="rv" style="--d:300ms">Flachbild-TV</span><span class="rv" style="--d:360ms">Fahrradstellplatz</span><span class="rv" style="--d:420ms">Bettwäsche & Handtücher</span></div>
   </div>
  </div>
 </section>
@@ -319,67 +354,34 @@ footer a{color:#E8E1D0}
 
 <section id="ausfluege">
  <div class="wrap">
-  <div class="intro" style="margin-bottom:40px"><div><p class="kicker">Ausflugsziele</p><h2>Alles Schöne liegt ganz nah.</h2></div><p>Unsere Lieblingsziele rund um Koppenwind. Ein Klick auf eine Karte führt euch direkt zur offiziellen Seite mit Öffnungszeiten und Preisen.</p></div>
+  <div class="intro" style="margin-bottom:40px"><div><p class="kicker">Ausflugsziele</p><h2 class="rv">Alles Schöne liegt ganz nah.</h2></div><p>Unsere Lieblingsziele rund um Koppenwind. Ein Klick auf eine Karte führt euch direkt zur offiziellen Seite mit Öffnungszeiten und Preisen.</p></div>
   <div class="karten">
-   <a class="karte-a gross" href="https://www.baumwipfelpfadsteigerwald.de" target="_blank" rel="noopener"><img src="pfad.jpg" alt="Holzsteg eines Baumwipfelpfads hoch zwischen den Baumkronen" loading="lazy"><div><span class="tag-k">ca. 5 km · Ebrach</span><b>Baumwipfelpfad Steigerwald</b><p>Gut 1 km Holzsteg durch die Buchenkronen und ein 42 Meter hoher Aussichtsturm.</p><em>Zur Website ↗</em></div></a>
-   <a class="karte-a" href="https://www.steigerwald-naturpark.de" target="_blank" rel="noopener"><img src="licht.jpg" alt="Sonnenstrahlen fallen durch einen Laubwald" loading="lazy"><div><span class="tag-k">direkt vor der Tür</span><b>Naturpark Steigerwald</b><p>Wandern, Radfahren und Ruhe in den Buchenwäldern.</p><em>Touren entdecken ↗</em></div></a>
-   <a class="karte-a" href="https://www.bamberg.info" target="_blank" rel="noopener"><img src="venedig.jpg" alt="Fachwerkhäuser am Fluss in Bamberg, Klein-Venedig" loading="lazy"><div><span class="tag-k">ca. 30 Min</span><b>Bamberg</b><p>Weltkulturerbe, Altes Rathaus und Klein-Venedig.</p><em>Stadt entdecken ↗</em></div></a>
-   <a class="karte-a" href="https://www.fuenf-sterne.de" target="_blank" rel="noopener"><img src="wiese.jpg" alt="Sanfte Hügel mit Wiesen und Waldrand" loading="lazy"><div><span class="tag-k">ab Rauhenebrach</span><b>5-Sterne-Wandern</b><p>Rundwege im nördlichen Steigerwald, mitten durch unsere Gemeinde.</p><em>Wanderwege ↗</em></div></a>
-   <a class="karte-a" href="https://www.mainradweg.com" target="_blank" rel="noopener"><img src="rad.jpg" alt="Radfahrerin auf einem Feldweg" loading="lazy"><div><span class="tag-k">Maintal</span><b>Main-Radweg</b><p>Gemütlich radeln entlang von Main und Weinbergen.</p><em>Route ansehen ↗</em></div></a>
+   <a style="--d:0ms" class="rv karte-a gross" href="https://www.baumwipfelpfadsteigerwald.de" target="_blank" rel="noopener"><img src="pfad.jpg" alt="Holzsteg eines Baumwipfelpfads hoch zwischen den Baumkronen" loading="lazy"><div><span class="tag-k">ca. 5 km · Ebrach</span><b>Baumwipfelpfad Steigerwald</b><p>Gut 1 km Holzsteg durch die Buchenkronen und ein 42 Meter hoher Aussichtsturm.</p><em>Zur Website ↗</em></div></a>
+   <a style="--d:110ms" class="rv karte-a" href="https://www.steigerwald-naturpark.de" target="_blank" rel="noopener"><img src="licht.jpg" alt="Sonnenstrahlen fallen durch einen Laubwald" loading="lazy"><div><span class="tag-k">direkt vor der Tür</span><b>Naturpark Steigerwald</b><p>Wandern, Radfahren und Ruhe in den Buchenwäldern.</p><em>Touren entdecken ↗</em></div></a>
+   <a style="--d:220ms" class="rv karte-a" href="https://www.bamberg.info" target="_blank" rel="noopener"><img src="venedig.jpg" alt="Fachwerkhäuser am Fluss in Bamberg, Klein-Venedig" loading="lazy"><div><span class="tag-k">ca. 30 Min</span><b>Bamberg</b><p>Weltkulturerbe, Altes Rathaus und Klein-Venedig.</p><em>Stadt entdecken ↗</em></div></a>
+   <a style="--d:330ms" class="rv karte-a" href="https://www.fuenf-sterne.de" target="_blank" rel="noopener"><img src="wiese.jpg" alt="Sanfte Hügel mit Wiesen und Waldrand" loading="lazy"><div><span class="tag-k">ab Rauhenebrach</span><b>5-Sterne-Wandern</b><p>Rundwege im nördlichen Steigerwald, mitten durch unsere Gemeinde.</p><em>Wanderwege ↗</em></div></a>
+   <a style="--d:440ms" class="rv karte-a" href="https://www.mainradweg.com" target="_blank" rel="noopener"><img src="rad.jpg" alt="Radfahrerin auf einem Feldweg" loading="lazy"><div><span class="tag-k">Maintal</span><b>Main-Radweg</b><p>Gemütlich radeln entlang von Main und Weinbergen.</p><em>Route ansehen ↗</em></div></a>
   </div>
-  <h3 style="margin:64px 0 6px">Noch mehr Tipps</h3>
-  <div class="ziele">
-   <a class="ziel" href="https://www.google.com/maps/search/?api=1&amp;query=Kloster+Ebrach" target="_blank" rel="noopener"><b>Ebrach</b><span>Klosterkirche und Naturbad</span></a>
-   <a class="ziel" href="https://www.google.com/maps/search/?api=1&amp;query=Handthal+Steigerwald" target="_blank" rel="noopener"><b>Handthal</b><span>Burgruine, Steigerwald-Zentrum und Einkehr</span></a>
-   <a class="ziel" href="https://www.google.com/maps/search/?api=1&amp;query=Burgruine+Zabelstein" target="_blank" rel="noopener"><b>Zabelstein</b><span>Burgruine mit Aussichtsturm</span></a>
-   <a class="ziel" href="https://freizeit-land.de" target="_blank" rel="noopener"><b>Freizeit-Land Geiselwind</b><span>Freizeitpark für die ganze Familie</span></a>
-   <a class="ziel" href="https://www.geomaris.de" target="_blank" rel="noopener"><b>Geomaris Gerolzhofen</b><span>Freizeitbad mit Sauna</span></a>
-   <a class="ziel" href="https://www.residenz-wuerzburg.de" target="_blank" rel="noopener"><b>Würzburg</b><span>Residenz und Festung Marienberg</span></a>
-   <a class="ziel" href="https://www.hassberge-tourismus.de" target="_blank" rel="noopener"><b>Haßberge</b><span>Zeil, Haßfurt und Königsberg</span></a>
-   <a class="ziel" href="https://www.steigerwaldtourismus.com" target="_blank" rel="noopener"><b>Steigerwald Tourismus</b><span>Veranstaltungen und Tipps der Region</span></a>
-   <a class="ziel" href="https://www.google.com/maps/search/?api=1&amp;query=Gerolzhofen+Altstadt" target="_blank" rel="noopener"><b>Gerolzhofen</b><span>Historische Altstadt</span></a>
-  </div>
- </div>
+   </div>
 </section>
 
-<div class="bildband" aria-label="Eindrücke aus dem Steigerwald">
- <img src="buchen.jpg" alt="Hohe Buchenstämme im grünen Wald" loading="lazy">
- <img src="huegel.jpg" alt="Steg mit Blick über bewaldete Hügel" loading="lazy">
- <img src="bluemchen.jpg" alt="Gänseblümchen im Garten der Ferienwohnung" loading="lazy">
- <img src="wiese.jpg" alt="Felder und Wiesen am Waldrand" loading="lazy">
- <img src="licht.jpg" alt="Licht im Wald" loading="lazy">
-</div>
 
-<section class="preise" id="preise">
- <div class="wrap preis-grid">
-  <div>
-   <p class="kicker">Preise</p>
-   <h2>Klar und fair, ohne Nebenkosten.</h2>
-   <p style="margin-top:18px;color:var(--muted)">Endreinigung, Bettwäsche und Handtücher sind immer inklusive. Bei Buchung zahlt ihr 20 % an, den Rest bar am Anreisetag.</p>
-   <div class="inkl"><span>Endreinigung inklusive</span><span>Bettwäsche &amp; Handtücher</span><span>WLAN</span><span>Kind bis 7 Jahre frei</span></div>
-  </div>
-  <div class="tabelle">
-   <div><span>2 Personen, pro Nacht</span><b>65 €</b></div>
-   <div><span>3. und 4. Person, pro Nacht</span><b>je 12 €</b></div>
-   <div><span>Wochenpauschale für 2 Personen (7 Nächte)</span><b>420 €</b></div>
-   <div><span>Ein Kind bis 7 Jahre</span><b>frei</b></div>
-   <div><span>Aufpreis bei nur 3 Übernachtungen</span><b>40 €</b></div>
-  </div>
- </div>
-</section>
+
+
 
 <section class="buchen" id="buchen">
  <div class="wrap">
-  <p class="kicker" style="color:#F2C79A">Verfügbarkeit &amp; Anfrage</p>
-  <h2>Wann möchtet ihr kommen?</h2>
-  <p style="margin-top:14px;opacity:.85">Wählt im Kalender euren Anreise- und Abreisetag. Wir melden uns persönlich mit einer Bestätigung.</p>
+  <p class="kicker" style="color:#F2C79A">Preise &amp; Verfügbarkeit</p>
+  <h2 class="rv">Wann möchtet ihr kommen?</h2>
+  <div class="preisband rv"><div><b>65 €</b><span>pro Nacht für 2 Personen</span></div><div><b>+12 €</b><span>3. und 4. Person</span></div><div><b>420 €</b><span>Woche für 2 Personen</span></div><div><b>inklusive</b><span>Endreinigung, Bettwäsche, Handtücher</span></div></div>
+  <p style="margin-top:14px;opacity:.85">Kind bis 7 Jahre frei · 20 % Anzahlung, Rest bar bei Anreise · Aufpreis 40 € bei nur 3 Nächten. Wählt im Kalender euren Anreise- und Abreisetag. Wir melden uns persönlich mit einer Bestätigung.</p>
   <div class="buchen-grid">
-   <div class="kal">
+   <div class="kal rv">
     <div class="kal-top"><button id="vor" aria-label="Vorheriger Monat">‹</button><span style="font-size:15px;opacity:.8" id="kalhint">Anreise wählen</span><button id="nach" aria-label="Nächster Monat">›</button></div>
     <div class="monate" id="monate"></div>
     <div class="legende"><span><i style="background:rgba(255,255,255,.12)"></i>frei</span><span><i style="background:repeating-linear-gradient(135deg,rgba(168,95,39,.7) 0 3px,rgba(168,95,39,.35) 3px 6px)"></i>belegt</span><span><i style="background:#A85F27"></i>eure Auswahl</span></div>
    </div>
-   <form class="form" id="form">
+   <form class="form rv" style="--d:150ms" id="form">
     <h3>Unverbindlich anfragen</h3>
     <div class="auswahl" id="auswahl">Noch kein Zeitraum gewählt. Tippt im Kalender auf euren Anreisetag.</div>
     <div class="reihe">
@@ -398,19 +400,9 @@ footer a{color:#E8E1D0}
  </div>
 </section>
 
-<section id="stimmen">
- <div class="wrap">
-  <p class="kicker">Gästebewertungen</p>
-  <h2>Was unsere Gäste sagen.</h2>
-  <div class="stimmen">
-   <div class="stimme"><div class="sterne">★★★★★</div><p class="q">Hier kommt eine echte Bewertung eurer Gäste hin, zum Beispiel aus Google oder aus dem Gästebuch.</p><p class="wer">Platzhalter für den Entwurf</p></div>
-   <div class="stimme"><div class="sterne">★★★★★</div><p class="q">Schickt uns einfach 3 Lieblingsbewertungen, wir setzen sie hier mit Namen und Datum ein.</p><p class="wer">Platzhalter für den Entwurf</p></div>
-   <div class="stimme"><div class="sterne">★★★★★</div><p class="q">Echte Stimmen von Gästen überzeugen neue Gäste am meisten.</p><p class="wer">Platzhalter für den Entwurf</p></div>
-  </div>
- </div>
-</section>
 
-<section id="anfahrt" style="padding-top:0">
+
+<section id="anfahrt">
  <div class="wrap anfahrt-grid">
   <div class="karte">
    <img src="map.png" alt="Karte: Koppenwind in der Gemeinde Rauhenebrach im Steigerwald" loading="lazy">
@@ -430,13 +422,7 @@ footer a{color:#E8E1D0}
  </div>
 </section>
 
-<section class="abschluss">
- <img src="wald.jpg" alt="" loading="lazy">
- <div class="wrap">
-  <h2>Der Steigerwald wartet auf euch.</h2>
-  <a class="btn" href="#buchen">Jetzt Verfügbarkeit prüfen</a>
- </div>
-</section>
+
 </main>
 
 <footer>
@@ -456,10 +442,10 @@ bg.onclick=()=>{const o=nv.classList.toggle('open');bg.setAttribute('aria-expand
 nv.querySelectorAll('a').forEach(a=>a.onclick=()=>{nv.classList.remove('open');bg.setAttribute('aria-expanded',false)});
 
 // Galerie
-const gal=[...document.querySelectorAll('.galerie img')].map(i=>[i.src,i.alt]).concat([[ 'schrank.jpg','Schlafzimmer mit großem Kleiderschrank'],['haus.jpg','Das Haus mit Balkon und Garten'],['bluemchen.jpg','Gänseblümchen im Garten']]);
+const gal=[...document.querySelectorAll('.slide img')].map(i=>[i.src,i.alt]);
 const lb=document.getElementById('lb'),li=lb.querySelector('img');let gi=0;
 const show=i=>{gi=(i+gal.length)%gal.length;li.src=gal[gi][0];li.alt=gal[gi][1]};
-document.querySelectorAll('.galerie button').forEach(b=>b.onclick=()=>{show(+b.dataset.i);lb.classList.add('on');lb.querySelector('.x').focus()});
+document.querySelectorAll('.slide').forEach(b=>b.onclick=()=>{show(+b.dataset.i);lb.classList.add('on');lb.querySelector('.x').focus()});
 lb.querySelector('.x').onclick=()=>lb.classList.remove('on');
 lb.querySelector('.pv').onclick=()=>show(gi-1);lb.querySelector('.nx').onclick=()=>show(gi+1);
 lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
@@ -513,6 +499,32 @@ document.getElementById('form').onsubmit=e=>{e.preventDefault();const h=document
  location.href='mailto:g.lindner.1@gmx.de?subject='+encodeURIComponent('Anfrage Ferienwohnung '+fmt(an)+' – '+fmt(ab))+'&body='+encodeURIComponent(body);
  h.textContent='Euer E-Mail-Programm öffnet sich mit der fertigen Anfrage. Einfach absenden.'};
 render();
+
+// Kopfzeile beim Scrollen
+const hd=document.querySelector('header');addEventListener('scroll',()=>hd.classList.toggle('fest',scrollY>60),{passive:true});
+// Einblenden
+const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>rio.observe(el));
+// Zahlen hochzählen
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.to,t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/1400);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+document.querySelectorAll('.cnt').forEach(el=>cio.observe(el));
+// Slider
+const sld=document.getElementById('slider'),sls=[...sld.children],dots=document.getElementById('dots');
+dots.innerHTML=sls.map(()=>'<i></i>').join('');const di=[...dots.children];let cur=0,auto;
+const go=i=>{cur=(i+sls.length)%sls.length;sld.scrollTo({left:sls[cur].offsetLeft-sld.offsetLeft,behavior:'smooth'})};
+sld.addEventListener('scroll',()=>{const x=sld.scrollLeft;let b=0;sls.forEach((s,k)=>{if(Math.abs(s.offsetLeft-sld.offsetLeft-x)<Math.abs(sls[b].offsetLeft-sld.offsetLeft-x))b=k});cur=b;di.forEach((d,k)=>d.classList.toggle('on',k===b))},{passive:true});
+di[0].classList.add('on');
+document.getElementById('sln').onclick=()=>{go(cur+1);stop()};document.getElementById('slp').onclick=()=>{go(cur-1);stop()};
+const stop=()=>clearInterval(auto);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const sio=new IntersectionObserver(es=>{stop();if(es[0].isIntersecting)auto=setInterval(()=>go(cur+1),3800)});sio.observe(sld);sld.addEventListener('pointerdown',stop)}
+// Fallende Buchenblätter im Hero
+(()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=document.querySelector('.blaetter'),x=c.getContext('2d'),h=c.parentElement;let W,H;const dpr=Math.min(2,devicePixelRatio||1);
+const rs=()=>{W=h.clientWidth;H=h.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)};rs();addEventListener('resize',rs);
+const cols=['#C9853F','#B8692B','#D9A35A','#8E6A2E','#A7B35A'];const L=[];const n=W<700?10:18;
+for(let i=0;i<n;i++)L.push({x:Math.random()*W,y:Math.random()*H-H,s:Math.random()*.6+.5,r:Math.random()*6.28,vr:(Math.random()-.5)*.03,sz:Math.random()*8+8,c:cols[i%5],o:Math.random()*6.28});
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(h);
+(function f(){requestAnimationFrame(f);if(!vis||document.hidden)return;x.clearRect(0,0,W,H);for(const l of L){l.y+=l.s;l.o+=.015;l.x+=Math.sin(l.o)*.9;l.r+=l.vr;if(l.y>H+20){l.y=-20;l.x=Math.random()*W}
+x.save();x.translate(l.x,l.y);x.rotate(l.r);x.scale(1,.55+.45*Math.cos(l.o*1.3));x.fillStyle=l.c;x.globalAlpha=.85;x.beginPath();x.moveTo(0,-l.sz);x.quadraticCurveTo(l.sz*.75,0,0,l.sz);x.quadraticCurveTo(-l.sz*.75,0,0,-l.sz);x.fill();x.strokeStyle='rgba(60,40,20,.5)';x.lineWidth=.8;x.beginPath();x.moveTo(0,-l.sz);x.lineTo(0,l.sz);x.stroke();x.restore()}})()})();
 </script>
 </body>
 </html>
