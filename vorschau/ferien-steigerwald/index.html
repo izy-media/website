@@ -224,6 +224,17 @@ footer a{color:#fff}
 .lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%}.lb .nx{right:20px;top:50%}
 .lb p{position:absolute;bottom:22px;color:#ccc;font-size:14px}
 
+
+.izy-hero{position:absolute;z-index:3;left:24px;bottom:18px;display:inline-flex;align-items:center;gap:8px;font-size:12px;color:#fff;text-decoration:none;background:rgba(0,0,0,.28);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.2);padding:5px 12px 5px 5px;border-radius:999px;opacity:0;animation:fade 1s 2s forwards;transition:background .25s}
+.izy-hero:hover{background:rgba(0,0,0,.45)}
+.izy-hero i{width:20px;height:20px;border-radius:50%;background:conic-gradient(from 210deg,#2F7BFF,#9B4DFF,#FF6A3D,#2F7BFF);display:grid;place-items:center}
+.izy-hero i::after{content:"";width:14px;height:14px;border-radius:50%;background:#111}
+@media (max-width:820px){.izy-hero{display:none}}
+.izy-band{background:#0F1712;color:#C9D6CC;padding:22px 0;font-size:14.5px}
+.izy-band .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.izy-band b{color:#fff}
+.izy-band a.cta{color:#fff;text-decoration:none;font-weight:700;background:linear-gradient(100deg,#2F7BFF,#9B4DFF 55%,#FF6A3D);padding:10px 18px;border-radius:999px;white-space:nowrap}
+
 .mobilbuch{display:none}
 @media (max-width:700px){.mobilbuch{display:flex;position:fixed;z-index:25;left:12px;right:12px;bottom:12px;justify-content:space-between;align-items:center;background:#fff;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.2);padding:10px 10px 10px 18px;transform:translateY(130%);transition:transform .4s}.mobilbuch.zeigen{transform:none}.mobilbuch b{font-size:17px}.mobilbuch span{font-size:13px;color:var(--muted);display:block}.mobilbuch .btn{padding:12px 18px;font-size:14px}}
 
@@ -258,6 +269,7 @@ footer a{color:#fff}
  </div></div>
  <div class="punkte" id="punkte" aria-label="Bilder"></div>
  <span class="bildtitel" id="bildtitel">Die Ferienwohnung in Koppenwind</span>
+ <a class="izy-hero" href="https://izy-media.de" target="_blank" rel="noopener"><i aria-hidden="true"></i>Website by IZY Media</a>
  <form class="buchbar" id="schnell" aria-label="Verfügbarkeit prüfen">
   <label><small>Anreise</small><input type="date" id="qan" aria-label="Anreise"></label>
   <label><small>Abreise</small><input type="date" id="qab" aria-label="Abreise"></label>
@@ -387,6 +399,7 @@ footer a{color:#fff}
  </div>
 </footer>
 
+<div class="izy-band"><div class="wrap"><span><a class="izy" href="https://izy-media.de" target="_blank" rel="noopener" style="background:none;border:0;padding:0"><i aria-hidden="true"></i></a> Diese Website wurde gestaltet von <b>IZY Media</b> aus Eltmann. Auch eine Website für euren Betrieb?</span><a class="cta" href="https://izy-media.de" target="_blank" rel="noopener">izy-media.de ↗</a></div></div>
 <div class="mobilbuch" id="mobilbuch"><div><b>ab 65 €</b><span>pro Nacht · inkl. Reinigung</span></div><a class="btn" href="#buchen">Verfügbarkeit</a></div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotos der Wohnung"><button class="x" aria-label="Schließen">×</button><button class="pv" aria-label="Vorheriges Foto">←</button><img alt=""><button class="nx" aria-label="Nächstes Foto">→</button><p id="lbz"></p></div>
