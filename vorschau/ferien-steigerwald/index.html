@@ -124,6 +124,28 @@ section{padding:110px 0}
 @media (max-width:900px){.ziele{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.ziele{grid-template-columns:1fr}}
 
+
+.karten{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:280px 280px;gap:14px}
+.karte-a{position:relative;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;display:block;background:#333}
+.karte-a.gross{grid-row:span 2}
+.karte-a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.karte-a:hover img{transform:scale(1.05)}
+.karte-a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 20%,rgba(16,22,12,.55) 50%,rgba(16,22,12,.9))}
+.karte-a div{position:absolute;left:0;right:0;bottom:0;padding:20px 22px;z-index:2}
+.karte-a b{font:400 26px/1.15 Fraunces,serif;display:block}
+.karte-a.gross b{font-size:36px}
+.karte-a p{font-size:15.5px;opacity:.9;margin:6px 0 8px}
+.karte-a em{font-style:normal;font-weight:700;font-size:14.5px;color:#F2C79A}
+.tag-k{display:inline-block;font-size:13px;font-weight:700;background:rgba(244,238,226,.92);color:var(--ink);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+@media (max-width:900px){.karten{grid-template-columns:1fr 1fr;grid-template-rows:auto}.karte-a{min-height:240px}.karte-a.gross{grid-column:span 2;grid-row:auto;min-height:340px}}
+@media (max-width:560px){.karten{grid-template-columns:1fr}.karte-a.gross{grid-column:auto}}
+a.ziel{text-decoration:none;transition:color .2s}
+a.ziel:hover b{color:var(--kupfer)}
+a.ziel b::after{content:" ↗";font-size:16px;color:var(--kupfer)}
+.bildband{display:grid;grid-template-columns:1.3fr 1fr .8fr 1fr 1.2fr;height:300px;gap:6px}
+.bildband img{width:100%;height:100%;object-fit:cover}
+@media (max-width:760px){.bildband{grid-template-columns:1fr 1fr;height:auto}.bildband img{height:160px}.bildband img:nth-child(n+5){display:none}}
+
 /* Preise */
 .preise{background:var(--papier2)}
 .preis-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
@@ -297,21 +319,36 @@ footer a{color:#E8E1D0}
 
 <section id="ausfluege">
  <div class="wrap">
-  <p class="kicker">Ausflugsziele</p>
-  <h2>Alles Schöne liegt ganz nah.</h2>
+  <div class="intro" style="margin-bottom:40px"><div><p class="kicker">Ausflugsziele</p><h2>Alles Schöne liegt ganz nah.</h2></div><p>Unsere Lieblingsziele rund um Koppenwind. Ein Klick auf eine Karte führt euch direkt zur offiziellen Seite mit Öffnungszeiten und Preisen.</p></div>
+  <div class="karten">
+   <a class="karte-a gross" href="https://www.baumwipfelpfadsteigerwald.de" target="_blank" rel="noopener"><img src="pfad.jpg" alt="Holzsteg eines Baumwipfelpfads hoch zwischen den Baumkronen" loading="lazy"><div><span class="tag-k">ca. 5 km · Ebrach</span><b>Baumwipfelpfad Steigerwald</b><p>Gut 1 km Holzsteg durch die Buchenkronen und ein 42 Meter hoher Aussichtsturm.</p><em>Zur Website ↗</em></div></a>
+   <a class="karte-a" href="https://www.steigerwald-naturpark.de" target="_blank" rel="noopener"><img src="licht.jpg" alt="Sonnenstrahlen fallen durch einen Laubwald" loading="lazy"><div><span class="tag-k">direkt vor der Tür</span><b>Naturpark Steigerwald</b><p>Wandern, Radfahren und Ruhe in den Buchenwäldern.</p><em>Touren entdecken ↗</em></div></a>
+   <a class="karte-a" href="https://www.bamberg.info" target="_blank" rel="noopener"><img src="venedig.jpg" alt="Fachwerkhäuser am Fluss in Bamberg, Klein-Venedig" loading="lazy"><div><span class="tag-k">ca. 30 Min</span><b>Bamberg</b><p>Weltkulturerbe, Altes Rathaus und Klein-Venedig.</p><em>Stadt entdecken ↗</em></div></a>
+   <a class="karte-a" href="https://www.fuenf-sterne.de" target="_blank" rel="noopener"><img src="wiese.jpg" alt="Sanfte Hügel mit Wiesen und Waldrand" loading="lazy"><div><span class="tag-k">ab Rauhenebrach</span><b>5-Sterne-Wandern</b><p>Rundwege im nördlichen Steigerwald, mitten durch unsere Gemeinde.</p><em>Wanderwege ↗</em></div></a>
+   <a class="karte-a" href="https://www.mainradweg.com" target="_blank" rel="noopener"><img src="rad.jpg" alt="Radfahrerin auf einem Feldweg" loading="lazy"><div><span class="tag-k">Maintal</span><b>Main-Radweg</b><p>Gemütlich radeln entlang von Main und Weinbergen.</p><em>Route ansehen ↗</em></div></a>
+  </div>
+  <h3 style="margin:64px 0 6px">Noch mehr Tipps</h3>
   <div class="ziele">
-   <div class="ziel"><b>Ebrach</b><span>Klosterkirche, Naturbad und Baumwipfelpfad</span></div>
-   <div class="ziel"><b>Handthal</b><span>Burgruine und viele Einkehrmöglichkeiten</span></div>
-   <div class="ziel"><b>Zabelstein</b><span>Mittelalterliche Burgruine mit Aussichtsturm</span></div>
-   <div class="ziel"><b>Geiselwind</b><span>Freizeitland für Familien</span></div>
-   <div class="ziel"><b>Gerolzhofen</b><span>Historische Altstadt und Freizeitbad Geomaris mit Sauna</span></div>
-   <div class="ziel"><b>Bamberg</b><span>Weltkulturerbe-Stadt</span></div>
-   <div class="ziel"><b>Würzburg</b><span>Residenz und Festung Marienberg</span></div>
-   <div class="ziel"><b>Maintal</b><span>Main-Radweg und Weinberge</span></div>
-   <div class="ziel"><b>Haßberge</b><span>Zeil, Haßfurt mit Ritterkapelle, Königsberg</span></div>
+   <a class="ziel" href="https://www.google.com/maps/search/?api=1&amp;query=Kloster+Ebrach" target="_blank" rel="noopener"><b>Ebrach</b><span>Klosterkirche und Naturbad</span></a>
+   <a class="ziel" href="https://www.google.com/maps/search/?api=1&amp;query=Handthal+Steigerwald" target="_blank" rel="noopener"><b>Handthal</b><span>Burgruine, Steigerwald-Zentrum und Einkehr</span></a>
+   <a class="ziel" href="https://www.google.com/maps/search/?api=1&amp;query=Burgruine+Zabelstein" target="_blank" rel="noopener"><b>Zabelstein</b><span>Burgruine mit Aussichtsturm</span></a>
+   <a class="ziel" href="https://freizeit-land.de" target="_blank" rel="noopener"><b>Freizeit-Land Geiselwind</b><span>Freizeitpark für die ganze Familie</span></a>
+   <a class="ziel" href="https://www.geomaris.de" target="_blank" rel="noopener"><b>Geomaris Gerolzhofen</b><span>Freizeitbad mit Sauna</span></a>
+   <a class="ziel" href="https://www.residenz-wuerzburg.de" target="_blank" rel="noopener"><b>Würzburg</b><span>Residenz und Festung Marienberg</span></a>
+   <a class="ziel" href="https://www.hassberge-tourismus.de" target="_blank" rel="noopener"><b>Haßberge</b><span>Zeil, Haßfurt und Königsberg</span></a>
+   <a class="ziel" href="https://www.steigerwaldtourismus.com" target="_blank" rel="noopener"><b>Steigerwald Tourismus</b><span>Veranstaltungen und Tipps der Region</span></a>
+   <a class="ziel" href="https://www.google.com/maps/search/?api=1&amp;query=Gerolzhofen+Altstadt" target="_blank" rel="noopener"><b>Gerolzhofen</b><span>Historische Altstadt</span></a>
   </div>
  </div>
 </section>
+
+<div class="bildband" aria-label="Eindrücke aus dem Steigerwald">
+ <img src="buchen.jpg" alt="Hohe Buchenstämme im grünen Wald" loading="lazy">
+ <img src="huegel.jpg" alt="Steg mit Blick über bewaldete Hügel" loading="lazy">
+ <img src="bluemchen.jpg" alt="Gänseblümchen im Garten der Ferienwohnung" loading="lazy">
+ <img src="wiese.jpg" alt="Felder und Wiesen am Waldrand" loading="lazy">
+ <img src="licht.jpg" alt="Licht im Wald" loading="lazy">
+</div>
 
 <section class="preise" id="preise">
  <div class="wrap preis-grid">
